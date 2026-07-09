@@ -9,6 +9,7 @@ target/criterion/
 
 # Benchmark logs
 *.log
+!bench7_log.txt
 
 # Generated benchmark CSV output
 bench*_output_set_size.csv
