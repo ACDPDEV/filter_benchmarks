@@ -1,0 +1,513 @@
+========================================
+ Bench7 — Regex Seq × 5 datasets
+ mié 08 jul 2026 22:38:43 -05
+========================================
+
+>>> Compiling bench7_regex_seq_full...
+   Compiling filter_benchmarks v0.1.0 (/home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks)
+    Finished `bench` profile [optimized] target(s) in 2.27s
+     Running benches/bench7_regex_seq_full.rs (target/release/deps/bench7_regex_seq_full-e9c552e58c8a5ffd)
+Gnuplot not found, using plotters backend
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/M
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/M: Collecting 10 samples in estimated 5.0001 s (115k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/M: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/M
+                        time:   [43.291 µs 43.331 µs 43.404 µs]
+                        thrpt:  [23.039 Melem/s 23.078 Melem/s 23.099 Melem/s]
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Ma
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Ma: Collecting 10 samples in estimated 5.0015 s (110k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Ma: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Ma
+                        time:   [45.114 µs 45.204 µs 45.290 µs]
+                        thrpt:  [22.080 Melem/s 22.122 Melem/s 22.166 Melem/s]
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Max
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Max: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Max: Collecting 10 samples in estimated 5.0015 s (106k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Max: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Max
+                        time:   [46.789 µs 47.013 µs 47.583 µs]
+                        thrpt:  [21.016 Melem/s 21.271 Melem/s 21.372 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxi
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxi: Collecting 10 samples in estimated 5.0015 s (104k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxi: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maxi
+                        time:   [48.389 µs 48.534 µs 48.807 µs]
+                        thrpt:  [20.489 Melem/s 20.604 Melem/s 20.666 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxim
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxim: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxim: Collecting 10 samples in estimated 5.0018 s (102k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maxim: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maxim
+                        time:   [49.034 µs 49.175 µs 49.326 µs]
+                        thrpt:  [20.273 Melem/s 20.336 Melem/s 20.394 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximi
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximi: Collecting 10 samples in estimated 5.0016 s (105k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximi: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maximi
+                        time:   [47.742 µs 48.420 µs 48.910 µs]
+                        thrpt:  [20.446 Melem/s 20.653 Melem/s 20.946 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximil
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximil: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximil: Collecting 10 samples in estimated 5.0019 s (110k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximil: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maximil
+                        time:   [45.297 µs 46.242 µs 47.002 µs]
+                        thrpt:  [21.276 Melem/s 21.625 Melem/s 22.077 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low mild
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximili
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximili: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximili: Collecting 10 samples in estimated 5.0010 s (125k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximili: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maximili
+                        time:   [39.252 µs 40.169 µs 40.917 µs]
+                        thrpt:  [24.440 Melem/s 24.895 Melem/s 25.477 Melem/s]
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilia
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilia: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilia: Collecting 10 samples in estimated 5.0016 s (139k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilia: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilia
+                        time:   [34.789 µs 35.051 µs 35.221 µs]
+                        thrpt:  [28.393 Melem/s 28.530 Melem/s 28.745 Melem/s]
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilian
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilian: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilian: Collecting 10 samples in estimated 5.0012 s (154k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilian: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maximilian
+                        time:   [32.511 µs 32.545 µs 32.602 µs]
+                        thrpt:  [30.673 Melem/s 30.727 Melem/s 30.759 Melem/s]
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximiliano
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximiliano: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximiliano: Collecting 10 samples in estimated 5.0002 s (148k iterations)
+Benchmarking bench7_regex_seq_1k_Maximiliano/regex_seq/Maximiliano: Analyzing
+bench7_regex_seq_1k_Maximiliano/regex_seq/Maximiliano
+                        time:   [33.976 µs 34.068 µs 34.141 µs]
+                        thrpt:  [29.290 Melem/s 29.353 Melem/s 29.433 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low severe
+
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/M
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/M: Collecting 10 samples in estimated 5.0163 s (3465 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/M: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/M
+                        time:   [1.4464 ms 1.4530 ms 1.4592 ms]
+                        thrpt:  [34.266 Melem/s 34.412 Melem/s 34.568 Melem/s]
+Found 2 outliers among 10 measurements (20.00%)
+  1 (10.00%) low mild
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Ma
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Ma: Collecting 10 samples in estimated 5.0421 s (3465 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Ma: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Ma
+                        time:   [1.4510 ms 1.4556 ms 1.4585 ms]
+                        thrpt:  [34.282 Melem/s 34.350 Melem/s 34.458 Melem/s]
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Max
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Max: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Max: Collecting 10 samples in estimated 5.0087 s (3465 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Max: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Max
+                        time:   [1.4408 ms 1.4419 ms 1.4432 ms]
+                        thrpt:  [34.646 Melem/s 34.676 Melem/s 34.704 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxi
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxi: Collecting 10 samples in estimated 5.0137 s (3520 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxi: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maxi
+                        time:   [1.4192 ms 1.4216 ms 1.4252 ms]
+                        thrpt:  [35.083 Melem/s 35.173 Melem/s 35.230 Melem/s]
+Found 2 outliers among 10 measurements (20.00%)
+  1 (10.00%) low mild
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxim
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxim: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxim: Collecting 10 samples in estimated 5.0049 s (3410 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maxim: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maxim
+                        time:   [1.4782 ms 1.4923 ms 1.5036 ms]
+                        thrpt:  [33.254 Melem/s 33.506 Melem/s 33.825 Melem/s]
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximi
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximi: Collecting 10 samples in estimated 5.0367 s (3740 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximi: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maximi
+                        time:   [1.3371 ms 1.3599 ms 1.3907 ms]
+                        thrpt:  [35.953 Melem/s 36.768 Melem/s 37.393 Melem/s]
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximil
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximil: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximil: Collecting 10 samples in estimated 5.0292 s (4785 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximil: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maximil
+                        time:   [1.0455 ms 1.0630 ms 1.0766 ms]
+                        thrpt:  [46.444 Melem/s 47.037 Melem/s 47.825 Melem/s]
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximili
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximili: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximili: Collecting 10 samples in estimated 5.0228 s (6820 iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximili: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maximili
+                        time:   [686.50 µs 705.10 µs 720.08 µs]
+                        thrpt:  [69.437 Melem/s 70.912 Melem/s 72.833 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low severe
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilia
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilia: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilia: Collecting 10 samples in estimated 5.0154 s (11k iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilia: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilia
+                        time:   [447.01 µs 458.87 µs 476.20 µs]
+                        thrpt:  [105.00 Melem/s 108.96 Melem/s 111.85 Melem/s]
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilian
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilian: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilian: Collecting 10 samples in estimated 5.0146 s (16k iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilian: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maximilian
+                        time:   [312.09 µs 321.79 µs 333.04 µs]
+                        thrpt:  [150.13 Melem/s 155.38 Melem/s 160.21 Melem/s]
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximiliano
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximiliano: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximiliano: Collecting 10 samples in estimated 5.0024 s (18k iterations)
+Benchmarking bench7_regex_seq_50k_Maximiliano/regex_seq/Maximiliano: Analyzing
+bench7_regex_seq_50k_Maximiliano/regex_seq/Maximiliano
+                        time:   [273.94 µs 275.50 µs 278.36 µs]
+                        thrpt:  [179.62 Melem/s 181.49 Melem/s 182.52 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/M
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/M: Collecting 10 samples in estimated 5.5268 s (385 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/M: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/M
+                        time:   [14.267 ms 14.318 ms 14.374 ms]
+                        thrpt:  [34.785 Melem/s 34.922 Melem/s 35.046 Melem/s]
+Found 2 outliers among 10 measurements (20.00%)
+  1 (10.00%) high mild
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Ma
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Ma: Collecting 10 samples in estimated 5.5577 s (385 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Ma: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Ma
+                        time:   [14.290 ms 14.345 ms 14.403 ms]
+                        thrpt:  [34.714 Melem/s 34.854 Melem/s 34.989 Melem/s]
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Max
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Max: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Max: Collecting 10 samples in estimated 5.5426 s (385 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Max: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Max
+                        time:   [14.235 ms 14.275 ms 14.333 ms]
+                        thrpt:  [34.884 Melem/s 35.026 Melem/s 35.125 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxi
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxi: Collecting 10 samples in estimated 5.3864 s (385 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxi: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maxi
+                        time:   [14.031 ms 14.105 ms 14.174 ms]
+                        thrpt:  [35.277 Melem/s 35.449 Melem/s 35.636 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxim
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxim: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxim: Collecting 10 samples in estimated 5.3252 s (385 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maxim: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maxim
+                        time:   [13.539 ms 13.578 ms 13.630 ms]
+                        thrpt:  [36.683 Melem/s 36.825 Melem/s 36.932 Melem/s]
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximi
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximi: Collecting 10 samples in estimated 5.7024 s (440 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximi: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maximi
+                        time:   [12.831 ms 13.099 ms 13.297 ms]
+                        thrpt:  [37.601 Melem/s 38.170 Melem/s 38.969 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximil
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximil: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximil: Collecting 10 samples in estimated 5.1897 s (440 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximil: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maximil
+                        time:   [10.783 ms 10.900 ms 11.168 ms]
+                        thrpt:  [44.771 Melem/s 45.873 Melem/s 46.370 Melem/s]
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximili
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximili: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximili: Collecting 10 samples in estimated 5.4450 s (605 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximili: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maximili
+                        time:   [7.9842 ms 8.3190 ms 8.7935 ms]
+                        thrpt:  [56.860 Melem/s 60.103 Melem/s 62.624 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low mild
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilia
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilia: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilia: Collecting 10 samples in estimated 5.3956 s (715 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilia: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilia
+                        time:   [7.4483 ms 7.4625 ms 7.4756 ms]
+                        thrpt:  [66.884 Melem/s 67.002 Melem/s 67.129 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilian
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilian: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilian: Collecting 10 samples in estimated 5.0741 s (1650 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilian: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maximilian
+                        time:   [3.0613 ms 3.1373 ms 3.2126 ms]
+                        thrpt:  [155.64 Melem/s 159.38 Melem/s 163.33 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximiliano
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximiliano: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximiliano: Collecting 10 samples in estimated 5.1165 s (1650 iterations)
+Benchmarking bench7_regex_seq_500k_Maximiliano/regex_seq/Maximiliano: Analyzing
+bench7_regex_seq_500k_Maximiliano/regex_seq/Maximiliano
+                        time:   [3.0541 ms 3.0782 ms 3.0986 ms]
+                        thrpt:  [161.37 Melem/s 162.43 Melem/s 163.72 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/M
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/M: Collecting 10 samples in estimated 6.2390 s (220 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/M: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/M
+                        time:   [28.352 ms 28.424 ms 28.512 ms]
+                        thrpt:  [35.073 Melem/s 35.182 Melem/s 35.270 Melem/s]
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Ma
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Ma: Collecting 10 samples in estimated 6.3044 s (220 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Ma: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Ma
+                        time:   [28.388 ms 28.470 ms 28.547 ms]
+                        thrpt:  [35.030 Melem/s 35.125 Melem/s 35.226 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Max
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Max: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Max: Collecting 10 samples in estimated 6.2523 s (220 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Max: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Max
+                        time:   [28.376 ms 28.467 ms 28.532 ms]
+                        thrpt:  [35.048 Melem/s 35.128 Melem/s 35.241 Melem/s]
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxi
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxi: Collecting 10 samples in estimated 6.2878 s (220 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxi: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maxi
+                        time:   [28.724 ms 28.856 ms 28.962 ms]
+                        thrpt:  [34.528 Melem/s 34.655 Melem/s 34.814 Melem/s]
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxim
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxim: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxim: Collecting 10 samples in estimated 6.1161 s (220 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maxim: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maxim
+                        time:   [27.405 ms 27.763 ms 28.037 ms]
+                        thrpt:  [35.667 Melem/s 36.020 Melem/s 36.490 Melem/s]
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximi
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximi: Collecting 10 samples in estimated 5.7668 s (220 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximi: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maximi
+                        time:   [25.923 ms 26.389 ms 27.103 ms]
+                        thrpt:  [36.896 Melem/s 37.895 Melem/s 38.576 Melem/s]
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximil
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximil: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximil: Collecting 10 samples in estimated 5.8564 s (275 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximil: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maximil
+                        time:   [21.276 ms 21.426 ms 21.606 ms]
+                        thrpt:  [46.284 Melem/s 46.673 Melem/s 47.002 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximili
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximili: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximili: Collecting 10 samples in estimated 5.2399 s (330 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximili: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maximili
+                        time:   [15.543 ms 15.575 ms 15.615 ms]
+                        thrpt:  [64.041 Melem/s 64.207 Melem/s 64.338 Melem/s]
+Found 3 outliers among 10 measurements (30.00%)
+  1 (10.00%) low severe
+  2 (20.00%) high mild
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilia
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilia: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilia: Collecting 10 samples in estimated 5.0120 s (330 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilia: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilia
+                        time:   [15.653 ms 16.330 ms 16.791 ms]
+                        thrpt:  [59.556 Melem/s 61.236 Melem/s 63.884 Melem/s]
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilian
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilian: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilian: Collecting 10 samples in estimated 5.1382 s (880 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilian: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maximilian
+                        time:   [5.7668 ms 5.9186 ms 6.0830 ms]
+                        thrpt:  [164.39 Melem/s 168.96 Melem/s 173.41 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximiliano
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximiliano: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximiliano: Collecting 10 samples in estimated 5.1942 s (880 iterations)
+Benchmarking bench7_regex_seq_1m_Maximiliano/regex_seq/Maximiliano: Analyzing
+bench7_regex_seq_1m_Maximiliano/regex_seq/Maximiliano
+                        time:   [5.7442 ms 5.8287 ms 5.9398 ms]
+                        thrpt:  [168.36 Melem/s 171.56 Melem/s 174.09 Melem/s]
+
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/M
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/M: Collecting 10 samples in estimated 5.6825 s (20 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/M: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/M
+                        time:   [283.21 ms 284.87 ms 286.49 ms]
+                        thrpt:  [34.905 Melem/s 35.103 Melem/s 35.310 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Ma
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Ma: Collecting 10 samples in estimated 5.6972 s (20 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Ma: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Ma
+                        time:   [286.55 ms 289.83 ms 294.16 ms]
+                        thrpt:  [33.995 Melem/s 34.503 Melem/s 34.898 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Max
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Max: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Max: Collecting 10 samples in estimated 6.3916 s (20 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Max: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Max
+                        time:   [301.94 ms 307.03 ms 311.68 ms]
+                        thrpt:  [32.085 Melem/s 32.570 Melem/s 33.119 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxi
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxi: Collecting 10 samples in estimated 5.9243 s (20 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxi: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maxi
+                        time:   [284.39 ms 290.04 ms 296.37 ms]
+                        thrpt:  [33.742 Melem/s 34.478 Melem/s 35.163 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxim
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxim: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxim: Collecting 10 samples in estimated 5.5028 s (20 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maxim: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maxim
+                        time:   [271.04 ms 272.76 ms 274.81 ms]
+                        thrpt:  [36.389 Melem/s 36.662 Melem/s 36.895 Melem/s]
+Found 2 outliers among 10 measurements (20.00%)
+  2 (20.00%) high mild
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximi
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximi: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximi: Collecting 10 samples in estimated 5.1670 s (20 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximi: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maximi
+                        time:   [256.78 ms 258.11 ms 259.48 ms]
+                        thrpt:  [38.539 Melem/s 38.743 Melem/s 38.944 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximil
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximil: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximil: Collecting 10 samples in estimated 6.5394 s (30 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximil: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maximil
+                        time:   [212.36 ms 215.22 ms 218.11 ms]
+                        thrpt:  [45.848 Melem/s 46.465 Melem/s 47.091 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximili
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximili: Warming up for 3.0000 s
+
+Warning: Unable to complete 10 samples in 5.0s. You may wish to increase target time to 8.7s or enable flat sampling.
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximili: Collecting 10 samples in estimated 8.7000 s (55 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximili: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maximili
+                        time:   [156.99 ms 159.05 ms 160.86 ms]
+                        thrpt:  [62.165 Melem/s 62.875 Melem/s 63.697 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilia
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilia: Warming up for 3.0000 s
+
+Warning: Unable to complete 10 samples in 5.0s. You may wish to increase target time to 8.6s or enable flat sampling.
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilia: Collecting 10 samples in estimated 8.5954 s (55 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilia: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilia
+                        time:   [149.46 ms 154.57 ms 161.29 ms]
+                        thrpt:  [62.000 Melem/s 64.696 Melem/s 66.908 Melem/s]
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilian
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilian: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilian: Collecting 10 samples in estimated 6.6275 s (110 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilian: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maximilian
+                        time:   [60.886 ms 61.786 ms 62.978 ms]
+                        thrpt:  [158.79 Melem/s 161.85 Melem/s 164.24 Melem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low mild
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximiliano
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximiliano: Warming up for 3.0000 s
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximiliano: Collecting 10 samples in estimated 6.6570 s (110 iterations)
+Benchmarking bench7_regex_seq_10m_Maximiliano/regex_seq/Maximiliano: Analyzing
+bench7_regex_seq_10m_Maximiliano/regex_seq/Maximiliano
+                        time:   [59.058 ms 59.685 ms 60.514 ms]
+                        thrpt:  [165.25 Melem/s 167.55 Melem/s 169.33 Melem/s]
+
+
+>>> Benchmark completed.
+
+>>> Generating graphs...
+============================================================
+Bench7 Graph Generator
+============================================================
+
+Processing dataset: 1k (11 prefixes)
+  Generated: bench7_1k_graph1.png
+  Generated: bench7_1k_graph2.png
+  Generated: bench7_1k_graph3.png
+
+Processing dataset: 50k (11 prefixes)
+  Generated: bench7_50k_graph1.png
+  Generated: bench7_50k_graph2.png
+  Generated: bench7_50k_graph3.png
+
+Processing dataset: 500k (11 prefixes)
+  Generated: bench7_500k_graph1.png
+  Generated: bench7_500k_graph2.png
+  Generated: bench7_500k_graph3.png
+
+Processing dataset: 1m (11 prefixes)
+  Generated: bench7_1m_graph1.png
+  Generated: bench7_1m_graph2.png
+  Generated: bench7_1m_graph3.png
+
+Processing dataset: 10m (11 prefixes)
+  Generated: bench7_10m_graph1.png
+  Generated: bench7_10m_graph2.png
+  Generated: bench7_10m_graph3.png
+
+============================================================
+Summary
+============================================================
+Total graphs generated: 15
+Output directory: /home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks/graphs/
+
+>>> Copying results to final/...
+  CSV  -> final/bench7_output_set_size.csv
+  Graphs -> final/bench7_*.png
+
+========================================
+ Done!
+========================================
+ Log:     /home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks/bench7_log.txt
+ CSV:     /home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks/bench7_output_set_size.csv
+ Graphs:  /home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks/graphs/bench7_*.png
+ Final:   /home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks/final/
+
+CSV rows (including header): 56
+Graphs generated: 15

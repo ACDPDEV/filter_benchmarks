@@ -1,0 +1,6 @@
+    Finished `bench` profile [optimized] target(s) in 0.04s
+     Running benches/bench5_single_algorithm_seq.rs (target/release/deps/bench5_single_algorithm_seq-59cf1123c8c240c1)
+Gnuplot not found, using plotters backend
+Benchmarking bench5_regex_pequeño_Aldair/regex_seq/A
+Benchmarking bench5_regex_pequeño_Aldair/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench5_regex_pequeño_Aldair/regex_seq/A: Collecting 25 samples in estimated 5.0008 s (153k iterations)

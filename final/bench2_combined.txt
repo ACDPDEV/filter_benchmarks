@@ -1,0 +1,2595 @@
+    Finished `bench` profile [optimized] target(s) in 0.14s
+     Running benches/bench2_multiple_algorithms.rs (target/release/deps/bench2_multiple_algorithms-b3493eb85ec891e9)
+Gnuplot not found, using plotters backend
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/A
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/A: Collecting 100 samples in estimated 2.0080 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/A: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_seq/A
+                        time:   [49.446 µs 50.249 µs 51.106 µs]
+                        thrpt:  [19.567 Melem/s 19.901 Melem/s 20.224 Melem/s]
+                 change:
+                        time:   [+5.7364% +7.0991% +8.5896%] (p = 0.00 < 0.05)
+                        thrpt:  [-7.9101% -6.6285% -5.4252%]
+                        Performance has regressed.
+Found 11 outliers among 100 measurements (11.00%)
+  9 (9.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/A
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/A: Collecting 100 samples in estimated 2.9568 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/A: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_par/A
+                        time:   [235.99 µs 257.93 µs 280.10 µs]
+                        thrpt:  [3.5702 Melem/s 3.8770 Melem/s 4.2375 Melem/s]
+                 change:
+                        time:   [+14.478% +28.387% +43.387%] (p = 0.00 < 0.05)
+                        thrpt:  [-30.258% -22.110% -12.647%]
+                        Performance has regressed.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/A
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/A: Collecting 100 samples in estimated 2.0112 s (50k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/A: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_seq/A
+                        time:   [37.145 µs 37.541 µs 38.041 µs]
+                        thrpt:  [26.288 Melem/s 26.637 Melem/s 26.921 Melem/s]
+                 change:
+                        time:   [+8.5490% +9.9961% +11.435%] (p = 0.00 < 0.05)
+                        thrpt:  [-10.262% -9.0877% -7.8757%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/A
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/A: Collecting 100 samples in estimated 2.0648 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/A: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_par/A
+                        time:   [46.319 µs 50.063 µs 54.200 µs]
+                        thrpt:  [18.450 Melem/s 19.975 Melem/s 21.590 Melem/s]
+                 change:
+                        time:   [+67.025% +93.374% +121.08%] (p = 0.00 < 0.05)
+                        thrpt:  [-54.767% -48.287% -40.129%]
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/A
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/A: Collecting 100 samples in estimated 2.0839 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/A: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_seq/A
+                        time:   [37.265 µs 37.519 µs 37.785 µs]
+                        thrpt:  [26.466 Melem/s 26.653 Melem/s 26.835 Melem/s]
+                 change:
+                        time:   [-1.2764% -0.6573% -0.0012%] (p = 0.04 < 0.05)
+                        thrpt:  [+0.0012% +0.6616% +1.2929%]
+                        Change within noise threshold.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/A
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/A: Collecting 100 samples in estimated 2.2479 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/A: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_par/A
+                        time:   [61.103 µs 66.779 µs 72.763 µs]
+                        thrpt:  [13.743 Melem/s 14.975 Melem/s 16.366 Melem/s]
+                 change:
+                        time:   [+54.523% +69.162% +85.586%] (p = 0.00 < 0.05)
+                        thrpt:  [-46.117% -40.885% -35.285%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Al
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Al: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Al: Collecting 100 samples in estimated 2.1254 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Al: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_seq/Al
+                        time:   [52.020 µs 52.473 µs 52.962 µs]
+                        thrpt:  [18.882 Melem/s 19.057 Melem/s 19.223 Melem/s]
+                 change:
+                        time:   [+6.0286% +8.3665% +10.770%] (p = 0.00 < 0.05)
+                        thrpt:  [-9.7227% -7.7205% -5.6858%]
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Al
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Al: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Al: Collecting 100 samples in estimated 2.3427 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Al: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_par/Al
+                        time:   [218.47 µs 238.96 µs 257.89 µs]
+                        thrpt:  [3.8777 Melem/s 4.1848 Melem/s 4.5772 Melem/s]
+                 change:
+                        time:   [-26.085% -18.682% -10.692%] (p = 0.00 < 0.05)
+                        thrpt:  [+11.973% +22.974% +35.291%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Al
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Al: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Al: Collecting 100 samples in estimated 2.1934 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Al: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_seq/Al
+                        time:   [36.094 µs 36.150 µs 36.209 µs]
+                        thrpt:  [27.617 Melem/s 27.663 Melem/s 27.705 Melem/s]
+                 change:
+                        time:   [-4.7194% -2.8685% -1.3770%] (p = 0.00 < 0.05)
+                        thrpt:  [+1.3962% +2.9532% +4.9531%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Al
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Al: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Al: Collecting 100 samples in estimated 2.0057 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Al: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_par/Al
+                        time:   [36.970 µs 38.471 µs 40.142 µs]
+                        thrpt:  [24.911 Melem/s 25.994 Melem/s 27.049 Melem/s]
+                 change:
+                        time:   [+5.5827% +11.836% +19.405%] (p = 0.00 < 0.05)
+                        thrpt:  [-16.251% -10.584% -5.2875%]
+                        Performance has regressed.
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Al
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Al: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Al: Collecting 100 samples in estimated 2.1701 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Al: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_seq/Al
+                        time:   [60.919 µs 61.046 µs 61.177 µs]
+                        thrpt:  [16.346 Melem/s 16.381 Melem/s 16.415 Melem/s]
+                 change:
+                        time:   [-0.7948% -0.3750% +0.0500%] (p = 0.09 > 0.05)
+                        thrpt:  [-0.0500% +0.3764% +0.8012%]
+                        No change in performance detected.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Al
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Al: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Al: Collecting 100 samples in estimated 2.0425 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Al: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_par/Al
+                        time:   [52.354 µs 57.061 µs 61.637 µs]
+                        thrpt:  [16.224 Melem/s 17.525 Melem/s 19.101 Melem/s]
+                 change:
+                        time:   [-44.086% -26.418% -7.8616%] (p = 0.02 < 0.05)
+                        thrpt:  [+8.5323% +35.903% +78.845%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Ald
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Ald: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Ald: Collecting 100 samples in estimated 2.0629 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Ald: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_seq/Ald
+                        time:   [50.573 µs 50.759 µs 50.973 µs]
+                        thrpt:  [19.618 Melem/s 19.701 Melem/s 19.773 Melem/s]
+                 change:
+                        time:   [-7.0394% -5.9025% -4.7759%] (p = 0.00 < 0.05)
+                        thrpt:  [+5.0154% +6.2728% +7.5724%]
+                        Performance has improved.
+Found 13 outliers among 100 measurements (13.00%)
+  5 (5.00%) high mild
+  8 (8.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Ald
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Ald: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Ald: Collecting 100 samples in estimated 2.5112 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Ald: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_par/Ald
+                        time:   [249.66 µs 261.13 µs 273.76 µs]
+                        thrpt:  [3.6528 Melem/s 3.8296 Melem/s 4.0055 Melem/s]
+                 change:
+                        time:   [-4.4412% +2.0409% +9.4357%] (p = 0.56 > 0.05)
+                        thrpt:  [-8.6222% -2.0001% +4.6476%]
+                        No change in performance detected.
+Found 12 outliers among 100 measurements (12.00%)
+  1 (1.00%) low mild
+  8 (8.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Ald
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Ald: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Ald: Collecting 100 samples in estimated 2.0376 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Ald: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_seq/Ald
+                        time:   [36.471 µs 36.543 µs 36.617 µs]
+                        thrpt:  [27.310 Melem/s 27.365 Melem/s 27.419 Melem/s]
+                 change:
+                        time:   [-1.7780% -1.3443% -0.9038%] (p = 0.00 < 0.05)
+                        thrpt:  [+0.9120% +1.3626% +1.8102%]
+                        Change within noise threshold.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Ald
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Ald: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Ald: Collecting 100 samples in estimated 2.3127 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Ald: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_par/Ald
+                        time:   [73.649 µs 81.502 µs 89.817 µs]
+                        thrpt:  [11.134 Melem/s 12.270 Melem/s 13.578 Melem/s]
+                 change:
+                        time:   [+41.134% +57.506% +75.200%] (p = 0.00 < 0.05)
+                        thrpt:  [-42.922% -36.510% -29.145%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Ald
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Ald: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Ald: Collecting 100 samples in estimated 2.2471 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Ald: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_seq/Ald
+                        time:   [61.837 µs 66.436 µs 71.454 µs]
+                        thrpt:  [13.995 Melem/s 15.052 Melem/s 16.172 Melem/s]
+                 change:
+                        time:   [+3.5074% +6.2253% +9.2534%] (p = 0.00 < 0.05)
+                        thrpt:  [-8.4696% -5.8605% -3.3886%]
+                        Performance has regressed.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Ald
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Ald: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Ald: Collecting 100 samples in estimated 2.6354 s (20k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Ald: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_par/Ald
+                        time:   [67.447 µs 72.664 µs 79.042 µs]
+                        thrpt:  [12.652 Melem/s 13.762 Melem/s 14.826 Melem/s]
+                 change:
+                        time:   [+4.4028% +16.629% +28.759%] (p = 0.00 < 0.05)
+                        thrpt:  [-22.336% -14.258% -4.2171%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Alda
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Alda: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Alda: Collecting 100 samples in estimated 2.1842 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Alda: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_seq/Alda
+                        time:   [51.843 µs 52.289 µs 52.814 µs]
+                        thrpt:  [18.934 Melem/s 19.124 Melem/s 19.289 Melem/s]
+                 change:
+                        time:   [+0.2014% +1.6240% +2.8895%] (p = 0.02 < 0.05)
+                        thrpt:  [-2.8083% -1.5981% -0.2010%]
+                        Change within noise threshold.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Alda
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Alda: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Alda: Collecting 100 samples in estimated 3.2850 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Alda: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_par/Alda
+                        time:   [252.49 µs 277.39 µs 303.76 µs]
+                        thrpt:  [3.2921 Melem/s 3.6051 Melem/s 3.9605 Melem/s]
+                 change:
+                        time:   [-7.3862% +0.5519% +9.4622%] (p = 0.89 > 0.05)
+                        thrpt:  [-8.6442% -0.5489% +7.9753%]
+                        No change in performance detected.
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Alda
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Alda: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Alda: Collecting 100 samples in estimated 2.1731 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Alda: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_seq/Alda
+                        time:   [41.969 µs 42.934 µs 43.997 µs]
+                        thrpt:  [22.729 Melem/s 23.292 Melem/s 23.827 Melem/s]
+                 change:
+                        time:   [-12.494% -9.5807% -6.7686%] (p = 0.00 < 0.05)
+                        thrpt:  [+7.2600% +10.596% +14.277%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Alda
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Alda: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Alda: Collecting 100 samples in estimated 2.0979 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Alda: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_par/Alda
+                        time:   [40.361 µs 42.553 µs 45.123 µs]
+                        thrpt:  [22.162 Melem/s 23.500 Melem/s 24.776 Melem/s]
+                 change:
+                        time:   [-28.739% -16.188% -4.1052%] (p = 0.02 < 0.05)
+                        thrpt:  [+4.2810% +19.315% +40.330%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Alda
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Alda: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Alda: Collecting 100 samples in estimated 2.1076 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Alda: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_seq/Alda
+                        time:   [59.800 µs 60.667 µs 61.587 µs]
+                        thrpt:  [16.237 Melem/s 16.483 Melem/s 16.722 Melem/s]
+                 change:
+                        time:   [+5.6633% +8.5720% +11.066%] (p = 0.00 < 0.05)
+                        thrpt:  [-9.9636% -7.8952% -5.3598%]
+                        Performance has regressed.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Alda
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Alda: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Alda: Collecting 100 samples in estimated 2.0813 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Alda: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_par/Alda
+                        time:   [59.778 µs 67.240 µs 75.352 µs]
+                        thrpt:  [13.271 Melem/s 14.872 Melem/s 16.728 Melem/s]
+                 change:
+                        time:   [-0.8863% +20.665% +52.205%] (p = 0.08 > 0.05)
+                        thrpt:  [-34.299% -17.126% +0.8942%]
+                        No change in performance detected.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldai
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldai: Collecting 100 samples in estimated 2.2267 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldai: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_seq/Aldai
+                        time:   [61.181 µs 61.848 µs 62.596 µs]
+                        thrpt:  [15.976 Melem/s 16.169 Melem/s 16.345 Melem/s]
+                 change:
+                        time:   [+16.520% +18.713% +20.880%] (p = 0.00 < 0.05)
+                        thrpt:  [-17.273% -15.764% -14.178%]
+                        Performance has regressed.
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldai
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldai: Collecting 100 samples in estimated 2.8435 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldai: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_par/Aldai
+                        time:   [169.36 µs 187.48 µs 208.88 µs]
+                        thrpt:  [4.7874 Melem/s 5.3340 Melem/s 5.9044 Melem/s]
+                 change:
+                        time:   [-1.7246% +9.4036% +21.205%] (p = 0.12 > 0.05)
+                        thrpt:  [-17.495% -8.5953% +1.7548%]
+                        No change in performance detected.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldai
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldai: Collecting 100 samples in estimated 2.0107 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldai: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldai
+                        time:   [35.976 µs 36.049 µs 36.124 µs]
+                        thrpt:  [27.682 Melem/s 27.740 Melem/s 27.797 Melem/s]
+                 change:
+                        time:   [-10.428% -9.7282% -8.9658%] (p = 0.00 < 0.05)
+                        thrpt:  [+9.8489% +10.777% +11.642%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldai
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldai: Collecting 100 samples in estimated 2.1902 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldai: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldai
+                        time:   [38.738 µs 41.020 µs 43.493 µs]
+                        thrpt:  [22.992 Melem/s 24.378 Melem/s 25.814 Melem/s]
+                 change:
+                        time:   [+17.876% +24.563% +31.439%] (p = 0.00 < 0.05)
+                        thrpt:  [-23.919% -19.719% -15.165%]
+                        Performance has regressed.
+Found 10 outliers among 100 measurements (10.00%)
+  5 (5.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldai
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldai: Collecting 100 samples in estimated 2.2499 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldai: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_seq/Aldai
+                        time:   [48.165 µs 48.396 µs 48.666 µs]
+                        thrpt:  [20.548 Melem/s 20.663 Melem/s 20.762 Melem/s]
+                 change:
+                        time:   [-16.245% -13.818% -11.368%] (p = 0.00 < 0.05)
+                        thrpt:  [+12.826% +16.033% +19.397%]
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldai
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldai: Collecting 100 samples in estimated 2.2133 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldai: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_par/Aldai
+                        time:   [41.617 µs 43.606 µs 45.828 µs]
+                        thrpt:  [21.821 Melem/s 22.933 Melem/s 24.029 Melem/s]
+                 change:
+                        time:   [+8.1107% +16.388% +25.787%] (p = 0.00 < 0.05)
+                        thrpt:  [-20.501% -14.081% -7.5022%]
+                        Performance has regressed.
+Found 10 outliers among 100 measurements (10.00%)
+  8 (8.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldair
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldair: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldair: Collecting 100 samples in estimated 2.0078 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_seq/Aldair: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_seq/Aldair
+                        time:   [48.935 µs 49.153 µs 49.386 µs]
+                        thrpt:  [20.249 Melem/s 20.345 Melem/s 20.435 Melem/s]
+                 change:
+                        time:   [+0.1046% +0.7819% +1.4017%] (p = 0.02 < 0.05)
+                        thrpt:  [-1.3823% -0.7758% -0.1045%]
+                        Change within noise threshold.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldair
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldair: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldair: Collecting 100 samples in estimated 2.4678 s (15k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/regex_par/Aldair: Analyzing
+bench2_algoritmos_pequeno_Aldair/regex_par/Aldair
+                        time:   [228.03 µs 240.14 µs 252.76 µs]
+                        thrpt:  [3.9564 Melem/s 4.1642 Melem/s 4.3855 Melem/s]
+                 change:
+                        time:   [-10.821% -2.0437% +6.8128%] (p = 0.66 > 0.05)
+                        thrpt:  [-6.3783% +2.0863% +12.135%]
+                        No change in performance detected.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldair
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldair: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldair: Collecting 100 samples in estimated 2.0976 s (61k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldair: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_seq/Aldair
+                        time:   [34.866 µs 34.998 µs 35.118 µs]
+                        thrpt:  [28.475 Melem/s 28.573 Melem/s 28.681 Melem/s]
+                 change:
+                        time:   [-0.8082% -0.3775% +0.0727%] (p = 0.11 > 0.05)
+                        thrpt:  [-0.0726% +0.3789% +0.8148%]
+                        No change in performance detected.
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldair
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldair: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldair: Collecting 100 samples in estimated 2.2505 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldair: Analyzing
+bench2_algoritmos_pequeno_Aldair/starts_with_par/Aldair
+                        time:   [54.424 µs 59.071 µs 63.890 µs]
+                        thrpt:  [15.652 Melem/s 16.929 Melem/s 18.374 Melem/s]
+                 change:
+                        time:   [-0.7916% +8.7510% +19.645%] (p = 0.09 > 0.05)
+                        thrpt:  [-16.419% -8.0468% +0.7979%]
+                        No change in performance detected.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldair
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldair: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldair: Collecting 100 samples in estimated 2.2336 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_seq/Aldair: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_seq/Aldair
+                        time:   [49.994 µs 52.377 µs 54.991 µs]
+                        thrpt:  [18.185 Melem/s 19.092 Melem/s 20.003 Melem/s]
+                 change:
+                        time:   [+14.822% +17.258% +19.802%] (p = 0.00 < 0.05)
+                        thrpt:  [-16.529% -14.718% -12.909%]
+                        Performance has regressed.
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldair
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldair: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldair: Collecting 100 samples in estimated 2.2908 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Aldair/contains_par/Aldair: Analyzing
+bench2_algoritmos_pequeno_Aldair/contains_par/Aldair
+                        time:   [47.408 µs 51.661 µs 57.089 µs]
+                        thrpt:  [17.516 Melem/s 19.357 Melem/s 21.093 Melem/s]
+                 change:
+                        time:   [+7.2821% +21.432% +36.893%] (p = 0.00 < 0.05)
+                        thrpt:  [-26.950% -17.650% -6.7878%]
+                        Performance has regressed.
+
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/E
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/E: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/E: Collecting 100 samples in estimated 2.0387 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/E: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/E
+                        time:   [51.097 µs 51.610 µs 52.212 µs]
+                        thrpt:  [19.153 Melem/s 19.376 Melem/s 19.571 Melem/s]
+                 change:
+                        time:   [+9.0261% +10.647% +12.154%] (p = 0.00 < 0.05)
+                        thrpt:  [-10.837% -9.6224% -8.2789%]
+                        Performance has regressed.
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/E
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/E: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/E: Collecting 100 samples in estimated 2.2933 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/E: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/E
+                        time:   [199.10 µs 225.44 µs 249.79 µs]
+                        thrpt:  [4.0034 Melem/s 4.4357 Melem/s 5.0226 Melem/s]
+                 change:
+                        time:   [-10.930% +0.4346% +14.263%] (p = 0.95 > 0.05)
+                        thrpt:  [-12.482% -0.4327% +12.272%]
+                        No change in performance detected.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/E
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/E: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/E: Collecting 100 samples in estimated 2.1477 s (50k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/E: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/E
+                        time:   [42.216 µs 42.941 µs 43.657 µs]
+                        thrpt:  [22.906 Melem/s 23.288 Melem/s 23.687 Melem/s]
+                 change:
+                        time:   [+13.794% +15.153% +16.573%] (p = 0.00 < 0.05)
+                        thrpt:  [-14.217% -13.159% -12.122%]
+                        Performance has regressed.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/E
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/E: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/E: Collecting 100 samples in estimated 2.1352 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/E: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/E
+                        time:   [58.909 µs 64.638 µs 71.242 µs]
+                        thrpt:  [14.037 Melem/s 15.471 Melem/s 16.975 Melem/s]
+                 change:
+                        time:   [+12.141% +22.226% +33.383%] (p = 0.00 < 0.05)
+                        thrpt:  [-25.028% -18.184% -10.827%]
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/E
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/E: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/E: Collecting 100 samples in estimated 2.1314 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/E: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/E
+                        time:   [38.727 µs 39.069 µs 39.495 µs]
+                        thrpt:  [25.319 Melem/s 25.596 Melem/s 25.822 Melem/s]
+                 change:
+                        time:   [+7.1475% +8.9566% +10.673%] (p = 0.00 < 0.05)
+                        thrpt:  [-9.6441% -8.2204% -6.6707%]
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/E
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/E: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/E: Collecting 100 samples in estimated 2.0947 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/E: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/E
+                        time:   [50.882 µs 55.597 µs 60.576 µs]
+                        thrpt:  [16.508 Melem/s 17.986 Melem/s 19.653 Melem/s]
+                 change:
+                        time:   [-7.9409% -0.0075% +9.1559%] (p = 1.00 > 0.05)
+                        thrpt:  [-8.3879% +0.0075% +8.6258%]
+                        No change in performance detected.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Ed
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Ed: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Ed: Collecting 100 samples in estimated 2.2480 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Ed: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/Ed
+                        time:   [56.853 µs 58.453 µs 60.150 µs]
+                        thrpt:  [16.625 Melem/s 17.108 Melem/s 17.589 Melem/s]
+                 change:
+                        time:   [+8.1783% +10.489% +12.846%] (p = 0.00 < 0.05)
+                        thrpt:  [-11.384% -9.4934% -7.5600%]
+                        Performance has regressed.
+Found 10 outliers among 100 measurements (10.00%)
+  2 (2.00%) low mild
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Ed
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Ed: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Ed: Collecting 100 samples in estimated 2.1984 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Ed: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/Ed
+                        time:   [193.10 µs 213.63 µs 235.38 µs]
+                        thrpt:  [4.2485 Melem/s 4.6809 Melem/s 5.1787 Melem/s]
+                 change:
+                        time:   [-12.670% +1.2974% +15.667%] (p = 0.86 > 0.05)
+                        thrpt:  [-13.545% -1.2808% +14.509%]
+                        No change in performance detected.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Ed
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Ed: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Ed: Collecting 100 samples in estimated 2.1135 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Ed: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/Ed
+                        time:   [36.822 µs 36.914 µs 37.015 µs]
+                        thrpt:  [27.016 Melem/s 27.090 Melem/s 27.157 Melem/s]
+                 change:
+                        time:   [-1.5868% -0.9172% -0.2246%] (p = 0.01 < 0.05)
+                        thrpt:  [+0.2251% +0.9256% +1.6124%]
+                        Change within noise threshold.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Ed
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Ed: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Ed: Collecting 100 samples in estimated 2.1187 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Ed: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/Ed
+                        time:   [51.388 µs 56.702 µs 62.268 µs]
+                        thrpt:  [16.060 Melem/s 17.636 Melem/s 19.460 Melem/s]
+                 change:
+                        time:   [-26.743% -12.033% +2.6142%] (p = 0.18 > 0.05)
+                        thrpt:  [-2.5476% +13.679% +36.505%]
+                        No change in performance detected.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Ed
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Ed: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Ed: Collecting 100 samples in estimated 2.0281 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Ed: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/Ed
+                        time:   [66.008 µs 66.609 µs 67.205 µs]
+                        thrpt:  [14.880 Melem/s 15.013 Melem/s 15.150 Melem/s]
+                 change:
+                        time:   [+0.9532% +1.8256% +2.7787%] (p = 0.00 < 0.05)
+                        thrpt:  [-2.7036% -1.7928% -0.9442%]
+                        Change within noise threshold.
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Ed
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Ed: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Ed: Collecting 100 samples in estimated 2.3116 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Ed: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/Ed
+                        time:   [72.355 µs 80.892 µs 90.008 µs]
+                        thrpt:  [11.110 Melem/s 12.362 Melem/s 13.821 Melem/s]
+                 change:
+                        time:   [+78.022% +96.238% +116.22%] (p = 0.00 < 0.05)
+                        thrpt:  [-53.751% -49.041% -43.827%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edi
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edi: Collecting 100 samples in estimated 2.1474 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edi: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/Edi
+                        time:   [52.670 µs 53.899 µs 55.765 µs]
+                        thrpt:  [17.932 Melem/s 18.553 Melem/s 18.986 Melem/s]
+                 change:
+                        time:   [+6.0057% +7.8674% +10.638%] (p = 0.00 < 0.05)
+                        thrpt:  [-9.6149% -7.2936% -5.6654%]
+                        Performance has regressed.
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edi
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edi: Collecting 100 samples in estimated 3.1540 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edi: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/Edi
+                        time:   [222.34 µs 241.04 µs 260.33 µs]
+                        thrpt:  [3.8413 Melem/s 4.1488 Melem/s 4.4976 Melem/s]
+                 change:
+                        time:   [+2.6515% +10.778% +19.320%] (p = 0.01 < 0.05)
+                        thrpt:  [-16.192% -9.7291% -2.5830%]
+                        Performance has regressed.
+Found 10 outliers among 100 measurements (10.00%)
+  8 (8.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edi
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edi: Collecting 100 samples in estimated 2.0388 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edi: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edi
+                        time:   [37.483 µs 37.580 µs 37.693 µs]
+                        thrpt:  [26.530 Melem/s 26.610 Melem/s 26.679 Melem/s]
+                 change:
+                        time:   [+2.3201% +3.9660% +6.3809%] (p = 0.00 < 0.05)
+                        thrpt:  [-5.9982% -3.8147% -2.2675%]
+                        Performance has regressed.
+Found 12 outliers among 100 measurements (12.00%)
+  3 (3.00%) low mild
+  1 (1.00%) high mild
+  8 (8.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edi
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edi: Collecting 100 samples in estimated 2.2160 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edi: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/Edi
+                        time:   [57.077 µs 64.623 µs 72.396 µs]
+                        thrpt:  [13.813 Melem/s 15.474 Melem/s 17.520 Melem/s]
+                 change:
+                        time:   [+28.846% +41.146% +55.784%] (p = 0.00 < 0.05)
+                        thrpt:  [-35.809% -29.152% -22.388%]
+                        Performance has regressed.
+Found 8 outliers among 100 measurements (8.00%)
+  6 (6.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edi
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edi: Collecting 100 samples in estimated 2.0146 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edi: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/Edi
+                        time:   [60.526 µs 61.164 µs 61.950 µs]
+                        thrpt:  [16.142 Melem/s 16.350 Melem/s 16.522 Melem/s]
+                 change:
+                        time:   [-23.754% -21.017% -17.915%] (p = 0.00 < 0.05)
+                        thrpt:  [+21.824% +26.610% +31.155%]
+                        Performance has improved.
+Found 18 outliers among 100 measurements (18.00%)
+  18 (18.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edi
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edi: Collecting 100 samples in estimated 2.1652 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edi: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/Edi
+                        time:   [53.623 µs 60.423 µs 68.372 µs]
+                        thrpt:  [14.626 Melem/s 16.550 Melem/s 18.649 Melem/s]
+                 change:
+                        time:   [+3.0427% +18.075% +34.361%] (p = 0.01 < 0.05)
+                        thrpt:  [-25.574% -15.308% -2.9528%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edin
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edin: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edin: Collecting 100 samples in estimated 2.2493 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edin: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/Edin
+                        time:   [51.148 µs 51.519 µs 51.992 µs]
+                        thrpt:  [19.234 Melem/s 19.410 Melem/s 19.551 Melem/s]
+                 change:
+                        time:   [-6.0081% -4.1770% -2.3049%] (p = 0.00 < 0.05)
+                        thrpt:  [+2.3593% +4.3590% +6.3921%]
+                        Performance has improved.
+Found 12 outliers among 100 measurements (12.00%)
+  8 (8.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edin
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edin: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edin: Collecting 100 samples in estimated 3.2822 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edin: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/Edin
+                        time:   [223.07 µs 248.04 µs 274.72 µs]
+                        thrpt:  [3.6400 Melem/s 4.0317 Melem/s 4.4828 Melem/s]
+                 change:
+                        time:   [-17.357% -6.9440% +3.0641%] (p = 0.20 > 0.05)
+                        thrpt:  [-2.9730% +7.4621% +21.002%]
+                        No change in performance detected.
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edin
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edin: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edin: Collecting 100 samples in estimated 2.0694 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edin: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edin
+                        time:   [37.564 µs 37.708 µs 37.848 µs]
+                        thrpt:  [26.421 Melem/s 26.520 Melem/s 26.622 Melem/s]
+                 change:
+                        time:   [-8.1111% -4.3506% -1.1473%] (p = 0.01 < 0.05)
+                        thrpt:  [+1.1606% +4.5485% +8.8271%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edin
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edin: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edin: Collecting 100 samples in estimated 2.1583 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edin: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/Edin
+                        time:   [36.772 µs 39.007 µs 41.624 µs]
+                        thrpt:  [24.024 Melem/s 25.636 Melem/s 27.194 Melem/s]
+                 change:
+                        time:   [-39.955% -33.582% -27.053%] (p = 0.00 < 0.05)
+                        thrpt:  [+37.087% +50.562% +66.541%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edin
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edin: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edin: Collecting 100 samples in estimated 2.1507 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edin: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/Edin
+                        time:   [53.473 µs 53.586 µs 53.700 µs]
+                        thrpt:  [18.622 Melem/s 18.662 Melem/s 18.701 Melem/s]
+                 change:
+                        time:   [-22.399% -21.361% -20.409%] (p = 0.00 < 0.05)
+                        thrpt:  [+25.643% +27.163% +28.865%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edin
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edin: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edin: Collecting 100 samples in estimated 2.1614 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edin: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/Edin
+                        time:   [47.128 µs 50.174 µs 53.511 µs]
+                        thrpt:  [18.688 Melem/s 19.931 Melem/s 21.219 Melem/s]
+                 change:
+                        time:   [-5.4243% +7.2776% +23.813%] (p = 0.39 > 0.05)
+                        thrpt:  [-19.233% -6.7839% +5.7354%]
+                        No change in performance detected.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edins
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edins: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edins: Collecting 100 samples in estimated 2.1107 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edins: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/Edins
+                        time:   [81.938 µs 82.374 µs 82.891 µs]
+                        thrpt:  [12.064 Melem/s 12.140 Melem/s 12.204 Melem/s]
+                 change:
+                        time:   [-10.334% -8.3178% -6.2172%] (p = 0.00 < 0.05)
+                        thrpt:  [+6.6293% +9.0725% +11.525%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edins
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edins: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edins: Collecting 100 samples in estimated 3.5116 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edins: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/Edins
+                        time:   [339.67 µs 347.72 µs 355.87 µs]
+                        thrpt:  [2.8100 Melem/s 2.8759 Melem/s 2.9440 Melem/s]
+                 change:
+                        time:   [+0.6273% +7.1372% +13.786%] (p = 0.03 < 0.05)
+                        thrpt:  [-12.116% -6.6617% -0.6234%]
+                        Change within noise threshold.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edins
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edins: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edins: Collecting 100 samples in estimated 2.0115 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edins: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edins
+                        time:   [41.221 µs 41.315 µs 41.420 µs]
+                        thrpt:  [24.143 Melem/s 24.204 Melem/s 24.259 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edins
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edins: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edins: Collecting 100 samples in estimated 2.1104 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edins: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/Edins
+                        time:   [37.209 µs 38.711 µs 40.433 µs]
+                        thrpt:  [24.732 Melem/s 25.832 Melem/s 26.875 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edins
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edins: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edins: Collecting 100 samples in estimated 2.0362 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edins: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/Edins
+                        time:   [49.073 µs 49.580 µs 50.231 µs]
+                        thrpt:  [19.908 Melem/s 20.170 Melem/s 20.378 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edins
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edins: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edins: Collecting 100 samples in estimated 2.0753 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edins: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/Edins
+                        time:   [45.550 µs 48.218 µs 51.248 µs]
+                        thrpt:  [19.513 Melem/s 20.739 Melem/s 21.954 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinso
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinso: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinso: Collecting 100 samples in estimated 2.2255 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinso: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/Edinso
+                        time:   [85.444 µs 86.362 µs 87.391 µs]
+                        thrpt:  [11.443 Melem/s 11.579 Melem/s 11.704 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinso
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinso: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinso: Collecting 100 samples in estimated 3.9746 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinso: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/Edinso
+                        time:   [318.28 µs 333.39 µs 349.59 µs]
+                        thrpt:  [2.8605 Melem/s 2.9995 Melem/s 3.1419 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  2 (2.00%) low mild
+  5 (5.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinso
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinso: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinso: Collecting 100 samples in estimated 2.0508 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinso: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinso
+                        time:   [35.318 µs 35.571 µs 35.880 µs]
+                        thrpt:  [27.870 Melem/s 28.113 Melem/s 28.314 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinso
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinso: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinso: Collecting 100 samples in estimated 2.0466 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinso: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinso
+                        time:   [36.228 µs 38.433 µs 41.208 µs]
+                        thrpt:  [24.267 Melem/s 26.020 Melem/s 27.603 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinso
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinso: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinso: Collecting 100 samples in estimated 2.1881 s (50k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinso: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/Edinso
+                        time:   [42.299 µs 42.709 µs 43.441 µs]
+                        thrpt:  [23.020 Melem/s 23.414 Melem/s 23.641 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinso
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinso: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinso: Collecting 100 samples in estimated 2.0283 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinso: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/Edinso
+                        time:   [36.593 µs 37.718 µs 38.995 µs]
+                        thrpt:  [25.644 Melem/s 26.512 Melem/s 27.328 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinson
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinson: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinson: Collecting 100 samples in estimated 2.2691 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_seq/Edinson: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_seq/Edinson
+                        time:   [74.595 µs 75.220 µs 76.116 µs]
+                        thrpt:  [13.138 Melem/s 13.294 Melem/s 13.406 Melem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  8 (8.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinson
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinson: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinson: Collecting 100 samples in estimated 3.2929 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/regex_par/Edinson: Analyzing
+bench2_algoritmos_pequeno_Edinson/regex_par/Edinson
+                        time:   [311.84 µs 321.93 µs 332.11 µs]
+                        thrpt:  [3.0110 Melem/s 3.1062 Melem/s 3.2068 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinson
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinson: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinson: Collecting 100 samples in estimated 2.0575 s (61k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinson: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_seq/Edinson
+                        time:   [33.280 µs 33.379 µs 33.480 µs]
+                        thrpt:  [29.869 Melem/s 29.959 Melem/s 30.048 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinson
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinson: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinson: Collecting 100 samples in estimated 2.2444 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinson: Analyzing
+bench2_algoritmos_pequeno_Edinson/starts_with_par/Edinson
+                        time:   [35.755 µs 38.344 µs 41.602 µs]
+                        thrpt:  [24.037 Melem/s 26.080 Melem/s 27.968 Melem/s]
+Found 15 outliers among 100 measurements (15.00%)
+  5 (5.00%) high mild
+  10 (10.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinson
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinson: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinson: Collecting 100 samples in estimated 2.1620 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_seq/Edinson: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_seq/Edinson
+                        time:   [38.134 µs 38.509 µs 39.185 µs]
+                        thrpt:  [25.520 Melem/s 25.968 Melem/s 26.223 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinson
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinson: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinson: Collecting 100 samples in estimated 2.1834 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Edinson/contains_par/Edinson: Analyzing
+bench2_algoritmos_pequeno_Edinson/contains_par/Edinson
+                        time:   [40.357 µs 42.528 µs 44.746 µs]
+                        thrpt:  [22.348 Melem/s 23.514 Melem/s 24.779 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/A
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/A: Collecting 100 samples in estimated 2.2397 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/A: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/A
+                        time:   [48.378 µs 48.688 µs 49.021 µs]
+                        thrpt:  [20.399 Melem/s 20.539 Melem/s 20.670 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/A
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/A: Collecting 100 samples in estimated 2.5202 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/A: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/A
+                        time:   [228.98 µs 235.65 µs 242.04 µs]
+                        thrpt:  [4.1315 Melem/s 4.2436 Melem/s 4.3671 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/A
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/A: Collecting 100 samples in estimated 2.0856 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/A: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/A
+                        time:   [36.614 µs 36.763 µs 36.910 µs]
+                        thrpt:  [27.093 Melem/s 27.201 Melem/s 27.312 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/A
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/A: Collecting 100 samples in estimated 2.2329 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/A: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/A
+                        time:   [38.164 µs 40.259 µs 42.537 µs]
+                        thrpt:  [23.509 Melem/s 24.839 Melem/s 26.202 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/A
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/A: Collecting 100 samples in estimated 2.0259 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/A: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/A
+                        time:   [36.100 µs 36.193 µs 36.282 µs]
+                        thrpt:  [27.562 Melem/s 27.630 Melem/s 27.701 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/A
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/A: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/A: Collecting 100 samples in estimated 2.3147 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/A: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/A
+                        time:   [45.828 µs 48.687 µs 51.755 µs]
+                        thrpt:  [19.322 Melem/s 20.540 Melem/s 21.821 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ah
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ah: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ah: Collecting 100 samples in estimated 2.0789 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ah: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/Ah
+                        time:   [49.482 µs 49.929 µs 50.434 µs]
+                        thrpt:  [19.828 Melem/s 20.028 Melem/s 20.210 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ah
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ah: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ah: Collecting 100 samples in estimated 2.7519 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ah: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/Ah
+                        time:   [264.40 µs 297.52 µs 331.75 µs]
+                        thrpt:  [3.0143 Melem/s 3.3611 Melem/s 3.7822 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ah
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ah: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ah: Collecting 100 samples in estimated 2.1108 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ah: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ah
+                        time:   [37.133 µs 37.372 µs 37.659 µs]
+                        thrpt:  [26.554 Melem/s 26.758 Melem/s 26.930 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) high mild
+  6 (6.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ah
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ah: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ah: Collecting 100 samples in estimated 2.2872 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ah: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ah
+                        time:   [46.261 µs 50.792 µs 55.743 µs]
+                        thrpt:  [17.940 Melem/s 19.688 Melem/s 21.617 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ah
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ah: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ah: Collecting 100 samples in estimated 2.1673 s (20k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ah: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/Ah
+                        time:   [93.956 µs 94.222 µs 94.498 µs]
+                        thrpt:  [10.582 Melem/s 10.613 Melem/s 10.643 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ah
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ah: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ah: Collecting 100 samples in estimated 2.0032 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ah: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/Ah
+                        time:   [70.063 µs 79.304 µs 88.882 µs]
+                        thrpt:  [11.251 Melem/s 12.610 Melem/s 14.273 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahi
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahi: Collecting 100 samples in estimated 2.1374 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahi: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahi
+                        time:   [49.718 µs 49.901 µs 50.118 µs]
+                        thrpt:  [19.953 Melem/s 20.040 Melem/s 20.113 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  8 (8.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahi
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahi: Collecting 100 samples in estimated 2.5658 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahi: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/Ahi
+                        time:   [246.19 µs 256.99 µs 268.73 µs]
+                        thrpt:  [3.7213 Melem/s 3.8911 Melem/s 4.0619 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahi
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahi: Collecting 100 samples in estimated 2.0319 s (50k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahi: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahi
+                        time:   [37.862 µs 38.102 µs 38.372 µs]
+                        thrpt:  [26.061 Melem/s 26.245 Melem/s 26.412 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahi
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahi: Collecting 100 samples in estimated 2.2087 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahi: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahi
+                        time:   [46.556 µs 49.932 µs 53.818 µs]
+                        thrpt:  [18.581 Melem/s 20.027 Melem/s 21.480 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahi
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahi: Collecting 100 samples in estimated 2.0781 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahi: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahi
+                        time:   [58.553 µs 59.028 µs 59.761 µs]
+                        thrpt:  [16.733 Melem/s 16.941 Melem/s 17.079 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahi
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahi: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahi: Collecting 100 samples in estimated 2.0334 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahi: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/Ahi
+                        time:   [59.986 µs 66.047 µs 72.861 µs]
+                        thrpt:  [13.725 Melem/s 15.141 Melem/s 16.671 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  7 (7.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahil
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahil: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahil: Collecting 100 samples in estimated 2.0756 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahil: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahil
+                        time:   [50.594 µs 50.878 µs 51.219 µs]
+                        thrpt:  [19.524 Melem/s 19.655 Melem/s 19.765 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  3 (3.00%) high mild
+  6 (6.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahil
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahil: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahil: Collecting 100 samples in estimated 2.5627 s (15k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahil: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/Ahil
+                        time:   [163.27 µs 181.53 µs 200.74 µs]
+                        thrpt:  [4.9817 Melem/s 5.5088 Melem/s 6.1248 Melem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  7 (7.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahil
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahil: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahil: Collecting 100 samples in estimated 2.0943 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahil: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahil
+                        time:   [37.763 µs 37.920 µs 38.076 µs]
+                        thrpt:  [26.263 Melem/s 26.371 Melem/s 26.481 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahil
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahil: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahil: Collecting 100 samples in estimated 2.1171 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahil: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahil
+                        time:   [43.298 µs 48.418 µs 54.125 µs]
+                        thrpt:  [18.476 Melem/s 20.653 Melem/s 23.096 Melem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  8 (8.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahil
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahil: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahil: Collecting 100 samples in estimated 2.0271 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahil: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahil
+                        time:   [58.027 µs 58.298 µs 58.557 µs]
+                        thrpt:  [17.077 Melem/s 17.153 Melem/s 17.233 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahil
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahil: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahil: Collecting 100 samples in estimated 2.0412 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahil: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/Ahil
+                        time:   [43.372 µs 45.522 µs 48.228 µs]
+                        thrpt:  [20.735 Melem/s 21.967 Melem/s 23.057 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilt
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilt: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilt: Collecting 100 samples in estimated 2.1527 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilt: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilt
+                        time:   [50.307 µs 50.561 µs 50.846 µs]
+                        thrpt:  [19.667 Melem/s 19.778 Melem/s 19.878 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilt
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilt: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilt: Collecting 100 samples in estimated 2.5010 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilt: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilt
+                        time:   [207.55 µs 222.06 µs 237.33 µs]
+                        thrpt:  [4.2135 Melem/s 4.5032 Melem/s 4.8181 Melem/s]
+Found 18 outliers among 100 measurements (18.00%)
+  6 (6.00%) low mild
+  3 (3.00%) high mild
+  9 (9.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilt
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilt: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilt: Collecting 100 samples in estimated 2.0526 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilt: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilt
+                        time:   [35.957 µs 36.086 µs 36.239 µs]
+                        thrpt:  [27.595 Melem/s 27.712 Melem/s 27.811 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilt
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilt: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilt: Collecting 100 samples in estimated 2.0633 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilt: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilt
+                        time:   [46.420 µs 52.396 µs 59.080 µs]
+                        thrpt:  [16.926 Melem/s 19.086 Melem/s 21.542 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilt
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilt: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilt: Collecting 100 samples in estimated 2.1959 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilt: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilt
+                        time:   [47.658 µs 47.741 µs 47.828 µs]
+                        thrpt:  [20.908 Melem/s 20.946 Melem/s 20.983 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilt
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilt: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilt: Collecting 100 samples in estimated 2.0044 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilt: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilt
+                        time:   [47.540 µs 51.259 µs 55.156 µs]
+                        thrpt:  [18.131 Melem/s 19.509 Melem/s 21.035 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilto
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilto: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilto: Collecting 100 samples in estimated 2.0585 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilto: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilto
+                        time:   [49.788 µs 50.073 µs 50.380 µs]
+                        thrpt:  [19.849 Melem/s 19.971 Melem/s 20.085 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilto
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilto: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilto: Collecting 100 samples in estimated 2.5463 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilto: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilto
+                        time:   [223.93 µs 243.70 µs 264.50 µs]
+                        thrpt:  [3.7807 Melem/s 4.1034 Melem/s 4.4656 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  5 (5.00%) low mild
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilto
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilto: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilto: Collecting 100 samples in estimated 2.1481 s (61k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilto: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilto
+                        time:   [35.262 µs 35.399 µs 35.545 µs]
+                        thrpt:  [28.133 Melem/s 28.249 Melem/s 28.359 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilto
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilto: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilto: Collecting 100 samples in estimated 2.2135 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilto: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilto
+                        time:   [58.699 µs 63.746 µs 68.875 µs]
+                        thrpt:  [14.519 Melem/s 15.687 Melem/s 17.036 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilto
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilto: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilto: Collecting 100 samples in estimated 2.1861 s (50k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilto: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilto
+                        time:   [43.335 µs 43.471 µs 43.613 µs]
+                        thrpt:  [22.929 Melem/s 23.004 Melem/s 23.076 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilto
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilto: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilto: Collecting 100 samples in estimated 2.3354 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilto: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilto
+                        time:   [49.608 µs 54.149 µs 58.940 µs]
+                        thrpt:  [16.967 Melem/s 18.468 Melem/s 20.158 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilton
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilton: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilton: Collecting 100 samples in estimated 2.0681 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilton: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_seq/Ahilton
+                        time:   [45.731 µs 46.253 µs 46.766 µs]
+                        thrpt:  [21.383 Melem/s 21.620 Melem/s 21.867 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilton
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilton: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilton: Collecting 100 samples in estimated 2.5281 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilton: Analyzing
+bench2_algoritmos_pequeno_Ahilton/regex_par/Ahilton
+                        time:   [91.901 µs 100.30 µs 111.02 µs]
+                        thrpt:  [9.0077 Melem/s 9.9696 Melem/s 10.881 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  6 (6.00%) high mild
+  7 (7.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilton
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilton: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilton: Collecting 100 samples in estimated 2.1104 s (61k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilton: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_seq/Ahilton
+                        time:   [34.324 µs 34.488 µs 34.668 µs]
+                        thrpt:  [28.845 Melem/s 28.996 Melem/s 29.134 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilton
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilton: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilton: Collecting 100 samples in estimated 2.3634 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilton: Analyzing
+bench2_algoritmos_pequeno_Ahilton/starts_with_par/Ahilton
+                        time:   [59.730 µs 64.482 µs 69.282 µs]
+                        thrpt:  [14.434 Melem/s 15.508 Melem/s 16.742 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilton
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilton: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilton: Collecting 100 samples in estimated 2.1723 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilton: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_seq/Ahilton
+                        time:   [39.695 µs 39.887 µs 40.098 µs]
+                        thrpt:  [24.939 Melem/s 25.071 Melem/s 25.192 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  2 (2.00%) high mild
+  6 (6.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilton
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilton: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilton: Collecting 100 samples in estimated 2.2654 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilton: Analyzing
+bench2_algoritmos_pequeno_Ahilton/contains_par/Ahilton
+                        time:   [52.268 µs 55.329 µs 58.908 µs]
+                        thrpt:  [16.976 Melem/s 18.074 Melem/s 19.132 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/R
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/R: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/R: Collecting 100 samples in estimated 2.2428 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/R: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_seq/R
+                        time:   [47.750 µs 48.058 µs 48.388 µs]
+                        thrpt:  [20.666 Melem/s 20.808 Melem/s 20.943 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/R
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/R: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/R: Collecting 100 samples in estimated 2.7618 s (15k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/R: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_par/R
+                        time:   [224.93 µs 234.77 µs 244.64 µs]
+                        thrpt:  [4.0877 Melem/s 4.2595 Melem/s 4.4458 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/R
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/R: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/R: Collecting 100 samples in estimated 2.0594 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/R: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_seq/R
+                        time:   [37.433 µs 37.600 µs 37.761 µs]
+                        thrpt:  [26.482 Melem/s 26.596 Melem/s 26.714 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/R
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/R: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/R: Collecting 100 samples in estimated 2.1007 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/R: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_par/R
+                        time:   [57.574 µs 61.828 µs 66.468 µs]
+                        thrpt:  [15.045 Melem/s 16.174 Melem/s 17.369 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/R
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/R: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/R: Collecting 100 samples in estimated 2.1733 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/R: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_seq/R
+                        time:   [40.151 µs 40.913 µs 41.686 µs]
+                        thrpt:  [23.989 Melem/s 24.442 Melem/s 24.906 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/R
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/R: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/R: Collecting 100 samples in estimated 2.1897 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/R: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_par/R
+                        time:   [38.719 µs 40.572 µs 42.810 µs]
+                        thrpt:  [23.359 Melem/s 24.647 Melem/s 25.827 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Re
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Re: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Re: Collecting 100 samples in estimated 2.1736 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Re: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_seq/Re
+                        time:   [47.572 µs 47.859 µs 48.206 µs]
+                        thrpt:  [20.744 Melem/s 20.895 Melem/s 21.021 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  8 (8.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Re
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Re: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Re: Collecting 100 samples in estimated 2.9639 s (15k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Re: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_par/Re
+                        time:   [225.75 µs 235.04 µs 244.84 µs]
+                        thrpt:  [4.0843 Melem/s 4.2546 Melem/s 4.4297 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Re
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Re: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Re: Collecting 100 samples in estimated 2.0562 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Re: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_seq/Re
+                        time:   [36.637 µs 36.712 µs 36.796 µs]
+                        thrpt:  [27.177 Melem/s 27.239 Melem/s 27.295 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Re
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Re: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Re: Collecting 100 samples in estimated 2.0773 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Re: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_par/Re
+                        time:   [36.732 µs 38.197 µs 39.955 µs]
+                        thrpt:  [25.028 Melem/s 26.180 Melem/s 27.224 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Re
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Re: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Re: Collecting 100 samples in estimated 2.2248 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Re: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_seq/Re
+                        time:   [62.575 µs 62.721 µs 62.872 µs]
+                        thrpt:  [15.905 Melem/s 15.944 Melem/s 15.981 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Re
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Re: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Re: Collecting 100 samples in estimated 2.3062 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Re: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_par/Re
+                        time:   [52.706 µs 58.314 µs 63.878 µs]
+                        thrpt:  [15.655 Melem/s 17.148 Melem/s 18.973 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Ren
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Ren: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Ren: Collecting 100 samples in estimated 2.0373 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Ren: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_seq/Ren
+                        time:   [49.939 µs 50.235 µs 50.544 µs]
+                        thrpt:  [19.785 Melem/s 19.907 Melem/s 20.025 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Ren
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Ren: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Ren: Collecting 100 samples in estimated 2.5270 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Ren: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_par/Ren
+                        time:   [258.44 µs 274.10 µs 291.36 µs]
+                        thrpt:  [3.4322 Melem/s 3.6484 Melem/s 3.8694 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  7 (7.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Ren
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Ren: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Ren: Collecting 100 samples in estimated 2.1299 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Ren: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_seq/Ren
+                        time:   [41.060 µs 43.254 µs 45.345 µs]
+                        thrpt:  [22.053 Melem/s 23.119 Melem/s 24.354 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  1 (1.00%) high mild
+  12 (12.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Ren
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Ren: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Ren: Collecting 100 samples in estimated 2.0432 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Ren: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_par/Ren
+                        time:   [59.892 µs 66.437 µs 73.189 µs]
+                        thrpt:  [13.663 Melem/s 15.052 Melem/s 16.697 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Ren
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Ren: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Ren: Collecting 100 samples in estimated 2.0776 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Ren: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_seq/Ren
+                        time:   [58.676 µs 58.891 µs 59.129 µs]
+                        thrpt:  [16.912 Melem/s 16.981 Melem/s 17.043 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Ren
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Ren: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Ren: Collecting 100 samples in estimated 2.1764 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Ren: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_par/Ren
+                        time:   [49.605 µs 55.514 µs 62.906 µs]
+                        thrpt:  [15.897 Melem/s 18.014 Melem/s 20.159 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  6 (6.00%) high mild
+  7 (7.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renz
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renz: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renz: Collecting 100 samples in estimated 2.0183 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renz: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_seq/Renz
+                        time:   [49.400 µs 49.672 µs 50.004 µs]
+                        thrpt:  [19.999 Melem/s 20.132 Melem/s 20.243 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renz
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renz: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renz: Collecting 100 samples in estimated 2.5187 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renz: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_par/Renz
+                        time:   [255.13 µs 275.29 µs 296.87 µs]
+                        thrpt:  [3.3685 Melem/s 3.6325 Melem/s 3.9196 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low mild
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renz
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renz: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renz: Collecting 100 samples in estimated 2.1733 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renz: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renz
+                        time:   [38.972 µs 39.172 µs 39.416 µs]
+                        thrpt:  [25.370 Melem/s 25.528 Melem/s 25.660 Melem/s]
+Found 24 outliers among 100 measurements (24.00%)
+  24 (24.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renz
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renz: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renz: Collecting 100 samples in estimated 2.2524 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renz: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_par/Renz
+                        time:   [51.932 µs 56.318 µs 61.216 µs]
+                        thrpt:  [16.336 Melem/s 17.756 Melem/s 19.256 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renz
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renz: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renz: Collecting 100 samples in estimated 2.1879 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renz: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_seq/Renz
+                        time:   [53.192 µs 53.316 µs 53.448 µs]
+                        thrpt:  [18.710 Melem/s 18.756 Melem/s 18.800 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renz
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renz: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renz: Collecting 100 samples in estimated 2.2976 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renz: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_par/Renz
+                        time:   [50.045 µs 53.786 µs 58.569 µs]
+                        thrpt:  [17.074 Melem/s 18.592 Melem/s 19.982 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  8 (8.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renzo
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renzo: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renzo: Collecting 100 samples in estimated 2.0313 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_seq/Renzo: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_seq/Renzo
+                        time:   [49.808 µs 50.085 µs 50.432 µs]
+                        thrpt:  [19.829 Melem/s 19.966 Melem/s 20.077 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renzo
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renzo: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renzo: Collecting 100 samples in estimated 2.3220 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/regex_par/Renzo: Analyzing
+bench2_algoritmos_pequeno_Renzo/regex_par/Renzo
+                        time:   [237.27 µs 248.39 µs 259.76 µs]
+                        thrpt:  [3.8497 Melem/s 4.0259 Melem/s 4.2147 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renzo
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renzo: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renzo: Collecting 100 samples in estimated 2.0123 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renzo: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_seq/Renzo
+                        time:   [36.054 µs 36.128 µs 36.201 µs]
+                        thrpt:  [27.624 Melem/s 27.680 Melem/s 27.736 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renzo
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renzo: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renzo: Collecting 100 samples in estimated 2.2485 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/starts_with_par/Renzo: Analyzing
+bench2_algoritmos_pequeno_Renzo/starts_with_par/Renzo
+                        time:   [36.706 µs 37.811 µs 39.033 µs]
+                        thrpt:  [25.619 Melem/s 26.447 Melem/s 27.244 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renzo
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renzo: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renzo: Collecting 100 samples in estimated 2.0224 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_seq/Renzo: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_seq/Renzo
+                        time:   [49.176 µs 49.322 µs 49.487 µs]
+                        thrpt:  [20.207 Melem/s 20.275 Melem/s 20.335 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renzo
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renzo: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renzo: Collecting 100 samples in estimated 2.1773 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Renzo/contains_par/Renzo: Analyzing
+bench2_algoritmos_pequeno_Renzo/contains_par/Renzo
+                        time:   [46.220 µs 50.555 µs 54.786 µs]
+                        thrpt:  [18.253 Melem/s 19.781 Melem/s 21.636 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/M
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/M: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/M: Collecting 100 samples in estimated 2.2096 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/M: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_seq/M
+                        time:   [47.660 µs 47.921 µs 48.217 µs]
+                        thrpt:  [20.740 Melem/s 20.868 Melem/s 20.982 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/M
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/M: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/M: Collecting 100 samples in estimated 2.5690 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/M: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_par/M
+                        time:   [112.71 µs 115.86 µs 119.29 µs]
+                        thrpt:  [8.3830 Melem/s 8.6312 Melem/s 8.8726 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/M
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/M: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/M: Collecting 100 samples in estimated 2.1086 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/M: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_seq/M
+                        time:   [40.572 µs 41.340 µs 41.982 µs]
+                        thrpt:  [23.820 Melem/s 24.190 Melem/s 24.648 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/M
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/M: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/M: Collecting 100 samples in estimated 2.2264 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/M: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_par/M
+                        time:   [66.065 µs 71.842 µs 77.759 µs]
+                        thrpt:  [12.860 Melem/s 13.919 Melem/s 15.137 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/M
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/M: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/M: Collecting 100 samples in estimated 2.0324 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/M: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_seq/M
+                        time:   [39.638 µs 40.316 µs 41.104 µs]
+                        thrpt:  [24.329 Melem/s 24.804 Melem/s 25.228 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  12 (12.00%) low mild
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/M
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/M: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/M: Collecting 100 samples in estimated 2.1559 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/M: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_par/M
+                        time:   [57.056 µs 61.877 µs 67.087 µs]
+                        thrpt:  [14.906 Melem/s 16.161 Melem/s 17.527 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Ma
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Ma: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Ma: Collecting 100 samples in estimated 2.0170 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Ma: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_seq/Ma
+                        time:   [52.693 µs 53.927 µs 55.054 µs]
+                        thrpt:  [18.164 Melem/s 18.544 Melem/s 18.978 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Ma
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Ma: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Ma: Collecting 100 samples in estimated 2.7931 s (15k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Ma: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_par/Ma
+                        time:   [232.81 µs 246.60 µs 260.40 µs]
+                        thrpt:  [3.8403 Melem/s 4.0552 Melem/s 4.2953 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Ma
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Ma: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Ma: Collecting 100 samples in estimated 2.1522 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Ma: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_seq/Ma
+                        time:   [38.313 µs 38.499 µs 38.688 µs]
+                        thrpt:  [25.848 Melem/s 25.974 Melem/s 26.101 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Ma
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Ma: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Ma: Collecting 100 samples in estimated 2.1544 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Ma: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_par/Ma
+                        time:   [41.194 µs 43.370 µs 45.666 µs]
+                        thrpt:  [21.898 Melem/s 23.058 Melem/s 24.276 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Ma
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Ma: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Ma: Collecting 100 samples in estimated 2.2204 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Ma: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_seq/Ma
+                        time:   [62.716 µs 62.937 µs 63.154 µs]
+                        thrpt:  [15.834 Melem/s 15.889 Melem/s 15.945 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Ma
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Ma: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Ma: Collecting 100 samples in estimated 2.4033 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Ma: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_par/Ma
+                        time:   [64.460 µs 70.836 µs 77.206 µs]
+                        thrpt:  [12.952 Melem/s 14.117 Melem/s 15.514 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mai
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mai: Collecting 100 samples in estimated 2.0743 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mai: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_seq/Mai
+                        time:   [57.138 µs 57.723 µs 58.327 µs]
+                        thrpt:  [17.145 Melem/s 17.324 Melem/s 17.502 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mai
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mai: Collecting 100 samples in estimated 2.0646 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mai: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_par/Mai
+                        time:   [198.48 µs 220.82 µs 243.83 µs]
+                        thrpt:  [4.1013 Melem/s 4.5285 Melem/s 5.0382 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mai
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mai: Collecting 100 samples in estimated 2.1106 s (50k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mai: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_seq/Mai
+                        time:   [41.192 µs 41.624 µs 42.017 µs]
+                        thrpt:  [23.800 Melem/s 24.025 Melem/s 24.277 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  5 (5.00%) low mild
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mai
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mai: Collecting 100 samples in estimated 2.0444 s (25k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mai: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_par/Mai
+                        time:   [43.765 µs 47.006 µs 50.371 µs]
+                        thrpt:  [19.853 Melem/s 21.274 Melem/s 22.849 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mai
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mai: Collecting 100 samples in estimated 2.0725 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mai: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_seq/Mai
+                        time:   [58.373 µs 59.083 µs 60.310 µs]
+                        thrpt:  [16.581 Melem/s 16.925 Melem/s 17.131 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mai
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mai: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mai: Collecting 100 samples in estimated 2.5742 s (20k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mai: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_par/Mai
+                        time:   [99.232 µs 109.81 µs 120.27 µs]
+                        thrpt:  [8.3144 Melem/s 9.1069 Melem/s 10.077 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mait
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mait: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mait: Collecting 100 samples in estimated 2.1440 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Mait: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_seq/Mait
+                        time:   [52.088 µs 52.716 µs 53.488 µs]
+                        thrpt:  [18.696 Melem/s 18.970 Melem/s 19.198 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mait
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mait: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mait: Collecting 100 samples in estimated 2.8013 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Mait: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_par/Mait
+                        time:   [257.58 µs 269.05 µs 281.42 µs]
+                        thrpt:  [3.5534 Melem/s 3.7168 Melem/s 3.8822 Melem/s]
+Found 20 outliers among 100 measurements (20.00%)
+  10 (10.00%) low mild
+  4 (4.00%) high mild
+  6 (6.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mait
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mait: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mait: Collecting 100 samples in estimated 2.0404 s (56k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Mait: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_seq/Mait
+                        time:   [36.635 µs 36.720 µs 36.807 µs]
+                        thrpt:  [27.169 Melem/s 27.233 Melem/s 27.296 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mait
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mait: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mait: Collecting 100 samples in estimated 2.2639 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Mait: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_par/Mait
+                        time:   [45.973 µs 50.161 µs 54.782 µs]
+                        thrpt:  [18.254 Melem/s 19.936 Melem/s 21.752 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mait
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mait: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mait: Collecting 100 samples in estimated 2.2412 s (35k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Mait: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_seq/Mait
+                        time:   [57.939 µs 59.995 µs 62.220 µs]
+                        thrpt:  [16.072 Melem/s 16.668 Melem/s 17.259 Melem/s]
+Found 19 outliers among 100 measurements (19.00%)
+  14 (14.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mait
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mait: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mait: Collecting 100 samples in estimated 2.2058 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_par/Mait: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_par/Mait
+                        time:   [60.509 µs 66.429 µs 72.615 µs]
+                        thrpt:  [13.771 Melem/s 15.054 Melem/s 16.526 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Maite
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Maite: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Maite: Collecting 100 samples in estimated 2.2752 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_seq/Maite: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_seq/Maite
+                        time:   [56.034 µs 57.315 µs 58.512 µs]
+                        thrpt:  [17.090 Melem/s 17.447 Melem/s 17.846 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Maite
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Maite: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Maite: Collecting 100 samples in estimated 2.8213 s (10k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/regex_par/Maite: Analyzing
+bench2_algoritmos_pequeno_Maite/regex_par/Maite
+                        time:   [220.68 µs 225.92 µs 231.82 µs]
+                        thrpt:  [4.3136 Melem/s 4.4263 Melem/s 4.5315 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Maite
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Maite: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Maite: Collecting 100 samples in estimated 2.2300 s (45k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_seq/Maite: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_seq/Maite
+                        time:   [41.444 µs 41.640 µs 41.889 µs]
+                        thrpt:  [23.872 Melem/s 24.016 Melem/s 24.129 Melem/s]
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Maite
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Maite: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Maite: Collecting 100 samples in estimated 2.0101 s (40k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/starts_with_par/Maite: Analyzing
+bench2_algoritmos_pequeno_Maite/starts_with_par/Maite
+                        time:   [34.481 µs 35.267 µs 36.207 µs]
+                        thrpt:  [27.619 Melem/s 28.355 Melem/s 29.002 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Maite
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Maite: Warming up for 1.0000 s
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Maite: Collecting 100 samples in estimated 2.0255 s (30k iterations)
+Benchmarking bench2_algoritmos_pequeno_Maite/contains_seq/Maite: Analyzing
+bench2_algoritmos_pequeno_Maite/contains_seq/Maite
+                        time:   [48.057 µs 48.166 µs 48.276 µs]
+                        thrpt:  [20.714 Melem/s 20.761 Melem/s 20.809 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  7 (7.00%) high mild
+  1 (1.00%) high severe
+    Finished `bench` profile [optimized] target(s) in 0.08s
+     Running benches/bench2_multiple_algorithms.rs (target/release/deps/bench2_multiple_algorithms-b3493eb85ec891e9)
+Gnuplot not found, using plotters backend
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/A
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/A: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.9s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/A: Collecting 100 samples in estimated 7.8744 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/A: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_seq/A
+                        time:   [1.5477 ms 1.5502 ms 1.5527 ms]
+                        thrpt:  [32.203 Melem/s 32.255 Melem/s 32.306 Melem/s]
+                 change:
+                        time:   [-5.0550% -1.7777% +3.3545%] (p = 0.50 > 0.05)
+                        thrpt:  [-3.2456% +1.8099% +5.3242%]
+                        No change in performance detected.
+Found 9 outliers among 100 measurements (9.00%)
+  1 (1.00%) high mild
+  8 (8.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/A
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/A: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/A: Collecting 100 samples in estimated 5.0143 s (2500 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/A: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_par/A
+                        time:   [1.8832 ms 1.9524 ms 2.0255 ms]
+                        thrpt:  [24.685 Melem/s 25.609 Melem/s 26.550 Melem/s]
+                 change:
+                        time:   [-8.5103% -3.7388% +1.9539%] (p = 0.18 > 0.05)
+                        thrpt:  [-1.9164% +3.8841% +9.3019%]
+                        No change in performance detected.
+Found 7 outliers among 100 measurements (7.00%)
+  7 (7.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/A
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/A: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/A: Collecting 100 samples in estimated 5.0528 s (2400 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/A: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_seq/A
+                        time:   [2.0641 ms 2.0796 ms 2.0967 ms]
+                        thrpt:  [23.847 Melem/s 24.043 Melem/s 24.224 Melem/s]
+                 change:
+                        time:   [-2.5016% -1.5255% -0.5168%] (p = 0.00 < 0.05)
+                        thrpt:  [+0.5195% +1.5491% +2.5658%]
+                        Change within noise threshold.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/A
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/A: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/A: Collecting 100 samples in estimated 7.4176 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/A: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_par/A
+                        time:   [630.14 µs 669.16 µs 710.75 µs]
+                        thrpt:  [70.349 Melem/s 74.721 Melem/s 79.348 Melem/s]
+                 change:
+                        time:   [+15.997% +22.861% +30.585%] (p = 0.00 < 0.05)
+                        thrpt:  [-23.422% -18.607% -13.791%]
+                        Performance has regressed.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/A
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/A: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/A: Collecting 100 samples in estimated 5.0660 s (1600 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/A: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_seq/A
+                        time:   [2.9155 ms 2.9346 ms 2.9542 ms]
+                        thrpt:  [16.925 Melem/s 17.038 Melem/s 17.150 Melem/s]
+                 change:
+                        time:   [+14.480% +15.439% +16.428%] (p = 0.00 < 0.05)
+                        thrpt:  [-14.110% -13.374% -12.649%]
+                        Performance has regressed.
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/A
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/A: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/A: Collecting 100 samples in estimated 8.3878 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/A: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_par/A
+                        time:   [875.90 µs 935.47 µs 993.00 µs]
+                        thrpt:  [50.353 Melem/s 53.449 Melem/s 57.084 Melem/s]
+                 change:
+                        time:   [-16.240% -9.1033% -1.3837%] (p = 0.03 < 0.05)
+                        thrpt:  [+1.4031% +10.015% +19.389%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Al
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Al: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.5s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Al: Collecting 100 samples in estimated 8.5202 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Al: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_seq/Al
+                        time:   [1.6488 ms 1.6629 ms 1.6779 ms]
+                        thrpt:  [29.800 Melem/s 30.069 Melem/s 30.325 Melem/s]
+                 change:
+                        time:   [-2.6824% -0.8357% +1.0214%] (p = 0.39 > 0.05)
+                        thrpt:  [-1.0110% +0.8427% +2.7563%]
+                        No change in performance detected.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Al
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Al: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Al: Collecting 100 samples in estimated 5.0770 s (2200 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Al: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_par/Al
+                        time:   [2.3479 ms 2.4464 ms 2.5470 ms]
+                        thrpt:  [19.631 Melem/s 20.438 Melem/s 21.296 Melem/s]
+                 change:
+                        time:   [-6.5478% +0.8996% +8.7280%] (p = 0.82 > 0.05)
+                        thrpt:  [-8.0274% -0.8915% +7.0065%]
+                        No change in performance detected.
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Al
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Al: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Al: Collecting 100 samples in estimated 5.2038 s (2400 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Al: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Al
+                        time:   [2.1065 ms 2.1152 ms 2.1245 ms]
+                        thrpt:  [23.535 Melem/s 23.638 Melem/s 23.736 Melem/s]
+                 change:
+                        time:   [-0.7137% -0.1868% +0.3743%] (p = 0.50 > 0.05)
+                        thrpt:  [-0.3729% +0.1871% +0.7188%]
+                        No change in performance detected.
+Found 9 outliers among 100 measurements (9.00%)
+  9 (9.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Al
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Al: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Al: Collecting 100 samples in estimated 8.0209 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Al: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_par/Al
+                        time:   [666.01 µs 708.80 µs 753.39 µs]
+                        thrpt:  [66.367 Melem/s 70.542 Melem/s 75.074 Melem/s]
+                 change:
+                        time:   [-29.091% -23.884% -18.093%] (p = 0.00 < 0.05)
+                        thrpt:  [+22.090% +31.378% +41.027%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Al
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Al: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Al: Collecting 100 samples in estimated 5.1199 s (1600 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Al: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_seq/Al
+                        time:   [3.1919 ms 3.2082 ms 3.2283 ms]
+                        thrpt:  [15.488 Melem/s 15.585 Melem/s 15.665 Melem/s]
+                 change:
+                        time:   [-11.899% -10.476% -9.0861%] (p = 0.00 < 0.05)
+                        thrpt:  [+9.9942% +11.702% +13.506%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Al
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Al: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.6s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Al: Collecting 100 samples in estimated 5.5905 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Al: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_par/Al
+                        time:   [974.82 µs 1.0527 ms 1.1478 ms]
+                        thrpt:  [43.563 Melem/s 47.495 Melem/s 51.291 Melem/s]
+                 change:
+                        time:   [-12.633% -0.8589% +11.740%] (p = 0.90 > 0.05)
+                        thrpt:  [-10.506% +0.8664% +14.460%]
+                        No change in performance detected.
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Ald
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Ald: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.3s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Ald: Collecting 100 samples in estimated 8.2646 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Ald: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_seq/Ald
+                        time:   [1.6135 ms 1.6307 ms 1.6484 ms]
+                        thrpt:  [30.332 Melem/s 30.661 Melem/s 30.988 Melem/s]
+                 change:
+                        time:   [-2.8041% -2.0331% -1.2627%] (p = 0.00 < 0.05)
+                        thrpt:  [+1.2789% +2.0753% +2.8850%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Ald
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Ald: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.9s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Ald: Collecting 100 samples in estimated 9.9000 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Ald: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_par/Ald
+                        time:   [1.8567 ms 1.9365 ms 2.0216 ms]
+                        thrpt:  [24.733 Melem/s 25.819 Melem/s 26.929 Melem/s]
+                 change:
+                        time:   [-26.717% -22.029% -16.548%] (p = 0.00 < 0.05)
+                        thrpt:  [+19.830% +28.252% +36.456%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Ald
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Ald: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Ald: Collecting 100 samples in estimated 5.0932 s (2500 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Ald: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Ald
+                        time:   [2.0223 ms 2.0272 ms 2.0340 ms]
+                        thrpt:  [24.582 Melem/s 24.664 Melem/s 24.725 Melem/s]
+                 change:
+                        time:   [-9.2037% -8.4989% -7.7630%] (p = 0.00 < 0.05)
+                        thrpt:  [+8.4164% +9.2884% +10.137%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Ald
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Ald: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Ald: Collecting 100 samples in estimated 6.5289 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Ald: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_par/Ald
+                        time:   [678.02 µs 725.08 µs 775.16 µs]
+                        thrpt:  [64.502 Melem/s 68.958 Melem/s 73.744 Melem/s]
+                 change:
+                        time:   [-24.451% -15.355% -5.0874%] (p = 0.00 < 0.05)
+                        thrpt:  [+5.3601% +18.141% +32.364%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Ald
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Ald: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Ald: Collecting 100 samples in estimated 5.1740 s (1700 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Ald: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_seq/Ald
+                        time:   [3.0928 ms 3.1084 ms 3.1244 ms]
+                        thrpt:  [16.003 Melem/s 16.085 Melem/s 16.167 Melem/s]
+                 change:
+                        time:   [-29.024% -27.346% -25.536%] (p = 0.00 < 0.05)
+                        thrpt:  [+34.294% +37.638% +40.893%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Ald
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Ald: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Ald: Collecting 100 samples in estimated 8.3860 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Ald: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_par/Ald
+                        time:   [888.53 µs 932.01 µs 977.53 µs]
+                        thrpt:  [51.150 Melem/s 53.648 Melem/s 56.272 Melem/s]
+                 change:
+                        time:   [-14.876% -9.1292% -2.3579%] (p = 0.01 < 0.05)
+                        thrpt:  [+2.4149% +10.046% +17.476%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Alda
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Alda: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.2s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Alda: Collecting 100 samples in estimated 8.2207 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Alda: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_seq/Alda
+                        time:   [1.5708 ms 1.5832 ms 1.5972 ms]
+                        thrpt:  [31.305 Melem/s 31.583 Melem/s 31.830 Melem/s]
+                 change:
+                        time:   [-11.206% -9.9625% -8.7331%] (p = 0.00 < 0.05)
+                        thrpt:  [+9.5687% +11.065% +12.620%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Alda
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Alda: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Alda: Collecting 100 samples in estimated 5.0452 s (2400 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Alda: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_par/Alda
+                        time:   [2.1323 ms 2.2186 ms 2.3069 ms]
+                        thrpt:  [21.674 Melem/s 22.537 Melem/s 23.449 Melem/s]
+                 change:
+                        time:   [-1.5562% +4.1325% +10.113%] (p = 0.16 > 0.05)
+                        thrpt:  [-9.1839% -3.9685% +1.5808%]
+                        No change in performance detected.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Alda
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Alda: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Alda: Collecting 100 samples in estimated 5.1162 s (2200 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Alda: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Alda
+                        time:   [2.1263 ms 2.1523 ms 2.1785 ms]
+                        thrpt:  [22.952 Melem/s 23.231 Melem/s 23.515 Melem/s]
+                 change:
+                        time:   [-17.911% -14.433% -10.909%] (p = 0.00 < 0.05)
+                        thrpt:  [+12.245% +16.867% +21.818%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Alda
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Alda: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Alda: Collecting 100 samples in estimated 7.3786 s (15k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Alda: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_par/Alda
+                        time:   [506.86 µs 530.41 µs 554.63 µs]
+                        thrpt:  [90.150 Melem/s 94.266 Melem/s 98.647 Melem/s]
+                 change:
+                        time:   [-45.350% -41.680% -37.518%] (p = 0.00 < 0.05)
+                        thrpt:  [+60.047% +71.467% +82.984%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Alda
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Alda: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Alda: Collecting 100 samples in estimated 5.2201 s (1800 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Alda: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_seq/Alda
+                        time:   [2.9275 ms 2.9501 ms 2.9722 ms]
+                        thrpt:  [16.822 Melem/s 16.949 Melem/s 17.080 Melem/s]
+                 change:
+                        time:   [-22.951% -21.304% -19.570%] (p = 0.00 < 0.05)
+                        thrpt:  [+24.332% +27.072% +29.788%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Alda
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Alda: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Alda: Collecting 100 samples in estimated 8.5975 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Alda: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_par/Alda
+                        time:   [845.96 µs 890.97 µs 939.57 µs]
+                        thrpt:  [53.216 Melem/s 56.119 Melem/s 59.105 Melem/s]
+                 change:
+                        time:   [+0.0241% +7.3932% +14.743%] (p = 0.05 < 0.05)
+                        thrpt:  [-12.849% -6.8842% -0.0241%]
+                        Change within noise threshold.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldai
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldai: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.9s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldai: Collecting 100 samples in estimated 7.8756 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldai: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_seq/Aldai
+                        time:   [1.5139 ms 1.5208 ms 1.5288 ms]
+                        thrpt:  [32.704 Melem/s 32.878 Melem/s 33.027 Melem/s]
+                 change:
+                        time:   [-1.7700% -0.7704% +0.2259%] (p = 0.13 > 0.05)
+                        thrpt:  [-0.2254% +0.7763% +1.8019%]
+                        No change in performance detected.
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldai
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldai: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.5s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldai: Collecting 100 samples in estimated 8.4759 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldai: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_par/Aldai
+                        time:   [1.6359 ms 1.7214 ms 1.8052 ms]
+                        thrpt:  [27.698 Melem/s 29.046 Melem/s 30.564 Melem/s]
+                 change:
+                        time:   [-35.869% -32.038% -27.703%] (p = 0.00 < 0.05)
+                        thrpt:  [+38.319% +47.142% +55.930%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldai
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldai: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldai: Collecting 100 samples in estimated 5.0886 s (2500 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldai: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldai
+                        time:   [2.0492 ms 2.0537 ms 2.0583 ms]
+                        thrpt:  [24.291 Melem/s 24.346 Melem/s 24.399 Melem/s]
+                 change:
+                        time:   [-1.6180% -1.1565% -0.7005%] (p = 0.00 < 0.05)
+                        thrpt:  [+0.7055% +1.1701% +1.6446%]
+                        Change within noise threshold.
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldai
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldai: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldai: Collecting 100 samples in estimated 5.9555 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldai: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_par/Aldai
+                        time:   [517.69 µs 538.67 µs 563.51 µs]
+                        thrpt:  [88.729 Melem/s 92.822 Melem/s 96.584 Melem/s]
+                 change:
+                        time:   [-26.298% -21.179% -15.482%] (p = 0.00 < 0.05)
+                        thrpt:  [+18.318% +26.870% +35.682%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldai
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldai: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldai: Collecting 100 samples in estimated 5.0896 s (2000 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldai: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_seq/Aldai
+                        time:   [2.5657 ms 2.5931 ms 2.6327 ms]
+                        thrpt:  [18.992 Melem/s 19.282 Melem/s 19.488 Melem/s]
+                 change:
+                        time:   [+1.1921% +2.3085% +3.8486%] (p = 0.00 < 0.05)
+                        thrpt:  [-3.7059% -2.2564% -1.1781%]
+                        Performance has regressed.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldai
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldai: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldai: Collecting 100 samples in estimated 8.7848 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldai: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_par/Aldai
+                        time:   [680.44 µs 714.48 µs 751.10 µs]
+                        thrpt:  [66.569 Melem/s 69.981 Melem/s 73.482 Melem/s]
+                 change:
+                        time:   [-11.458% -4.2192% +3.6577%] (p = 0.29 > 0.05)
+                        thrpt:  [-3.5286% +4.4051% +12.941%]
+                        No change in performance detected.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldair
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldair: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.4s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldair: Collecting 100 samples in estimated 7.4117 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_seq/Aldair: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_seq/Aldair
+                        time:   [1.4951 ms 1.5100 ms 1.5273 ms]
+                        thrpt:  [32.737 Melem/s 33.112 Melem/s 33.442 Melem/s]
+                 change:
+                        time:   [+0.3731% +3.3865% +6.1500%] (p = 0.02 < 0.05)
+                        thrpt:  [-5.7937% -3.2756% -0.3717%]
+                        Change within noise threshold.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldair
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldair: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.0s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldair: Collecting 100 samples in estimated 8.0288 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/regex_par/Aldair: Analyzing
+bench2_algoritmos_mediano_Aldair/regex_par/Aldair
+                        time:   [1.5507 ms 1.6373 ms 1.7241 ms]
+                        thrpt:  [29.001 Melem/s 30.537 Melem/s 32.244 Melem/s]
+                 change:
+                        time:   [-16.088% -10.645% -4.4840%] (p = 0.00 < 0.05)
+                        thrpt:  [+4.6945% +11.913% +19.173%]
+                        Performance has improved.
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldair
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldair: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldair: Collecting 100 samples in estimated 5.1841 s (2400 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldair: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldair
+                        time:   [2.0657 ms 2.0763 ms 2.0872 ms]
+                        thrpt:  [23.956 Melem/s 24.081 Melem/s 24.204 Melem/s]
+                 change:
+                        time:   [+4.1707% +4.8264% +5.4788%] (p = 0.00 < 0.05)
+                        thrpt:  [-5.1942% -4.6042% -4.0037%]
+                        Performance has regressed.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldair
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldair: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldair: Collecting 100 samples in estimated 6.2858 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/starts_with_par/Aldair: Analyzing
+bench2_algoritmos_mediano_Aldair/starts_with_par/Aldair
+                        time:   [607.74 µs 635.34 µs 663.53 µs]
+                        thrpt:  [75.355 Melem/s 78.698 Melem/s 82.272 Melem/s]
+                 change:
+                        time:   [-35.284% -30.026% -24.138%] (p = 0.00 < 0.05)
+                        thrpt:  [+31.818% +42.911% +54.522%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldair
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldair: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldair: Collecting 100 samples in estimated 5.1432 s (2200 iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_seq/Aldair: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_seq/Aldair
+                        time:   [2.3494 ms 2.3642 ms 2.3827 ms]
+                        thrpt:  [20.985 Melem/s 21.149 Melem/s 21.282 Melem/s]
+                 change:
+                        time:   [+0.1572% +0.8981% +1.7873%] (p = 0.03 < 0.05)
+                        thrpt:  [-1.7559% -0.8901% -0.1569%]
+                        Change within noise threshold.
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldair
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldair: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldair: Collecting 100 samples in estimated 8.1367 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Aldair/contains_par/Aldair: Analyzing
+bench2_algoritmos_mediano_Aldair/contains_par/Aldair
+                        time:   [685.54 µs 722.93 µs 766.42 µs]
+                        thrpt:  [65.238 Melem/s 69.163 Melem/s 72.935 Melem/s]
+                 change:
+                        time:   [-22.848% -17.337% -11.580%] (p = 0.00 < 0.05)
+                        thrpt:  [+13.097% +20.972% +29.614%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/E
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/E: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.1s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/E: Collecting 100 samples in estimated 8.0764 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/E: Analyzing
+bench2_algoritmos_mediano_Edinson/regex_seq/E
+                        time:   [1.5830 ms 1.5875 ms 1.5920 ms]
+                        thrpt:  [31.407 Melem/s 31.497 Melem/s 31.586 Melem/s]
+                 change:
+                        time:   [-3.4226% -2.2053% -0.7469%] (p = 0.00 < 0.05)
+                        thrpt:  [+0.7525% +2.2551% +3.5439%]
+                        Change within noise threshold.
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/E
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/E: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/E: Collecting 100 samples in estimated 5.0284 s (2400 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/E: Analyzing
+bench2_algoritmos_mediano_Edinson/regex_par/E
+                        time:   [1.9917 ms 2.0476 ms 2.1065 ms]
+                        thrpt:  [23.736 Melem/s 24.419 Melem/s 25.104 Melem/s]
+                 change:
+                        time:   [-6.1799% -0.0381% +6.5550%] (p = 0.99 > 0.05)
+                        thrpt:  [-6.1518% +0.0381% +6.5869%]
+                        No change in performance detected.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/E
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/E: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/E: Collecting 100 samples in estimated 5.1703 s (2600 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/E: Analyzing
+bench2_algoritmos_mediano_Edinson/starts_with_seq/E
+                        time:   [2.0198 ms 2.0295 ms 2.0400 ms]
+                        thrpt:  [24.510 Melem/s 24.636 Melem/s 24.755 Melem/s]
+                 change:
+                        time:   [-2.2145% -1.4693% -0.7718%] (p = 0.00 < 0.05)
+                        thrpt:  [+0.7778% +1.4912% +2.2646%]
+                        Change within noise threshold.
+Found 10 outliers among 100 measurements (10.00%)
+  10 (10.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/E
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/E: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/E: Collecting 100 samples in estimated 5.7822 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/E: Analyzing
+bench2_algoritmos_mediano_Edinson/starts_with_par/E
+                        time:   [571.64 µs 610.66 µs 650.97 µs]
+                        thrpt:  [76.809 Melem/s 81.879 Melem/s 87.467 Melem/s]
+                 change:
+                        time:   [+3.9690% +11.557% +19.394%] (p = 0.00 < 0.05)
+                        thrpt:  [-16.243% -10.360% -3.8175%]
+                        Performance has regressed.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/E
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/E: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/E: Collecting 100 samples in estimated 5.0203 s (2100 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/E: Analyzing
+bench2_algoritmos_mediano_Edinson/contains_seq/E
+                        time:   [2.4184 ms 2.4433 ms 2.4748 ms]
+                        thrpt:  [20.204 Melem/s 20.464 Melem/s 20.675 Melem/s]
+                 change:
+                        time:   [-0.3454% +0.8122% +2.2155%] (p = 0.21 > 0.05)
+                        thrpt:  [-2.1675% -0.8057% +0.3466%]
+                        No change in performance detected.
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/E
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/E: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/E: Collecting 100 samples in estimated 7.1354 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/E: Analyzing
+bench2_algoritmos_mediano_Edinson/contains_par/E
+                        time:   [678.81 µs 705.28 µs 733.49 µs]
+                        thrpt:  [68.167 Melem/s 70.894 Melem/s 73.658 Melem/s]
+                 change:
+                        time:   [-10.506% -2.9706% +5.2729%] (p = 0.48 > 0.05)
+                        thrpt:  [-5.0088% +3.0615% +11.739%]
+                        No change in performance detected.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/Ed
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/Ed: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.0s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/Ed: Collecting 100 samples in estimated 7.9786 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_seq/Ed: Analyzing
+bench2_algoritmos_mediano_Edinson/regex_seq/Ed
+                        time:   [1.5325 ms 1.5377 ms 1.5432 ms]
+                        thrpt:  [32.400 Melem/s 32.515 Melem/s 32.627 Melem/s]
+                 change:
+                        time:   [-0.2735% +1.1018% +2.7341%] (p = 0.17 > 0.05)
+                        thrpt:  [-2.6613% -1.0898% +0.2743%]
+                        No change in performance detected.
+Found 8 outliers among 100 measurements (8.00%)
+  1 (1.00%) high mild
+  7 (7.00%) high severe
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/Ed
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/Ed: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.8s, enable flat sampling, or reduce sample count to 50.
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/Ed: Collecting 100 samples in estimated 9.8220 s (5050 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/regex_par/Ed: Analyzing
+bench2_algoritmos_mediano_Edinson/regex_par/Ed
+                        time:   [1.8827 ms 1.9489 ms 2.0192 ms]
+                        thrpt:  [24.763 Melem/s 25.656 Melem/s 26.558 Melem/s]
+                 change:
+                        time:   [-11.062% -5.5390% +0.3482%] (p = 0.07 > 0.05)
+                        thrpt:  [-0.3470% +5.8638% +12.438%]
+                        No change in performance detected.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/Ed
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/Ed: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/Ed: Collecting 100 samples in estimated 5.0669 s (2300 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_seq/Ed: Analyzing
+bench2_algoritmos_mediano_Edinson/starts_with_seq/Ed
+                        time:   [2.1398 ms 2.1558 ms 2.1719 ms]
+                        thrpt:  [23.021 Melem/s 23.193 Melem/s 23.367 Melem/s]
+                 change:
+                        time:   [+2.0566% +3.1794% +4.2331%] (p = 0.00 < 0.05)
+                        thrpt:  [-4.0612% -3.0814% -2.0152%]
+                        Performance has regressed.
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/Ed
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/Ed: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/Ed: Collecting 100 samples in estimated 7.4152 s (10k iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/starts_with_par/Ed: Analyzing
+bench2_algoritmos_mediano_Edinson/starts_with_par/Ed
+                        time:   [733.52 µs 793.69 µs 850.94 µs]
+                        thrpt:  [58.758 Melem/s 62.996 Melem/s 68.165 Melem/s]
+                 change:
+                        time:   [+9.7968% +19.083% +29.344%] (p = 0.00 < 0.05)
+                        thrpt:  [-22.687% -16.025% -8.9227%]
+                        Performance has regressed.
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/Ed
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/Ed: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/Ed: Collecting 100 samples in estimated 5.0757 s (1300 iterations)
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_seq/Ed: Analyzing
+bench2_algoritmos_mediano_Edinson/contains_seq/Ed
+                        time:   [3.3520 ms 3.3984 ms 3.4478 ms]
+                        thrpt:  [14.502 Melem/s 14.713 Melem/s 14.916 Melem/s]
+                 change:
+                        time:   [+3.4178% +4.9983% +6.7454%] (p = 0.00 < 0.05)
+                        thrpt:  [-6.3192% -4.7603% -3.3049%]
+                        Performance has regressed.
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/Ed
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/Ed: Warming up for 3.0000 s
+Benchmarking bench2_algoritmos_mediano_Edinson/contains_par/Ed: Collecting 100 samples in estimated 8.4419 s (10k iterations)

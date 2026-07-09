@@ -1,0 +1,55 @@
+[package]
+name = "filter_benchmarks"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+regex = "1"
+csv = "1"
+serde = { version = "1", features = ["derive"] }
+rand = "0.8"
+rayon = "1"
+serde_json = "1.0.150"
+unicode-segmentation = "1.11"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+# --- Binario auxiliar para exportar conteos de regex ---
+[[bin]]
+name = "output_counts"
+path = "src/bin/output_counts.rs"
+
+# --- Binario auxiliar para generar los 3 datasets CSV ---
+[[bin]]
+name = "generate_data"
+path = "src/bin/generate_data.rs"
+
+# --- Los tres benchmarks (harness = false porque usamos el runner de Criterion) ---
+[[bench]]
+name = "bench1_single_algorithm"
+harness = false
+
+[[bench]]
+name = "bench2_multiple_algorithms"
+harness = false
+
+[[bench]]
+name = "bench3_regex_patterns"
+harness = false
+
+[[bench]]
+name = "bench4_maximiliano"
+harness = false
+
+[[bench]]
+name = "bench5_single_algorithm_seq"
+harness = false
+
+[[bench]]
+name = "bench6_maximiliano"
+harness = false
+
+[[bench]]
+name = "bench7_regex_seq_full"
+harness = false

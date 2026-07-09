@@ -1,0 +1,307 @@
+bench2_algoritmos_mediano_Aldair/regex_seq/A
+                        time:   [1.0736 ms 1.0832 ms 1.0918 ms]
+                        thrpt:  [45.795 Melem/s 46.160 Melem/s 46.573 Melem/s]
+                        time:   [-35.314% -32.119% -29.821%] (p = 0.00 < 0.05)
+                        thrpt:  [+42.494% +47.317% +54.594%]
+bench2_algoritmos_mediano_Aldair/regex_par/A
+                        time:   [1.4108 ms 1.4420 ms 1.4826 ms]
+                        thrpt:  [33.724 Melem/s 34.673 Melem/s 35.440 Melem/s]
+                        time:   [-29.396% -26.151% -22.365%] (p = 0.00 < 0.05)
+                        thrpt:  [+28.809% +35.411% +41.635%]
+bench2_algoritmos_mediano_Aldair/starts_with_seq/A
+                        time:   [1.4242 ms 1.4299 ms 1.4361 ms]
+                        thrpt:  [34.817 Melem/s 34.968 Melem/s 35.109 Melem/s]
+                        time:   [-31.989% -31.278% -30.572%] (p = 0.00 < 0.05)
+                        thrpt:  [+44.035% +45.513% +47.034%]
+bench2_algoritmos_mediano_Aldair/starts_with_par/A
+                        time:   [410.83 µs 417.84 µs 424.94 µs]
+                        thrpt:  [117.66 Melem/s 119.66 Melem/s 121.70 Melem/s]
+                        time:   [-40.207% -37.159% -33.887%] (p = 0.00 < 0.05)
+                        thrpt:  [+51.256% +59.131% +67.243%]
+bench2_algoritmos_mediano_Aldair/contains_seq/A
+                        time:   [1.7369 ms 1.7471 ms 1.7577 ms]
+                        thrpt:  [28.446 Melem/s 28.618 Melem/s 28.787 Melem/s]
+                        time:   [-40.862% -40.352% -39.836%] (p = 0.00 < 0.05)
+                        thrpt:  [+66.213% +67.651% +69.096%]
+bench2_algoritmos_mediano_Aldair/contains_par/A
+                        time:   [433.22 µs 437.98 µs 442.63 µs]
+                        thrpt:  [112.96 Melem/s 114.16 Melem/s 115.41 Melem/s]
+                        time:   [-52.178% -49.673% -47.015%] (p = 0.00 < 0.05)
+                        thrpt:  [+88.734% +98.700% +109.11%]
+bench2_algoritmos_mediano_Aldair/regex_seq/Al
+                        time:   [1.1009 ms 1.1050 ms 1.1092 ms]
+                        thrpt:  [45.078 Melem/s 45.250 Melem/s 45.415 Melem/s]
+                        time:   [-35.040% -34.159% -33.341%] (p = 0.00 < 0.05)
+                        thrpt:  [+50.017% +51.882% +53.940%]
+bench2_algoritmos_mediano_Aldair/regex_par/Al
+                        time:   [1.3444 ms 1.3593 ms 1.3737 ms]
+                        thrpt:  [36.397 Melem/s 36.785 Melem/s 37.191 Melem/s]
+                        time:   [-47.755% -45.469% -43.046%] (p = 0.00 < 0.05)
+                        thrpt:  [+75.581% +83.383% +91.407%]
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Al
+                        time:   [1.4373 ms 1.4492 ms 1.4605 ms]
+                        thrpt:  [34.234 Melem/s 34.502 Melem/s 34.786 Melem/s]
+                        time:   [-31.621% -31.113% -30.618%] (p = 0.00 < 0.05)
+                        thrpt:  [+44.130% +45.165% +46.245%]
+bench2_algoritmos_mediano_Aldair/starts_with_par/Al
+                        time:   [391.36 µs 396.86 µs 402.20 µs]
+                        thrpt:  [124.32 Melem/s 125.99 Melem/s 127.76 Melem/s]
+                        time:   [-44.767% -41.740% -38.579%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.810% +71.644% +81.050%]
+bench2_algoritmos_mediano_Aldair/contains_seq/Al
+                        time:   [2.2245 ms 2.2382 ms 2.2521 ms]
+                        thrpt:  [22.202 Melem/s 22.339 Melem/s 22.477 Melem/s]
+                        time:   [-30.807% -30.234% -29.671%] (p = 0.00 < 0.05)
+                        thrpt:  [+42.190% +43.336% +44.523%]
+bench2_algoritmos_mediano_Aldair/contains_par/Al
+                        time:   [610.52 µs 619.71 µs 628.86 µs]
+                        thrpt:  [79.509 Melem/s 80.683 Melem/s 81.897 Melem/s]
+                        time:   [-45.082% -40.851% -36.413%] (p = 0.00 < 0.05)
+                        thrpt:  [+57.264% +69.066% +82.089%]
+bench2_algoritmos_mediano_Aldair/regex_seq/Ald
+                        time:   [1.0861 ms 1.0957 ms 1.1042 ms]
+                        thrpt:  [45.282 Melem/s 45.634 Melem/s 46.037 Melem/s]
+                        time:   [-32.616% -31.912% -31.216%] (p = 0.00 < 0.05)
+                        thrpt:  [+45.383% +46.869% +48.402%]
+bench2_algoritmos_mediano_Aldair/regex_par/Ald
+                        time:   [1.4252 ms 1.4495 ms 1.4761 ms]
+                        thrpt:  [33.873 Melem/s 34.494 Melem/s 35.084 Melem/s]
+                        time:   [-27.991% -24.003% -20.287%] (p = 0.00 < 0.05)
+                        thrpt:  [+25.450% +31.585% +38.871%]
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Ald
+                        time:   [1.4336 ms 1.4416 ms 1.4486 ms]
+                        thrpt:  [34.517 Melem/s 34.685 Melem/s 34.878 Melem/s]
+                        time:   [-29.191% -28.669% -28.187%] (p = 0.00 < 0.05)
+                        thrpt:  [+39.251% +40.191% +41.224%]
+bench2_algoritmos_mediano_Aldair/starts_with_par/Ald
+                        time:   [405.06 µs 414.65 µs 424.59 µs]
+                        thrpt:  [117.76 Melem/s 120.58 Melem/s 123.44 Melem/s]
+                        time:   [-51.166% -46.299% -41.345%] (p = 0.00 < 0.05)
+                        thrpt:  [+70.490% +86.216% +104.78%]
+bench2_algoritmos_mediano_Aldair/contains_seq/Ald
+                        time:   [2.1279 ms 2.1410 ms 2.1543 ms]
+                        thrpt:  [23.210 Melem/s 23.353 Melem/s 23.498 Melem/s]
+                        time:   [-31.621% -31.121% -30.529%] (p = 0.00 < 0.05)
+                        thrpt:  [+43.945% +45.181% +46.243%]
+bench2_algoritmos_mediano_Aldair/contains_par/Ald
+                        time:   [533.87 µs 1.0598 ms 2.2013 ms]
+                        thrpt:  [22.714 Melem/s 47.179 Melem/s 93.656 Melem/s]
+                        time:   [-46.842% -21.596% +27.175%] (p = 0.45 > 0.05)
+                        thrpt:  [-21.368% +27.545% +88.119%]
+bench2_algoritmos_mediano_Aldair/regex_seq/Alda
+                        time:   [1.0638 ms 1.0741 ms 1.0870 ms]
+                        thrpt:  [45.999 Melem/s 46.550 Melem/s 47.002 Melem/s]
+                        time:   [-34.220% -33.501% -32.791%] (p = 0.00 < 0.05)
+                        thrpt:  [+48.789% +50.379% +52.022%]
+bench2_algoritmos_mediano_Aldair/regex_par/Alda
+                        time:   [982.85 µs 994.03 µs 1.0047 ms]
+                        thrpt:  [49.766 Melem/s 50.300 Melem/s 50.872 Melem/s]
+                        time:   [-57.364% -55.533% -53.638%] (p = 0.00 < 0.05)
+                        thrpt:  [+115.69% +124.89% +134.54%]
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Alda
+                        time:   [1.3928 ms 1.3969 ms 1.4011 ms]
+                        thrpt:  [35.685 Melem/s 35.793 Melem/s 35.899 Melem/s]
+                        time:   [-35.794% -34.955% -34.081%] (p = 0.00 < 0.05)
+                        thrpt:  [+51.702% +53.739% +55.749%]
+bench2_algoritmos_mediano_Aldair/starts_with_par/Alda
+                        time:   [378.27 µs 382.50 µs 386.85 µs]
+                        thrpt:  [129.25 Melem/s 130.72 Melem/s 132.18 Melem/s]
+                        time:   [-28.503% -25.313% -21.971%] (p = 0.00 < 0.05)
+                        thrpt:  [+28.157% +33.892% +39.866%]
+bench2_algoritmos_mediano_Aldair/contains_seq/Alda
+                        time:   [1.8936 ms 1.9001 ms 1.9074 ms]
+                        thrpt:  [26.213 Melem/s 26.314 Melem/s 26.405 Melem/s]
+                        time:   [-36.187% -35.612% -35.026%] (p = 0.00 < 0.05)
+                        thrpt:  [+53.907% +55.309% +56.707%]
+bench2_algoritmos_mediano_Aldair/contains_par/Alda
+                        time:   [523.80 µs 531.88 µs 540.43 µs]
+                        thrpt:  [92.519 Melem/s 94.007 Melem/s 95.456 Melem/s]
+                        time:   [-43.383% -40.274% -37.037%] (p = 0.00 < 0.05)
+                        thrpt:  [+58.824% +67.430% +76.624%]
+bench2_algoritmos_mediano_Aldair/regex_seq/Aldai
+                        time:   [1.0573 ms 1.0615 ms 1.0659 ms]
+                        thrpt:  [46.907 Melem/s 47.102 Melem/s 47.290 Melem/s]
+                        time:   [-30.719% -30.059% -29.455%] (p = 0.00 < 0.05)
+                        thrpt:  [+41.754% +42.978% +44.340%]
+bench2_algoritmos_mediano_Aldair/regex_par/Aldai
+                        time:   [1.1953 ms 1.2096 ms 1.2240 ms]
+                        thrpt:  [40.849 Melem/s 41.334 Melem/s 41.829 Melem/s]
+                        time:   [-30.799% -27.941% -24.940%] (p = 0.00 < 0.05)
+                        thrpt:  [+33.227% +38.776% +44.507%]
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldai
+                        time:   [1.3946 ms 1.4002 ms 1.4058 ms]
+                        thrpt:  [35.567 Melem/s 35.710 Melem/s 35.852 Melem/s]
+                        time:   [-32.148% -31.793% -31.445%] (p = 0.00 < 0.05)
+                        thrpt:  [+45.869% +46.613% +47.379%]
+bench2_algoritmos_mediano_Aldair/starts_with_par/Aldai
+                        time:   [380.79 µs 385.56 µs 390.37 µs]
+                        thrpt:  [128.08 Melem/s 129.68 Melem/s 131.31 Melem/s]
+                        time:   [-37.700% -34.804% -31.741%] (p = 0.00 < 0.05)
+                        thrpt:  [+46.501% +53.384% +60.513%]
+bench2_algoritmos_mediano_Aldair/contains_seq/Aldai
+                        time:   [1.7654 ms 1.7832 ms 1.8024 ms]
+                        thrpt:  [27.741 Melem/s 28.040 Melem/s 28.322 Melem/s]
+                        time:   [-32.484% -31.236% -30.195%] (p = 0.00 < 0.05)
+                        thrpt:  [+43.255% +45.424% +48.113%]
+bench2_algoritmos_mediano_Aldair/contains_par/Aldai
+                        time:   [432.68 µs 437.48 µs 442.03 µs]
+                        thrpt:  [113.11 Melem/s 114.29 Melem/s 115.56 Melem/s]
+                        time:   [-45.678% -42.515% -39.298%] (p = 0.00 < 0.05)
+                        thrpt:  [+64.739% +73.958% +84.086%]
+bench2_algoritmos_mediano_Aldair/regex_seq/Aldair
+                        time:   [1.0061 ms 1.0131 ms 1.0202 ms]
+                        thrpt:  [49.010 Melem/s 49.355 Melem/s 49.695 Melem/s]
+                        time:   [-38.004% -36.952% -36.030%] (p = 0.00 < 0.05)
+                        thrpt:  [+56.324% +58.610% +61.301%]
+bench2_algoritmos_mediano_Aldair/regex_par/Aldair
+                        time:   [937.12 µs 953.00 µs 968.20 µs]
+                        thrpt:  [51.642 Melem/s 52.466 Melem/s 53.355 Melem/s]
+                        time:   [-41.696% -38.869% -35.801%] (p = 0.00 < 0.05)
+                        thrpt:  [+55.765% +63.583% +71.515%]
+bench2_algoritmos_mediano_Aldair/starts_with_seq/Aldair
+                        time:   [1.4036 ms 1.4129 ms 1.4231 ms]
+                        thrpt:  [35.134 Melem/s 35.388 Melem/s 35.624 Melem/s]
+                        time:   [-31.753% -31.152% -30.554%] (p = 0.00 < 0.05)
+                        thrpt:  [+43.996% +45.248% +46.526%]
+bench2_algoritmos_mediano_Aldair/starts_with_par/Aldair
+                        time:   [408.10 µs 418.24 µs 428.59 µs]
+                        thrpt:  [116.66 Melem/s 119.55 Melem/s 122.52 Melem/s]
+                        time:   [-37.151% -32.736% -28.552%] (p = 0.00 < 0.05)
+                        thrpt:  [+39.962% +48.667% +59.113%]
+bench2_algoritmos_mediano_Aldair/contains_seq/Aldair
+                        time:   [1.6273 ms 1.6388 ms 1.6499 ms]
+                        thrpt:  [30.304 Melem/s 30.510 Melem/s 30.725 Melem/s]
+                        time:   [-31.814% -31.186% -30.600%] (p = 0.00 < 0.05)
+                        thrpt:  [+44.093% +45.320% +46.657%]
+bench2_algoritmos_mediano_Aldair/contains_par/Aldair
+                        time:   [443.15 µs 447.94 µs 452.37 µs]
+                        thrpt:  [110.53 Melem/s 111.62 Melem/s 112.83 Melem/s]
+                        time:   [-41.529% -38.889% -36.234%] (p = 0.00 < 0.05)
+                        thrpt:  [+56.823% +63.635% +71.024%]
+bench2_algoritmos_mediano_Edinson/regex_seq/E
+                        time:   [1.0867 ms 1.0916 ms 1.0966 ms]
+                        thrpt:  [45.595 Melem/s 45.803 Melem/s 46.010 Melem/s]
+                        time:   [-29.943% -29.345% -28.777%] (p = 0.00 < 0.05)
+                        thrpt:  [+40.403% +41.533% +42.741%]
+bench2_algoritmos_mediano_Edinson/regex_par/E
+                        time:   [1.0817 ms 1.1006 ms 1.1194 ms]
+                        thrpt:  [44.666 Melem/s 45.429 Melem/s 46.223 Melem/s]
+                        time:   [-43.459% -41.452% -39.355%] (p = 0.00 < 0.05)
+                        thrpt:  [+64.895% +70.799% +76.864%]
+bench2_algoritmos_mediano_Edinson/starts_with_seq/E
+                        time:   [1.4277 ms 1.4346 ms 1.4413 ms]
+                        thrpt:  [34.692 Melem/s 34.854 Melem/s 35.022 Melem/s]
+                        time:   [-29.588% -28.882% -28.223%] (p = 0.00 < 0.05)
+                        thrpt:  [+39.320% +40.612% +42.022%]
+bench2_algoritmos_mediano_Edinson/starts_with_par/E
+                        time:   [434.00 µs 440.50 µs 447.05 µs]
+                        thrpt:  [111.84 Melem/s 113.51 Melem/s 115.21 Melem/s]
+                        time:   [-31.718% -27.893% -24.088%] (p = 0.00 < 0.05)
+                        thrpt:  [+31.731% +38.682% +46.451%]
+bench2_algoritmos_mediano_Edinson/contains_seq/E
+                        time:   [1.7856 ms 1.7920 ms 1.7985 ms]
+                        thrpt:  [27.801 Melem/s 27.902 Melem/s 28.001 Melem/s]
+                        time:   [-25.501% -25.094% -24.633%] (p = 0.00 < 0.05)
+                        thrpt:  [+32.684% +33.501% +34.231%]
+bench2_algoritmos_mediano_Edinson/contains_par/E
+                        time:   [511.63 µs 518.33 µs 524.85 µs]
+                        thrpt:  [95.265 Melem/s 96.464 Melem/s 97.728 Melem/s]
+                        time:   [-12.720% -9.3957% -6.0743%] (p = 0.00 < 0.05)
+                        thrpt:  [+6.4672% +10.370% +14.574%]
+bench2_algoritmos_mediano_Edinson/regex_seq/Ed
+                        time:   [1.0280 ms 1.0327 ms 1.0379 ms]
+                        thrpt:  [48.172 Melem/s 48.415 Melem/s 48.637 Melem/s]
+                        time:   [-33.700% -33.166% -32.641%] (p = 0.00 < 0.05)
+                        thrpt:  [+48.458% +49.625% +50.830%]
+bench2_algoritmos_mediano_Edinson/regex_par/Ed
+                        time:   [1.2858 ms 1.3000 ms 1.3145 ms]
+                        thrpt:  [38.037 Melem/s 38.462 Melem/s 38.888 Melem/s]
+                        time:   [-37.688% -35.527% -33.354%] (p = 0.00 < 0.05)
+                        thrpt:  [+50.048% +55.102% +60.482%]
+bench2_algoritmos_mediano_Edinson/starts_with_seq/Ed
+                        time:   [1.3890 ms 1.3939 ms 1.3992 ms]
+                        thrpt:  [35.735 Melem/s 35.872 Melem/s 35.997 Melem/s]
+                        time:   [-33.195% -32.602% -32.064%] (p = 0.00 < 0.05)
+                        thrpt:  [+47.198% +48.373% +49.690%]
+bench2_algoritmos_mediano_Edinson/starts_with_par/Ed
+                        time:   [379.93 µs 387.21 µs 394.08 µs]
+                        thrpt:  [126.88 Melem/s 129.13 Melem/s 131.60 Melem/s]
+                        time:   [-33.704% -29.987% -26.098%] (p = 0.00 < 0.05)
+                        thrpt:  [+35.314% +42.830% +50.840%]
+bench2_algoritmos_mediano_Edinson/contains_seq/Ed
+                        time:   [2.0758 ms 2.0815 ms 2.0872 ms]
+                        thrpt:  [23.955 Melem/s 24.021 Melem/s 24.087 Melem/s]
+                        time:   [-36.957% -36.633% -36.309%] (p = 0.00 < 0.05)
+                        thrpt:  [+57.008% +57.811% +58.622%]
+bench2_algoritmos_mediano_Edinson/contains_par/Ed
+                        time:   [500.97 µs 507.34 µs 513.47 µs]
+                        thrpt:  [97.376 Melem/s 98.553 Melem/s 99.806 Melem/s]
+                        time:   [-36.357% -33.870% -31.368%] (p = 0.00 < 0.05)
+                        thrpt:  [+45.706% +51.217% +57.126%]
+bench2_algoritmos_mediano_Edinson/regex_seq/Edi
+                        time:   [1.0277 ms 1.0305 ms 1.0334 ms]
+                        thrpt:  [48.386 Melem/s 48.520 Melem/s 48.655 Melem/s]
+                        time:   [-39.777% -39.062% -38.348%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.202% +64.101% +66.048%]
+bench2_algoritmos_mediano_Edinson/regex_par/Edi
+                        time:   [1.2896 ms 1.3063 ms 1.3226 ms]
+                        thrpt:  [37.805 Melem/s 38.276 Melem/s 38.773 Melem/s]
+                        time:   [-48.141% -45.230% -42.279%] (p = 0.00 < 0.05)
+                        thrpt:  [+73.248% +82.582% +92.831%]
+bench2_algoritmos_mediano_Edinson/starts_with_seq/Edi
+                        time:   [1.3765 ms 1.3835 ms 1.3909 ms]
+                        thrpt:  [35.949 Melem/s 36.139 Melem/s 36.325 Melem/s]
+                        time:   [-36.758% -35.857% -34.973%] (p = 0.00 < 0.05)
+                        thrpt:  [+53.782% +55.901% +58.123%]
+bench2_algoritmos_mediano_Edinson/starts_with_par/Edi
+                        time:   [328.80 µs 333.03 µs 337.15 µs]
+                        thrpt:  [148.30 Melem/s 150.14 Melem/s 152.07 Melem/s]
+                        time:   [-59.675% -57.565% -55.293%] (p = 0.00 < 0.05)
+                        thrpt:  [+123.68% +135.66% +147.98%]
+bench2_algoritmos_mediano_Edinson/contains_seq/Edi
+                        time:   [2.0939 ms 2.1015 ms 2.1095 ms]
+                        thrpt:  [23.702 Melem/s 23.793 Melem/s 23.879 Melem/s]
+                        time:   [-32.954% -32.536% -32.126%] (p = 0.00 < 0.05)
+                        thrpt:  [+47.332% +48.228% +49.152%]
+bench2_algoritmos_mediano_Edinson/contains_par/Edi
+                        time:   [493.36 µs 497.65 µs 501.97 µs]
+                        thrpt:  [99.607 Melem/s 100.47 Melem/s 101.35 Melem/s]
+                        time:   [-52.171% -49.007% -45.708%] (p = 0.00 < 0.05)
+                        thrpt:  [+84.190% +96.106% +109.08%]
+bench2_algoritmos_mediano_Edinson/regex_seq/Edin
+                        time:   [1.0135 ms 1.0209 ms 1.0295 ms]
+                        thrpt:  [48.568 Melem/s 48.978 Melem/s 49.332 Melem/s]
+                        time:   [-39.633% -38.831% -38.026%] (p = 0.00 < 0.05)
+                        thrpt:  [+61.358% +63.481% +65.653%]
+bench2_algoritmos_mediano_Edinson/regex_par/Edin
+                        time:   [1.1681 ms 1.1775 ms 1.1880 ms]
+                        thrpt:  [42.087 Melem/s 42.462 Melem/s 42.806 Melem/s]
+                        time:   [-53.586% -51.685% -49.651%] (p = 0.00 < 0.05)
+                        thrpt:  [+98.613% +106.97% +115.45%]
+bench2_algoritmos_mediano_Edinson/starts_with_seq/Edin
+                        time:   [1.3459 ms 1.3504 ms 1.3552 ms]
+                        thrpt:  [36.894 Melem/s 37.026 Melem/s 37.150 Melem/s]
+                        time:   [-37.482% -37.026% -36.561%] (p = 0.00 < 0.05)
+                        thrpt:  [+57.631% +58.797% +59.954%]
+bench2_algoritmos_mediano_Edinson/starts_with_par/Edin
+                        time:   [354.66 µs 359.39 µs 364.13 µs]
+                        thrpt:  [137.31 Melem/s 139.12 Melem/s 140.98 Melem/s]
+                        time:   [-56.552% -53.843% -50.964%] (p = 0.00 < 0.05)
+                        thrpt:  [+103.93% +116.65% +130.16%]
+bench2_algoritmos_mediano_Edinson/contains_seq/Edin
+                        time:   [1.8634 ms 1.8681 ms 1.8729 ms]
+                        thrpt:  [26.697 Melem/s 26.765 Melem/s 26.832 Melem/s]
+                        time:   [-36.640% -36.231% -35.839%] (p = 0.00 < 0.05)
+                        thrpt:  [+55.859% +56.815% +57.828%]
+bench2_algoritmos_mediano_Edinson/contains_par/Edin
+                        time:   [485.28 µs 490.31 µs 495.29 µs]
+                        thrpt:  [100.95 Melem/s 101.98 Melem/s 103.03 Melem/s]
+                        time:   [-53.929% -50.600% -46.981%] (p = 0.00 < 0.05)
+                        thrpt:  [+88.610% +102.43% +117.06%]
+bench2_algoritmos_mediano_Edinson/regex_seq/Edins
+                        time:   [999.78 µs 1.0044 ms 1.0097 ms]
+                        thrpt:  [49.521 Melem/s 49.782 Melem/s 50.011 Melem/s]
+                        time:   [-37.576% -36.992% -36.432%] (p = 0.00 < 0.05)
+                        thrpt:  [+57.312% +58.710% +60.194%]
+bench2_algoritmos_mediano_Edinson/regex_par/Edins
+                       

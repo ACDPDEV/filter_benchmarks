@@ -1,0 +1,142 @@
+bench2_algoritmos_mediano_Ahilton/regex_seq/A
+                        time:   [1.0412 ms 1.0451 ms 1.0493 ms]
+                        thrpt:  [47.653 Melem/s 47.843 Melem/s 48.023 Melem/s]
+                        time:   [-34.571% -34.021% -33.474%] (p = 0.00 < 0.05)
+                        thrpt:  [+50.317% +51.563% +52.838%]
+bench2_algoritmos_mediano_Ahilton/regex_par/A
+                        time:   [910.84 µs 926.21 µs 939.91 µs]
+                        thrpt:  [53.196 Melem/s 53.984 Melem/s 54.894 Melem/s]
+                        time:   [-56.215% -54.552% -52.809%] (p = 0.00 < 0.05)
+                        thrpt:  [+111.91% +120.03% +128.39%]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/A
+                        time:   [1.3868 ms 1.3918 ms 1.3965 ms]
+                        thrpt:  [35.803 Melem/s 35.924 Melem/s 36.055 Melem/s]
+                        time:   [-35.454% -34.539% -33.672%] (p = 0.00 < 0.05)
+                        thrpt:  [+50.765% +52.763% +54.929%]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/A
+                        time:   [320.13 µs 322.97 µs 325.75 µs]
+                        thrpt:  [153.49 Melem/s 154.81 Melem/s 156.18 Melem/s]
+                        time:   [-58.724% -55.818% -52.660%] (p = 0.00 < 0.05)
+                        thrpt:  [+111.24% +126.34% +142.27%]
+bench2_algoritmos_mediano_Ahilton/contains_seq/A
+                        time:   [1.6758 ms 1.6829 ms 1.6903 ms]
+                        thrpt:  [29.581 Melem/s 29.710 Melem/s 29.837 Melem/s]
+                        time:   [-33.369% -32.921% -32.483%] (p = 0.00 < 0.05)
+                        thrpt:  [+48.112% +49.079% +50.080%]
+bench2_algoritmos_mediano_Ahilton/contains_par/A
+                        time:   [411.46 µs 415.89 µs 420.11 µs]
+                        thrpt:  [119.02 Melem/s 120.23 Melem/s 121.52 Melem/s]
+                        time:   [-62.372% -60.542% -58.629%] (p = 0.00 < 0.05)
+                        thrpt:  [+141.72% +153.44% +165.76%]
+bench2_algoritmos_mediano_Ahilton/regex_seq/Ah
+                        time:   [1.0341 ms 1.0386 ms 1.0433 ms]
+                        thrpt:  [47.924 Melem/s 48.144 Melem/s 48.351 Melem/s]
+                        time:   [-35.020% -34.373% -33.740%] (p = 0.00 < 0.05)
+                        thrpt:  [+50.920% +52.376% +53.894%]
+bench2_algoritmos_mediano_Ahilton/regex_par/Ah
+                        time:   [1.1371 ms 1.1630 ms 1.1972 ms]
+                        thrpt:  [41.765 Melem/s 42.991 Melem/s 43.972 Melem/s]
+                        time:   [-50.740% -48.415% -45.782%] (p = 0.00 < 0.05)
+                        thrpt:  [+84.441% +93.854% +103.00%]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/Ah
+                        time:   [1.3585 ms 1.3653 ms 1.3731 ms]
+                        thrpt:  [36.414 Melem/s 36.623 Melem/s 36.806 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/Ah
+                        time:   [352.34 µs 356.52 µs 360.49 µs]
+                        thrpt:  [138.70 Melem/s 140.25 Melem/s 141.91 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_seq/Ah
+                        time:   [2.1512 ms 2.1582 ms 2.1657 ms]
+                        thrpt:  [23.087 Melem/s 23.167 Melem/s 23.243 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_par/Ah
+                        time:   [548.49 µs 555.35 µs 562.10 µs]
+                        thrpt:  [88.952 Melem/s 90.034 Melem/s 91.160 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_seq/Ahi
+                        time:   [1.0479 ms 1.0517 ms 1.0556 ms]
+                        thrpt:  [47.368 Melem/s 47.544 Melem/s 47.713 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_par/Ahi
+                        time:   [1.1391 ms 1.1506 ms 1.1633 ms]
+                        thrpt:  [42.983 Melem/s 43.454 Melem/s 43.896 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/Ahi
+                        time:   [1.3625 ms 1.3666 ms 1.3707 ms]
+                        thrpt:  [36.478 Melem/s 36.587 Melem/s 36.696 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/Ahi
+                        time:   [365.19 µs 372.51 µs 380.27 µs]
+                        thrpt:  [131.49 Melem/s 134.22 Melem/s 136.91 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_seq/Ahi
+                        time:   [2.0222 ms 2.0295 ms 2.0371 ms]
+                        thrpt:  [24.545 Melem/s 24.636 Melem/s 24.726 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_par/Ahi
+                        time:   [489.92 µs 509.14 µs 536.68 µs]
+                        thrpt:  [93.165 Melem/s 98.204 Melem/s 102.06 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_seq/Ahil
+                        time:   [997.40 µs 1.0046 ms 1.0141 ms]
+                        thrpt:  [49.304 Melem/s 49.773 Melem/s 50.131 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_par/Ahil
+                        time:   [1.1384 ms 1.1502 ms 1.1620 ms]
+                        thrpt:  [43.030 Melem/s 43.469 Melem/s 43.921 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/Ahil
+                        time:   [1.3730 ms 1.3773 ms 1.3820 ms]
+                        thrpt:  [36.180 Melem/s 36.302 Melem/s 36.418 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/Ahil
+                        time:   [366.90 µs 372.46 µs 378.00 µs]
+                        thrpt:  [132.27 Melem/s 134.24 Melem/s 136.28 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_seq/Ahil
+                        time:   [1.8666 ms 1.8821 ms 1.9002 ms]
+                        thrpt:  [26.313 Melem/s 26.566 Melem/s 26.786 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_par/Ahil
+                        time:   [447.62 µs 453.46 µs 459.66 µs]
+                        thrpt:  [108.78 Melem/s 110.26 Melem/s 111.70 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_seq/Ahilt
+                        time:   [996.51 µs 1.0052 ms 1.0147 ms]
+                        thrpt:  [49.276 Melem/s 49.743 Melem/s 50.175 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_par/Ahilt
+                        time:   [1.1066 ms 1.1211 ms 1.1360 ms]
+                        thrpt:  [44.013 Melem/s 44.601 Melem/s 45.184 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/Ahilt
+                        time:   [1.3809 ms 1.3924 ms 1.4054 ms]
+                        thrpt:  [35.577 Melem/s 35.908 Melem/s 36.209 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/Ahilt
+                        time:   [341.47 µs 345.65 µs 350.04 µs]
+                        thrpt:  [142.84 Melem/s 144.65 Melem/s 146.42 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_seq/Ahilt
+                        time:   [1.6906 ms 1.7016 ms 1.7168 ms]
+                        thrpt:  [29.125 Melem/s 29.385 Melem/s 29.576 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_par/Ahilt
+                        time:   [438.05 µs 443.47 µs 448.80 µs]
+                        thrpt:  [111.41 Melem/s 112.75 Melem/s 114.14 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_seq/Ahilto
+                        time:   [926.53 µs 931.30 µs 936.19 µs]
+                        thrpt:  [53.408 Melem/s 53.689 Melem/s 53.965 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_par/Ahilto
+                        time:   [583.25 µs 592.47 µs 602.91 µs]
+                        thrpt:  [82.932 Melem/s 84.392 Melem/s 85.726 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/Ahilto
+                        time:   [1.3166 ms 1.3224 ms 1.3283 ms]
+                        thrpt:  [37.642 Melem/s 37.810 Melem/s 37.977 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/Ahilto
+                        time:   [340.81 µs 345.02 µs 349.17 µs]
+                        thrpt:  [143.20 Melem/s 144.92 Melem/s 146.71 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_seq/Ahilto
+                        time:   [1.5553 ms 1.5622 ms 1.5708 ms]
+                        thrpt:  [31.830 Melem/s 32.006 Melem/s 32.148 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_par/Ahilto
+                        time:   [362.17 µs 366.62 µs 371.06 µs]
+                        thrpt:  [134.75 Melem/s 136.38 Melem/s 138.06 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_seq/Ahilton
+                        time:   [740.48 µs 742.88 µs 745.18 µs]
+                        thrpt:  [67.098 Melem/s 67.305 Melem/s 67.523 Melem/s]
+bench2_algoritmos_mediano_Ahilton/regex_par/Ahilton
+                        time:   [530.65 µs 537.05 µs 543.26 µs]
+                        thrpt:  [92.036 Melem/s 93.101 Melem/s 94.225 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_seq/Ahilton
+                        time:   [1.3089 ms 1.3146 ms 1.3201 ms]
+                        thrpt:  [37.876 Melem/s 38.035 Melem/s 38.201 Melem/s]
+bench2_algoritmos_mediano_Ahilton/starts_with_par/Ahilton
+                        time:   [354.83 µs 359.99 µs 364.88 µs]
+                        thrpt:  [137.03 Melem/s 138.89 Melem/s 140.91 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_seq/Ahilton
+                        time:   [1.4383 ms 1.4423 ms 1.4464 ms]
+                        thrpt:  [34.567 Melem/s 34.667 Melem/s 34.763 Melem/s]
+bench2_algoritmos_mediano_Ahilton/contains_par/Ahilton
+                        time:   [403.98 µs 410.93 µs 417.94 µs]
+                        thrpt:  [119.63 Melem/s 121.68 Melem/s 123.77 Melem/s]

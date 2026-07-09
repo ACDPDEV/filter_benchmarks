@@ -1,0 +1,2022 @@
+   Compiling filter_benchmarks v0.1.0 (/home/acdp/Documentos/UNT/C1/DPLM/PROC1/filter_benchmarks)
+    Finished `bench` profile [optimized] target(s) in 1.44s
+     Running benches/bench1_single_algorithm.rs (target/release/deps/bench1_single_algorithm-b3b8fb198334e21a)
+Gnuplot not found, using plotters backend
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/A
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/A: Collecting 100 samples in estimated 5.0951 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/A: Analyzing
+bench1_regex_pequeño_Aldair/regex_seq/A
+                        time:   [30.035 µs 30.414 µs 30.848 µs]
+                        thrpt:  [32.417 Melem/s 32.879 Melem/s 33.295 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/A
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/A: Collecting 100 samples in estimated 5.3884 s (56k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/A: Analyzing
+bench1_regex_pequeño_Aldair/regex_par/A
+                        time:   [92.281 µs 96.768 µs 101.97 µs]
+                        thrpt:  [9.8072 Melem/s 10.334 Melem/s 10.837 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Al
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Al: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Al: Collecting 100 samples in estimated 5.0724 s (141k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Al: Analyzing
+bench1_regex_pequeño_Aldair/regex_seq/Al
+                        time:   [33.982 µs 34.237 µs 34.492 µs]
+                        thrpt:  [28.992 Melem/s 29.208 Melem/s 29.427 Melem/s]
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Al
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Al: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Al: Collecting 100 samples in estimated 5.1538 s (56k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Al: Analyzing
+bench1_regex_pequeño_Aldair/regex_par/Al
+                        time:   [83.156 µs 85.619 µs 88.354 µs]
+                        thrpt:  [11.318 Melem/s 11.680 Melem/s 12.026 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Ald
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Ald: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Ald: Collecting 100 samples in estimated 5.1012 s (131k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Ald: Analyzing
+bench1_regex_pequeño_Aldair/regex_seq/Ald
+                        time:   [35.160 µs 36.199 µs 37.397 µs]
+                        thrpt:  [26.740 Melem/s 27.625 Melem/s 28.442 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Ald
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Ald: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Ald: Collecting 100 samples in estimated 5.1820 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Ald: Analyzing
+bench1_regex_pequeño_Aldair/regex_par/Ald
+                        time:   [71.021 µs 71.431 µs 71.884 µs]
+                        thrpt:  [13.911 Melem/s 13.999 Melem/s 14.080 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Alda
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Alda: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Alda: Collecting 100 samples in estimated 5.1323 s (157k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Alda: Analyzing
+bench1_regex_pequeño_Aldair/regex_seq/Alda
+                        time:   [33.302 µs 34.020 µs 34.758 µs]
+                        thrpt:  [28.770 Melem/s 29.394 Melem/s 30.028 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Alda
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Alda: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Alda: Collecting 100 samples in estimated 5.3445 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Alda: Analyzing
+bench1_regex_pequeño_Aldair/regex_par/Alda
+                        time:   [82.834 µs 84.160 µs 85.612 µs]
+                        thrpt:  [11.681 Melem/s 11.882 Melem/s 12.072 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldai
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldai: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldai: Collecting 100 samples in estimated 5.0741 s (131k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldai: Analyzing
+bench1_regex_pequeño_Aldair/regex_seq/Aldai
+                        time:   [34.372 µs 35.173 µs 35.961 µs]
+                        thrpt:  [27.808 Melem/s 28.431 Melem/s 29.093 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldai
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldai: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldai: Collecting 100 samples in estimated 5.3571 s (61k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldai: Analyzing
+bench1_regex_pequeño_Aldair/regex_par/Aldai
+                        time:   [86.102 µs 87.619 µs 89.270 µs]
+                        thrpt:  [11.202 Melem/s 11.413 Melem/s 11.614 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldair
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldair: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldair: Collecting 100 samples in estimated 5.0620 s (136k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_seq/Aldair: Analyzing
+bench1_regex_pequeño_Aldair/regex_seq/Aldair
+                        time:   [33.751 µs 34.380 µs 35.108 µs]
+                        thrpt:  [28.483 Melem/s 29.087 Melem/s 29.628 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldair
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldair: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldair: Collecting 100 samples in estimated 5.3695 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Aldair/regex_par/Aldair: Analyzing
+bench1_regex_pequeño_Aldair/regex_par/Aldair
+                        time:   [80.224 µs 81.754 µs 83.290 µs]
+                        thrpt:  [12.006 Melem/s 12.232 Melem/s 12.465 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/E
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/E: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/E: Collecting 100 samples in estimated 5.0698 s (177k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/E: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/E
+                        time:   [28.586 µs 28.658 µs 28.735 µs]
+                        thrpt:  [34.801 Melem/s 34.895 Melem/s 34.982 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/E
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/E: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/E: Collecting 100 samples in estimated 5.2216 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/E: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/E
+                        time:   [72.067 µs 72.400 µs 72.791 µs]
+                        thrpt:  [13.738 Melem/s 13.812 Melem/s 13.876 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Ed
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Ed: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Ed: Collecting 100 samples in estimated 5.0800 s (172k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Ed: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/Ed
+                        time:   [29.597 µs 29.684 µs 29.795 µs]
+                        thrpt:  [33.563 Melem/s 33.688 Melem/s 33.788 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  9 (9.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Ed
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Ed: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Ed: Collecting 100 samples in estimated 5.3704 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Ed: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/Ed
+                        time:   [74.577 µs 74.982 µs 75.418 µs]
+                        thrpt:  [13.259 Melem/s 13.336 Melem/s 13.409 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edi
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edi: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edi: Collecting 100 samples in estimated 5.1099 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edi: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/Edi
+                        time:   [30.561 µs 30.692 µs 30.842 µs]
+                        thrpt:  [32.423 Melem/s 32.582 Melem/s 32.721 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edi
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edi: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edi: Collecting 100 samples in estimated 5.2617 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edi: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/Edi
+                        time:   [73.837 µs 74.161 µs 74.505 µs]
+                        thrpt:  [13.422 Melem/s 13.484 Melem/s 13.543 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edin
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edin: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edin: Collecting 100 samples in estimated 5.1500 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edin: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/Edin
+                        time:   [30.731 µs 30.826 µs 30.932 µs]
+                        thrpt:  [32.329 Melem/s 32.440 Melem/s 32.541 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edin
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edin: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edin: Collecting 100 samples in estimated 5.3150 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edin: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/Edin
+                        time:   [73.911 µs 74.274 µs 74.688 µs]
+                        thrpt:  [13.389 Melem/s 13.464 Melem/s 13.530 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  2 (2.00%) high mild
+  6 (6.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edins
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edins: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edins: Collecting 100 samples in estimated 5.1967 s (101k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edins: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/Edins
+                        time:   [51.267 µs 51.464 µs 51.685 µs]
+                        thrpt:  [19.348 Melem/s 19.431 Melem/s 19.506 Melem/s]
+Found 14 outliers among 100 measurements (14.00%)
+  8 (8.00%) high mild
+  6 (6.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edins
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edins: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edins: Collecting 100 samples in estimated 5.2822 s (50k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edins: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/Edins
+                        time:   [102.69 µs 103.20 µs 103.73 µs]
+                        thrpt:  [9.6404 Melem/s 9.6903 Melem/s 9.7382 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinso
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinso: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinso: Collecting 100 samples in estimated 5.0836 s (101k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinso: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/Edinso
+                        time:   [50.265 µs 50.526 µs 50.818 µs]
+                        thrpt:  [19.678 Melem/s 19.792 Melem/s 19.894 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinso
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinso: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinso: Collecting 100 samples in estimated 5.4777 s (56k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinso: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/Edinso
+                        time:   [96.064 µs 96.529 µs 97.059 µs]
+                        thrpt:  [10.303 Melem/s 10.360 Melem/s 10.410 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  6 (6.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinson
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinson: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinson: Collecting 100 samples in estimated 5.1775 s (111k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_seq/Edinson: Analyzing
+bench1_regex_pequeño_Edinson/regex_seq/Edinson
+                        time:   [46.730 µs 47.364 µs 48.003 µs]
+                        thrpt:  [20.832 Melem/s 21.113 Melem/s 21.400 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  9 (9.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinson
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinson: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinson: Collecting 100 samples in estimated 5.1336 s (50k iterations)
+Benchmarking bench1_regex_pequeño_Edinson/regex_par/Edinson: Analyzing
+bench1_regex_pequeño_Edinson/regex_par/Edinson
+                        time:   [94.086 µs 94.544 µs 95.052 µs]
+                        thrpt:  [10.521 Melem/s 10.577 Melem/s 10.629 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/A
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/A: Collecting 100 samples in estimated 5.0719 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/A: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/A
+                        time:   [28.599 µs 28.687 µs 28.792 µs]
+                        thrpt:  [34.732 Melem/s 34.859 Melem/s 34.966 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/A
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/A: Collecting 100 samples in estimated 5.2443 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/A: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/A
+                        time:   [72.449 µs 72.899 µs 73.395 µs]
+                        thrpt:  [13.625 Melem/s 13.718 Melem/s 13.803 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ah
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ah: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ah: Collecting 100 samples in estimated 5.0709 s (172k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ah: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/Ah
+                        time:   [29.299 µs 29.442 µs 29.634 µs]
+                        thrpt:  [33.745 Melem/s 33.965 Melem/s 34.130 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ah
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ah: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ah: Collecting 100 samples in estimated 5.3218 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ah: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/Ah
+                        time:   [73.783 µs 74.179 µs 74.630 µs]
+                        thrpt:  [13.399 Melem/s 13.481 Melem/s 13.553 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahi
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahi: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahi: Collecting 100 samples in estimated 5.0468 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahi: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/Ahi
+                        time:   [30.177 µs 30.249 µs 30.329 µs]
+                        thrpt:  [32.972 Melem/s 33.059 Melem/s 33.138 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahi
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahi: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahi: Collecting 100 samples in estimated 5.3730 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahi: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/Ahi
+                        time:   [75.077 µs 75.421 µs 75.801 µs]
+                        thrpt:  [13.192 Melem/s 13.259 Melem/s 13.320 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahil
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahil: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahil: Collecting 100 samples in estimated 5.1053 s (162k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahil: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/Ahil
+                        time:   [31.146 µs 31.266 µs 31.399 µs]
+                        thrpt:  [31.848 Melem/s 31.983 Melem/s 32.107 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahil
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahil: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahil: Collecting 100 samples in estimated 5.3804 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahil: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/Ahil
+                        time:   [74.741 µs 75.122 µs 75.556 µs]
+                        thrpt:  [13.235 Melem/s 13.312 Melem/s 13.379 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilt
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilt: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilt: Collecting 100 samples in estimated 5.0406 s (157k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilt: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/Ahilt
+                        time:   [32.043 µs 32.176 µs 32.333 µs]
+                        thrpt:  [30.928 Melem/s 31.079 Melem/s 31.208 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilt
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilt: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilt: Collecting 100 samples in estimated 5.0872 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilt: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/Ahilt
+                        time:   [76.094 µs 76.517 µs 76.975 µs]
+                        thrpt:  [12.991 Melem/s 13.069 Melem/s 13.142 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilto
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilto: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilto: Collecting 100 samples in estimated 5.0210 s (162k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilto: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/Ahilto
+                        time:   [30.771 µs 30.848 µs 30.937 µs]
+                        thrpt:  [32.324 Melem/s 32.417 Melem/s 32.498 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilto
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilto: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilto: Collecting 100 samples in estimated 5.2340 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilto: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/Ahilto
+                        time:   [75.309 µs 76.386 µs 77.639 µs]
+                        thrpt:  [12.880 Melem/s 13.091 Melem/s 13.279 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  7 (7.00%) high mild
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilton
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilton: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilton: Collecting 100 samples in estimated 5.0953 s (192k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_seq/Ahilton: Analyzing
+bench1_regex_pequeño_Ahilton/regex_seq/Ahilton
+                        time:   [26.624 µs 26.696 µs 26.778 µs]
+                        thrpt:  [37.343 Melem/s 37.458 Melem/s 37.560 Melem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  1 (1.00%) low mild
+  6 (6.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilton
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilton: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilton: Collecting 100 samples in estimated 5.1974 s (76k iterations)
+Benchmarking bench1_regex_pequeño_Ahilton/regex_par/Ahilton: Analyzing
+bench1_regex_pequeño_Ahilton/regex_par/Ahilton
+                        time:   [68.097 µs 68.629 µs 69.270 µs]
+                        thrpt:  [14.436 Melem/s 14.571 Melem/s 14.685 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  9 (9.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/R
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/R: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/R: Collecting 100 samples in estimated 5.1468 s (177k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/R: Analyzing
+bench1_regex_pequeño_Renzo/regex_seq/R
+                        time:   [28.054 µs 28.153 µs 28.255 µs]
+                        thrpt:  [35.392 Melem/s 35.520 Melem/s 35.645 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/R
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/R: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/R: Collecting 100 samples in estimated 5.2354 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/R: Analyzing
+bench1_regex_pequeño_Renzo/regex_par/R
+                        time:   [75.409 µs 76.450 µs 77.639 µs]
+                        thrpt:  [12.880 Melem/s 13.080 Melem/s 13.261 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Re
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Re: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Re: Collecting 100 samples in estimated 5.0834 s (177k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Re: Analyzing
+bench1_regex_pequeño_Renzo/regex_seq/Re
+                        time:   [28.600 µs 28.694 µs 28.800 µs]
+                        thrpt:  [34.723 Melem/s 34.850 Melem/s 34.965 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  9 (9.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Re
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Re: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Re: Collecting 100 samples in estimated 5.3211 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Re: Analyzing
+bench1_regex_pequeño_Renzo/regex_par/Re
+                        time:   [73.470 µs 73.791 µs 74.138 µs]
+                        thrpt:  [13.488 Melem/s 13.552 Melem/s 13.611 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Ren
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Ren: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Ren: Collecting 100 samples in estimated 5.1283 s (172k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Ren: Analyzing
+bench1_regex_pequeño_Renzo/regex_seq/Ren
+                        time:   [29.722 µs 29.806 µs 29.898 µs]
+                        thrpt:  [33.447 Melem/s 33.550 Melem/s 33.645 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  9 (9.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Ren
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Ren: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Ren: Collecting 100 samples in estimated 5.1606 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Ren: Analyzing
+bench1_regex_pequeño_Renzo/regex_par/Ren
+                        time:   [76.101 µs 76.681 µs 77.357 µs]
+                        thrpt:  [12.927 Melem/s 13.041 Melem/s 13.140 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renz
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renz: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renz: Collecting 100 samples in estimated 5.1305 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renz: Analyzing
+bench1_regex_pequeño_Renzo/regex_seq/Renz
+                        time:   [30.648 µs 30.737 µs 30.837 µs]
+                        thrpt:  [32.429 Melem/s 32.535 Melem/s 32.628 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renz
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renz: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renz: Collecting 100 samples in estimated 5.0415 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renz: Analyzing
+bench1_regex_pequeño_Renzo/regex_par/Renz
+                        time:   [75.788 µs 76.333 µs 77.007 µs]
+                        thrpt:  [12.986 Melem/s 13.100 Melem/s 13.195 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  3 (3.00%) high mild
+  7 (7.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renzo
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renzo: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renzo: Collecting 100 samples in estimated 5.0704 s (162k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_seq/Renzo: Analyzing
+bench1_regex_pequeño_Renzo/regex_seq/Renzo
+                        time:   [31.211 µs 31.288 µs 31.371 µs]
+                        thrpt:  [31.877 Melem/s 31.962 Melem/s 32.040 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  8 (8.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renzo
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renzo: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renzo: Collecting 100 samples in estimated 5.0102 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Renzo/regex_par/Renzo: Analyzing
+bench1_regex_pequeño_Renzo/regex_par/Renzo
+                        time:   [75.423 µs 75.803 µs 76.231 µs]
+                        thrpt:  [13.118 Melem/s 13.192 Melem/s 13.259 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  8 (8.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/M
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/M: Collecting 100 samples in estimated 5.0364 s (177k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/M: Analyzing
+bench1_regex_pequeño_Maite/regex_seq/M
+                        time:   [28.460 µs 28.542 µs 28.632 µs]
+                        thrpt:  [34.925 Melem/s 35.035 Melem/s 35.137 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_par/M
+Benchmarking bench1_regex_pequeño_Maite/regex_par/M: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_par/M: Collecting 100 samples in estimated 5.2193 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_par/M: Analyzing
+bench1_regex_pequeño_Maite/regex_par/M
+                        time:   [86.099 µs 88.081 µs 89.930 µs]
+                        thrpt:  [11.120 Melem/s 11.353 Melem/s 11.615 Melem/s]
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Ma
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Ma: Collecting 100 samples in estimated 5.1288 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Ma: Analyzing
+bench1_regex_pequeño_Maite/regex_seq/Ma
+                        time:   [29.520 µs 29.593 µs 29.673 µs]
+                        thrpt:  [33.701 Melem/s 33.792 Melem/s 33.876 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Ma
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Ma: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Ma: Collecting 100 samples in estimated 5.3809 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Ma: Analyzing
+bench1_regex_pequeño_Maite/regex_par/Ma
+                        time:   [76.489 µs 77.741 µs 79.175 µs]
+                        thrpt:  [12.630 Melem/s 12.863 Melem/s 13.074 Melem/s]
+Found 14 outliers among 100 measurements (14.00%)
+  5 (5.00%) high mild
+  9 (9.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mai
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mai: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mai: Collecting 100 samples in estimated 5.0925 s (167k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mai: Analyzing
+bench1_regex_pequeño_Maite/regex_seq/Mai
+                        time:   [30.215 µs 30.299 µs 30.390 µs]
+                        thrpt:  [32.905 Melem/s 33.005 Melem/s 33.096 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  7 (7.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mai
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mai: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mai: Collecting 100 samples in estimated 5.1357 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mai: Analyzing
+bench1_regex_pequeño_Maite/regex_par/Mai
+                        time:   [76.379 µs 76.821 µs 77.300 µs]
+                        thrpt:  [12.937 Melem/s 13.017 Melem/s 13.093 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  7 (7.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mait
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mait: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mait: Collecting 100 samples in estimated 5.0672 s (162k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Mait: Analyzing
+bench1_regex_pequeño_Maite/regex_seq/Mait
+                        time:   [31.532 µs 31.639 µs 31.744 µs]
+                        thrpt:  [31.502 Melem/s 31.607 Melem/s 31.714 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mait
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mait: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mait: Collecting 100 samples in estimated 5.2085 s (71k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Mait: Analyzing
+bench1_regex_pequeño_Maite/regex_par/Mait
+                        time:   [72.614 µs 72.986 µs 73.401 µs]
+                        thrpt:  [13.624 Melem/s 13.701 Melem/s 13.772 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Maite
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Maite: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Maite: Collecting 100 samples in estimated 5.0346 s (157k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_seq/Maite: Analyzing
+bench1_regex_pequeño_Maite/regex_seq/Maite
+                        time:   [31.709 µs 31.808 µs 31.913 µs]
+                        thrpt:  [31.335 Melem/s 31.439 Melem/s 31.537 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Maite
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Maite: Warming up for 3.0000 s
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Maite: Collecting 100 samples in estimated 5.0085 s (66k iterations)
+Benchmarking bench1_regex_pequeño_Maite/regex_par/Maite: Analyzing
+bench1_regex_pequeño_Maite/regex_par/Maite
+                        time:   [74.786 µs 75.220 µs 75.711 µs]
+                        thrpt:  [13.208 Melem/s 13.294 Melem/s 13.372 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  8 (8.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/A
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/A: Collecting 100 samples in estimated 9.6118 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/A: Analyzing
+bench1_regex_mediano_Aldair/regex_seq/A
+                        time:   [942.75 µs 944.83 µs 946.92 µs]
+                        thrpt:  [52.803 Melem/s 52.920 Melem/s 53.036 Melem/s]
+                 change:
+                        time:   [-40.549% -40.290% -40.029%] (p = 0.00 < 0.05)
+                        thrpt:  [+66.746% +67.475% +68.206%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench1_regex_mediano_Aldair/regex_par/A
+Benchmarking bench1_regex_mediano_Aldair/regex_par/A: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.4s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Aldair/regex_par/A: Collecting 100 samples in estimated 5.3609 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_par/A: Analyzing
+bench1_regex_mediano_Aldair/regex_par/A
+                        time:   [1.0446 ms 1.0541 ms 1.0641 ms]
+                        thrpt:  [46.988 Melem/s 47.433 Melem/s 47.863 Melem/s]
+                 change:
+                        time:   [-51.416% -48.996% -46.318%] (p = 0.00 < 0.05)
+                        thrpt:  [+86.282% +96.061% +105.83%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Al
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Al: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Al: Collecting 100 samples in estimated 9.7112 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Al: Analyzing
+bench1_regex_mediano_Aldair/regex_seq/Al
+                        time:   [968.32 µs 975.10 µs 983.19 µs]
+                        thrpt:  [50.855 Melem/s 51.277 Melem/s 51.636 Melem/s]
+                 change:
+                        time:   [-38.455% -38.092% -37.714%] (p = 0.00 < 0.05)
+                        thrpt:  [+60.551% +61.531% +62.482%]
+                        Performance has improved.
+Found 9 outliers among 100 measurements (9.00%)
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Al
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Al: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.4s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Al: Collecting 100 samples in estimated 5.3910 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Al: Analyzing
+bench1_regex_mediano_Aldair/regex_par/Al
+                        time:   [1.0814 ms 1.1142 ms 1.1458 ms]
+                        thrpt:  [43.639 Melem/s 44.875 Melem/s 46.237 Melem/s]
+                 change:
+                        time:   [-52.754% -50.576% -48.246%] (p = 0.00 < 0.05)
+                        thrpt:  [+93.222% +102.33% +111.66%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Ald
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Ald: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.0s, enable flat sampling, or reduce sample count to 70.
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Ald: Collecting 100 samples in estimated 5.0215 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Ald: Analyzing
+bench1_regex_mediano_Aldair/regex_seq/Ald
+                        time:   [969.51 µs 975.04 µs 981.51 µs]
+                        thrpt:  [50.942 Melem/s 51.280 Melem/s 51.572 Melem/s]
+                 change:
+                        time:   [-37.122% -36.522% -35.839%] (p = 0.00 < 0.05)
+                        thrpt:  [+55.858% +57.535% +59.039%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Ald
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Ald: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Ald: Collecting 100 samples in estimated 7.6589 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Ald: Analyzing
+bench1_regex_mediano_Aldair/regex_par/Ald
+                        time:   [739.12 µs 748.10 µs 758.14 µs]
+                        thrpt:  [65.951 Melem/s 66.836 Melem/s 67.648 Melem/s]
+                 change:
+                        time:   [-60.377% -57.935% -55.304%] (p = 0.00 < 0.05)
+                        thrpt:  [+123.73% +137.73% +152.38%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Alda
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Alda: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Alda: Collecting 100 samples in estimated 9.4213 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Alda: Analyzing
+bench1_regex_mediano_Aldair/regex_seq/Alda
+                        time:   [926.38 µs 928.99 µs 931.73 µs]
+                        thrpt:  [53.663 Melem/s 53.822 Melem/s 53.974 Melem/s]
+                 change:
+                        time:   [-42.966% -42.324% -41.669%] (p = 0.00 < 0.05)
+                        thrpt:  [+71.436% +73.382% +75.333%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Alda
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Alda: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Alda: Collecting 100 samples in estimated 8.6568 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Alda: Analyzing
+bench1_regex_mediano_Aldair/regex_par/Alda
+                        time:   [749.67 µs 761.23 µs 773.18 µs]
+                        thrpt:  [64.668 Melem/s 65.683 Melem/s 66.696 Melem/s]
+                 change:
+                        time:   [-52.568% -50.341% -48.035%] (p = 0.00 < 0.05)
+                        thrpt:  [+92.437% +101.37% +110.83%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldai
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldai: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldai: Collecting 100 samples in estimated 9.3161 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldai: Analyzing
+bench1_regex_mediano_Aldair/regex_seq/Aldai
+                        time:   [920.14 µs 923.55 µs 927.45 µs]
+                        thrpt:  [53.911 Melem/s 54.139 Melem/s 54.339 Melem/s]
+                 change:
+                        time:   [-39.844% -39.354% -38.888%] (p = 0.00 < 0.05)
+                        thrpt:  [+63.634% +64.890% +66.235%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldai
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldai: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldai: Collecting 100 samples in estimated 9.6937 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldai: Analyzing
+bench1_regex_mediano_Aldair/regex_par/Aldai
+                        time:   [932.60 µs 942.11 µs 952.00 µs]
+                        thrpt:  [52.521 Melem/s 53.073 Melem/s 53.614 Melem/s]
+                 change:
+                        time:   [-53.443% -51.123% -48.699%] (p = 0.00 < 0.05)
+                        thrpt:  [+94.929% +104.59% +114.79%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldair
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldair: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldair: Collecting 100 samples in estimated 8.8233 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_seq/Aldair: Analyzing
+bench1_regex_mediano_Aldair/regex_seq/Aldair
+                        time:   [868.20 µs 872.19 µs 876.20 µs]
+                        thrpt:  [57.065 Melem/s 57.327 Melem/s 57.591 Melem/s]
+                 change:
+                        time:   [-38.767% -38.123% -37.475%] (p = 0.00 < 0.05)
+                        thrpt:  [+59.936% +61.612% +63.311%]
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldair
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldair: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldair: Collecting 100 samples in estimated 6.3530 s (10k iterations)
+Benchmarking bench1_regex_mediano_Aldair/regex_par/Aldair: Analyzing
+bench1_regex_mediano_Aldair/regex_par/Aldair
+                        time:   [678.11 µs 702.68 µs 727.15 µs]
+                        thrpt:  [68.762 Melem/s 71.156 Melem/s 73.734 Melem/s]
+                 change:
+                        time:   [-58.250% -55.996% -53.544%] (p = 0.00 < 0.05)
+                        thrpt:  [+115.26% +127.25% +139.52%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/E
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/E: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.4s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/E: Collecting 100 samples in estimated 5.3561 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/E: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/E
+                        time:   [928.03 µs 932.16 µs 936.81 µs]
+                        thrpt:  [53.373 Melem/s 53.639 Melem/s 53.878 Melem/s]
+                 change:
+                        time:   [-42.312% -41.657% -41.003%] (p = 0.00 < 0.05)
+                        thrpt:  [+69.500% +71.399% +73.346%]
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  7 (7.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_par/E
+Benchmarking bench1_regex_mediano_Edinson/regex_par/E: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.4s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Edinson/regex_par/E: Collecting 100 samples in estimated 5.3917 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/E: Analyzing
+bench1_regex_mediano_Edinson/regex_par/E
+                        time:   [1.0396 ms 1.0489 ms 1.0595 ms]
+                        thrpt:  [47.190 Melem/s 47.667 Melem/s 48.097 Melem/s]
+                 change:
+                        time:   [-43.293% -40.976% -38.618%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.915% +69.421% +76.346%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Ed
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Ed: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Ed: Collecting 100 samples in estimated 9.5468 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Ed: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/Ed
+                        time:   [943.38 µs 946.93 µs 950.73 µs]
+                        thrpt:  [52.591 Melem/s 52.802 Melem/s 53.001 Melem/s]
+                 change:
+                        time:   [-39.440% -38.846% -38.330%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.153% +63.521% +65.126%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Ed
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Ed: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.4s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Ed: Collecting 100 samples in estimated 5.4497 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Ed: Analyzing
+bench1_regex_mediano_Edinson/regex_par/Ed
+                        time:   [1.1008 ms 1.1211 ms 1.1435 ms]
+                        thrpt:  [43.726 Melem/s 44.600 Melem/s 45.422 Melem/s]
+                 change:
+                        time:   [-54.948% -52.828% -50.573%] (p = 0.00 < 0.05)
+                        thrpt:  [+102.32% +111.99% +121.97%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edi
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edi: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edi: Collecting 100 samples in estimated 9.4763 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edi: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/Edi
+                        time:   [943.63 µs 946.69 µs 949.73 µs]
+                        thrpt:  [52.647 Melem/s 52.816 Melem/s 52.987 Melem/s]
+                 change:
+                        time:   [-40.313% -39.865% -39.431%] (p = 0.00 < 0.05)
+                        thrpt:  [+65.100% +66.292% +67.541%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edi
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edi: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.0s, enable flat sampling, or reduce sample count to 70.
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edi: Collecting 100 samples in estimated 5.0413 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edi: Analyzing
+bench1_regex_mediano_Edinson/regex_par/Edi
+                        time:   [979.68 µs 988.67 µs 998.12 µs]
+                        thrpt:  [50.094 Melem/s 50.573 Melem/s 51.037 Melem/s]
+                 change:
+                        time:   [-30.517% -26.324% -21.974%] (p = 0.00 < 0.05)
+                        thrpt:  [+28.162% +35.729% +43.919%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edin
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edin: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edin: Collecting 100 samples in estimated 9.2477 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edin: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/Edin
+                        time:   [913.19 µs 915.70 µs 918.50 µs]
+                        thrpt:  [54.436 Melem/s 54.603 Melem/s 54.753 Melem/s]
+                 change:
+                        time:   [-38.849% -38.642% -38.434%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.428% +62.979% +63.530%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edin
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edin: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edin: Collecting 100 samples in estimated 7.4430 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edin: Analyzing
+bench1_regex_mediano_Edinson/regex_par/Edin
+                        time:   [714.42 µs 721.50 µs 728.79 µs]
+                        thrpt:  [68.607 Melem/s 69.300 Melem/s 69.987 Melem/s]
+                 change:
+                        time:   [-80.420% -76.627% -71.752%] (p = 0.00 < 0.05)
+                        thrpt:  [+254.01% +327.85% +410.72%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edins
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edins: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edins: Collecting 100 samples in estimated 9.4005 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edins: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/Edins
+                        time:   [926.67 µs 929.21 µs 931.66 µs]
+                        thrpt:  [53.667 Melem/s 53.809 Melem/s 53.957 Melem/s]
+                 change:
+                        time:   [-40.631% -40.047% -39.468%] (p = 0.00 < 0.05)
+                        thrpt:  [+65.202% +66.797% +68.438%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edins
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edins: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edins: Collecting 100 samples in estimated 9.9899 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edins: Analyzing
+bench1_regex_mediano_Edinson/regex_par/Edins
+                        time:   [1.0076 ms 1.0342 ms 1.0613 ms]
+                        thrpt:  [47.110 Melem/s 48.346 Melem/s 49.621 Melem/s]
+                 change:
+                        time:   [-55.816% -53.104% -50.220%] (p = 0.00 < 0.05)
+                        thrpt:  [+100.88% +113.24% +126.33%]
+                        Performance has improved.
+Found 9 outliers among 100 measurements (9.00%)
+  8 (8.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinso
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinso: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinso: Collecting 100 samples in estimated 9.4078 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinso: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/Edinso
+                        time:   [913.73 µs 921.70 µs 929.55 µs]
+                        thrpt:  [53.790 Melem/s 54.247 Melem/s 54.721 Melem/s]
+                 change:
+                        time:   [-39.607% -38.850% -38.139%] (p = 0.00 < 0.05)
+                        thrpt:  [+61.652% +63.534% +65.581%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinso
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinso: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinso: Collecting 100 samples in estimated 8.2366 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinso: Analyzing
+bench1_regex_mediano_Edinson/regex_par/Edinso
+                        time:   [791.45 µs 804.70 µs 817.91 µs]
+                        thrpt:  [61.131 Melem/s 62.135 Melem/s 63.175 Melem/s]
+                 change:
+                        time:   [-56.566% -51.164% -46.411%] (p = 0.00 < 0.05)
+                        thrpt:  [+86.605% +104.77% +130.23%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinson
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinson: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinson: Collecting 100 samples in estimated 7.5125 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_seq/Edinson: Analyzing
+bench1_regex_mediano_Edinson/regex_seq/Edinson
+                        time:   [729.16 µs 734.75 µs 741.47 µs]
+                        thrpt:  [67.434 Melem/s 68.051 Melem/s 68.572 Melem/s]
+                 change:
+                        time:   [-37.383% -36.502% -35.567%] (p = 0.00 < 0.05)
+                        thrpt:  [+55.201% +57.486% +59.702%]
+                        Performance has improved.
+Found 13 outliers among 100 measurements (13.00%)
+  13 (13.00%) high mild
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinson
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinson: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinson: Collecting 100 samples in estimated 5.7462 s (10k iterations)
+Benchmarking bench1_regex_mediano_Edinson/regex_par/Edinson: Analyzing
+bench1_regex_mediano_Edinson/regex_par/Edinson
+                        time:   [561.56 µs 570.05 µs 578.68 µs]
+                        thrpt:  [86.404 Melem/s 87.712 Melem/s 89.038 Melem/s]
+                 change:
+                        time:   [-56.155% -54.404% -52.594%] (p = 0.00 < 0.05)
+                        thrpt:  [+110.94% +119.32% +128.07%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/A
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/A: Collecting 100 samples in estimated 9.6927 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/A: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/A
+                        time:   [957.42 µs 962.24 µs 967.63 µs]
+                        thrpt:  [51.672 Melem/s 51.962 Melem/s 52.224 Melem/s]
+                 change:
+                        time:   [-38.132% -37.735% -37.319%] (p = 0.00 < 0.05)
+                        thrpt:  [+59.539% +60.603% +61.635%]
+                        Performance has improved.
+Found 9 outliers among 100 measurements (9.00%)
+  4 (4.00%) high mild
+  5 (5.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/A
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/A: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.6s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/A: Collecting 100 samples in estimated 5.6168 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/A: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/A
+                        time:   [1.0881 ms 1.1023 ms 1.1174 ms]
+                        thrpt:  [44.747 Melem/s 45.359 Melem/s 45.952 Melem/s]
+                 change:
+                        time:   [-41.050% -36.291% -32.010%] (p = 0.00 < 0.05)
+                        thrpt:  [+47.080% +56.963% +69.634%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ah
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ah: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ah: Collecting 100 samples in estimated 9.6568 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ah: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/Ah
+                        time:   [947.35 µs 950.46 µs 953.90 µs]
+                        thrpt:  [52.417 Melem/s 52.606 Melem/s 52.779 Melem/s]
+                 change:
+                        time:   [-39.481% -39.016% -38.579%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.810% +63.976% +65.236%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ah
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ah: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ah: Collecting 100 samples in estimated 8.1495 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ah: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/Ah
+                        time:   [775.75 µs 786.79 µs 798.43 µs]
+                        thrpt:  [62.623 Melem/s 63.550 Melem/s 64.454 Melem/s]
+                 change:
+                        time:   [-56.999% -53.833% -50.803%] (p = 0.00 < 0.05)
+                        thrpt:  [+103.27% +116.60% +132.55%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahi
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahi: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahi: Collecting 100 samples in estimated 9.6597 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahi: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/Ahi
+                        time:   [950.42 µs 953.14 µs 955.93 µs]
+                        thrpt:  [52.305 Melem/s 52.458 Melem/s 52.608 Melem/s]
+                 change:
+                        time:   [-41.385% -40.565% -39.947%] (p = 0.00 < 0.05)
+                        thrpt:  [+66.521% +68.250% +70.604%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahi
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahi: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahi: Collecting 100 samples in estimated 8.1696 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahi: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/Ahi
+                        time:   [779.86 µs 789.03 µs 798.40 µs]
+                        thrpt:  [62.625 Melem/s 63.369 Melem/s 64.114 Melem/s]
+                 change:
+                        time:   [-59.419% -57.814% -56.139%] (p = 0.00 < 0.05)
+                        thrpt:  [+127.99% +137.05% +146.42%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahil
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahil: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahil: Collecting 100 samples in estimated 9.4723 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahil: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/Ahil
+                        time:   [945.83 µs 949.98 µs 954.45 µs]
+                        thrpt:  [52.386 Melem/s 52.633 Melem/s 52.863 Melem/s]
+                 change:
+                        time:   [-41.919% -41.432% -40.921%] (p = 0.00 < 0.05)
+                        thrpt:  [+69.264% +70.741% +72.172%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahil
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahil: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahil: Collecting 100 samples in estimated 7.8977 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahil: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/Ahil
+                        time:   [760.48 µs 767.79 µs 775.68 µs]
+                        thrpt:  [64.460 Melem/s 65.122 Melem/s 65.748 Melem/s]
+                 change:
+                        time:   [-47.760% -45.745% -43.518%] (p = 0.00 < 0.05)
+                        thrpt:  [+77.048% +84.314% +91.425%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilt
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilt: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilt: Collecting 100 samples in estimated 9.4372 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilt: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/Ahilt
+                        time:   [910.16 µs 912.71 µs 915.23 µs]
+                        thrpt:  [54.631 Melem/s 54.782 Melem/s 54.935 Melem/s]
+                 change:
+                        time:   [-39.796% -38.890% -38.231%] (p = 0.00 < 0.05)
+                        thrpt:  [+61.893% +63.638% +66.101%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilt
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilt: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilt: Collecting 100 samples in estimated 7.4803 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilt: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/Ahilt
+                        time:   [722.02 µs 740.03 µs 760.20 µs]
+                        thrpt:  [65.773 Melem/s 67.564 Melem/s 69.250 Melem/s]
+                 change:
+                        time:   [-60.738% -58.385% -55.869%] (p = 0.00 < 0.05)
+                        thrpt:  [+126.60% +140.30% +154.70%]
+                        Performance has improved.
+Found 8 outliers among 100 measurements (8.00%)
+  6 (6.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilto
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilto: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilto: Collecting 100 samples in estimated 8.9368 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilto: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/Ahilto
+                        time:   [865.24 µs 868.39 µs 871.75 µs]
+                        thrpt:  [57.356 Melem/s 57.578 Melem/s 57.788 Melem/s]
+                 change:
+                        time:   [-36.582% -36.099% -35.615%] (p = 0.00 < 0.05)
+                        thrpt:  [+55.316% +56.492% +57.684%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilto
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilto: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilto: Collecting 100 samples in estimated 7.5645 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilto: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/Ahilto
+                        time:   [731.48 µs 739.86 µs 748.30 µs]
+                        thrpt:  [66.818 Melem/s 67.580 Melem/s 68.355 Melem/s]
+                 change:
+                        time:   [-52.068% -49.421% -46.521%] (p = 0.00 < 0.05)
+                        thrpt:  [+86.991% +97.711% +108.63%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilton
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilton: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilton: Collecting 100 samples in estimated 7.1071 s (10k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_seq/Ahilton: Analyzing
+bench1_regex_mediano_Ahilton/regex_seq/Ahilton
+                        time:   [706.13 µs 708.97 µs 712.06 µs]
+                        thrpt:  [70.219 Melem/s 70.525 Melem/s 70.809 Melem/s]
+                 change:
+                        time:   [-36.856% -36.323% -35.771%] (p = 0.00 < 0.05)
+                        thrpt:  [+55.692% +57.043% +58.369%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilton
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilton: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilton: Collecting 100 samples in estimated 6.0740 s (15k iterations)
+Benchmarking bench1_regex_mediano_Ahilton/regex_par/Ahilton: Analyzing
+bench1_regex_mediano_Ahilton/regex_par/Ahilton
+                        time:   [386.35 µs 391.03 µs 395.94 µs]
+                        thrpt:  [126.28 Melem/s 127.87 Melem/s 129.42 Melem/s]
+                 change:
+                        time:   [-70.513% -68.624% -66.568%] (p = 0.00 < 0.05)
+                        thrpt:  [+199.11% +218.71% +239.14%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/R
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/R: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/R: Collecting 100 samples in estimated 9.4811 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/R: Analyzing
+bench1_regex_mediano_Renzo/regex_seq/R
+                        time:   [932.02 µs 934.77 µs 937.63 µs]
+                        thrpt:  [53.326 Melem/s 53.489 Melem/s 53.647 Melem/s]
+                 change:
+                        time:   [-38.738% -38.433% -38.098%] (p = 0.00 < 0.05)
+                        thrpt:  [+61.546% +62.425% +63.234%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_par/R
+Benchmarking bench1_regex_mediano_Renzo/regex_par/R: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.3s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Renzo/regex_par/R: Collecting 100 samples in estimated 5.3198 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_par/R: Analyzing
+bench1_regex_mediano_Renzo/regex_par/R
+                        time:   [1.0257 ms 1.0375 ms 1.0499 ms]
+                        thrpt:  [47.625 Melem/s 48.190 Melem/s 48.746 Melem/s]
+                 change:
+                        time:   [-45.427% -43.092% -40.704%] (p = 0.00 < 0.05)
+                        thrpt:  [+68.645% +75.721% +83.239%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low severe
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Re
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Re: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Re: Collecting 100 samples in estimated 9.4515 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Re: Analyzing
+bench1_regex_mediano_Renzo/regex_seq/Re
+                        time:   [927.42 µs 930.91 µs 934.33 µs]
+                        thrpt:  [53.514 Melem/s 53.711 Melem/s 53.913 Melem/s]
+                 change:
+                        time:   [-39.705% -39.180% -38.564%] (p = 0.00 < 0.05)
+                        thrpt:  [+62.771% +64.421% +65.851%]
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Re
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Re: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Re: Collecting 100 samples in estimated 8.1503 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Re: Analyzing
+bench1_regex_mediano_Renzo/regex_par/Re
+                        time:   [782.87 µs 790.61 µs 798.67 µs]
+                        thrpt:  [62.604 Melem/s 63.243 Melem/s 63.868 Melem/s]
+                 change:
+                        time:   [-61.920% -60.190% -58.363%] (p = 0.00 < 0.05)
+                        thrpt:  [+140.17% +151.19% +162.60%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Ren
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Ren: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Ren: Collecting 100 samples in estimated 9.5102 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Ren: Analyzing
+bench1_regex_mediano_Renzo/regex_seq/Ren
+                        time:   [946.51 µs 949.64 µs 952.89 µs]
+                        thrpt:  [52.472 Melem/s 52.651 Melem/s 52.825 Melem/s]
+                 change:
+                        time:   [-40.508% -39.700% -39.053%] (p = 0.00 < 0.05)
+                        thrpt:  [+64.077% +65.839% +68.091%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Ren
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Ren: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.3s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Ren: Collecting 100 samples in estimated 5.2722 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Ren: Analyzing
+bench1_regex_mediano_Renzo/regex_par/Ren
+                        time:   [1.0215 ms 1.0340 ms 1.0474 ms]
+                        thrpt:  [47.737 Melem/s 48.355 Melem/s 48.948 Melem/s]
+                 change:
+                        time:   [-44.454% -42.197% -39.773%] (p = 0.00 < 0.05)
+                        thrpt:  [+66.038% +73.002% +80.030%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renz
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renz: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renz: Collecting 100 samples in estimated 9.2855 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renz: Analyzing
+bench1_regex_mediano_Renzo/regex_seq/Renz
+                        time:   [918.62 µs 921.07 µs 923.53 µs]
+                        thrpt:  [54.140 Melem/s 54.285 Melem/s 54.429 Melem/s]
+                 change:
+                        time:   [-38.673% -38.114% -37.513%] (p = 0.00 < 0.05)
+                        thrpt:  [+60.033% +61.588% +63.061%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renz
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renz: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.4s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renz: Collecting 100 samples in estimated 5.3538 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renz: Analyzing
+bench1_regex_mediano_Renzo/regex_par/Renz
+                        time:   [1.0456 ms 1.0597 ms 1.0751 ms]
+                        thrpt:  [46.509 Melem/s 47.183 Melem/s 47.818 Melem/s]
+                 change:
+                        time:   [-46.850% -44.032% -41.090%] (p = 0.00 < 0.05)
+                        thrpt:  [+69.750% +78.674% +88.148%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renzo
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renzo: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renzo: Collecting 100 samples in estimated 9.0425 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_seq/Renzo: Analyzing
+bench1_regex_mediano_Renzo/regex_seq/Renzo
+                        time:   [897.46 µs 901.19 µs 905.21 µs]
+                        thrpt:  [55.236 Melem/s 55.482 Melem/s 55.713 Melem/s]
+                 change:
+                        time:   [-40.546% -40.003% -39.490%] (p = 0.00 < 0.05)
+                        thrpt:  [+65.263% +66.675% +68.198%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renzo
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renzo: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renzo: Collecting 100 samples in estimated 8.9826 s (10k iterations)
+Benchmarking bench1_regex_mediano_Renzo/regex_par/Renzo: Analyzing
+bench1_regex_mediano_Renzo/regex_par/Renzo
+                        time:   [835.23 µs 849.17 µs 864.03 µs]
+                        thrpt:  [57.868 Melem/s 58.881 Melem/s 59.864 Melem/s]
+                 change:
+                        time:   [-56.230% -54.194% -52.051%] (p = 0.00 < 0.05)
+                        thrpt:  [+108.56% +118.31% +128.47%]
+                        Performance has improved.
+
+Benchmarking bench1_regex_mediano_Maite/regex_seq/M
+Benchmarking bench1_regex_mediano_Maite/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Maite/regex_seq/M: Collecting 100 samples in estimated 9.6157 s (10k iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_seq/M: Analyzing
+bench1_regex_mediano_Maite/regex_seq/M
+                        time:   [943.07 µs 946.48 µs 950.05 µs]
+                        thrpt:  [52.629 Melem/s 52.827 Melem/s 53.018 Melem/s]
+                 change:
+                        time:   [-41.240% -40.225% -39.386%] (p = 0.00 < 0.05)
+                        thrpt:  [+64.978% +67.294% +70.185%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_par/M
+Benchmarking bench1_regex_mediano_Maite/regex_par/M: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.2s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Maite/regex_par/M: Collecting 100 samples in estimated 5.2379 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_par/M: Analyzing
+bench1_regex_mediano_Maite/regex_par/M
+                        time:   [1.0216 ms 1.0354 ms 1.0500 ms]
+                        thrpt:  [47.618 Melem/s 48.290 Melem/s 48.943 Melem/s]
+                 change:
+                        time:   [-32.877% -29.746% -26.336%] (p = 0.00 < 0.05)
+                        thrpt:  [+35.751% +42.341% +48.979%]
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Ma
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Ma: Collecting 100 samples in estimated 9.7308 s (10k iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Ma: Analyzing
+bench1_regex_mediano_Maite/regex_seq/Ma
+                        time:   [957.85 µs 962.59 µs 967.41 µs]
+                        thrpt:  [51.685 Melem/s 51.943 Melem/s 52.200 Melem/s]
+                 change:
+                        time:   [-40.037% -39.450% -38.866%] (p = 0.00 < 0.05)
+                        thrpt:  [+63.575% +65.153% +66.768%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_par/Ma
+Benchmarking bench1_regex_mediano_Maite/regex_par/Ma: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.3s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Maite/regex_par/Ma: Collecting 100 samples in estimated 5.3419 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_par/Ma: Analyzing
+bench1_regex_mediano_Maite/regex_par/Ma
+                        time:   [1.0230 ms 1.0349 ms 1.0474 ms]
+                        thrpt:  [47.737 Melem/s 48.315 Melem/s 48.874 Melem/s]
+                 change:
+                        time:   [-26.345% -23.275% -19.967%] (p = 0.00 < 0.05)
+                        thrpt:  [+24.949% +30.335% +35.768%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mai
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mai: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mai: Collecting 100 samples in estimated 9.5934 s (10k iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mai: Analyzing
+bench1_regex_mediano_Maite/regex_seq/Mai
+                        time:   [943.13 µs 945.78 µs 948.66 µs]
+                        thrpt:  [52.706 Melem/s 52.866 Melem/s 53.015 Melem/s]
+                 change:
+                        time:   [-39.837% -39.419% -38.967%] (p = 0.00 < 0.05)
+                        thrpt:  [+63.846% +65.067% +66.215%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mai
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mai: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mai: Collecting 100 samples in estimated 8.2774 s (10k iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mai: Analyzing
+bench1_regex_mediano_Maite/regex_par/Mai
+                        time:   [785.89 µs 796.12 µs 806.57 µs]
+                        thrpt:  [61.991 Melem/s 62.805 Melem/s 63.622 Melem/s]
+                 change:
+                        time:   [-57.822% -55.814% -53.752%] (p = 0.00 < 0.05)
+                        thrpt:  [+116.22% +126.31% +137.09%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mait
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mait: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mait: Collecting 100 samples in estimated 9.6249 s (10k iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Mait: Analyzing
+bench1_regex_mediano_Maite/regex_seq/Mait
+                        time:   [938.89 µs 942.36 µs 946.32 µs]
+                        thrpt:  [52.836 Melem/s 53.058 Melem/s 53.254 Melem/s]
+                 change:
+                        time:   [-37.661% -37.279% -36.842%] (p = 0.00 < 0.05)
+                        thrpt:  [+58.334% +59.436% +60.412%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mait
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mait: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.2s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mait: Collecting 100 samples in estimated 5.2052 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_par/Mait: Analyzing
+bench1_regex_mediano_Maite/regex_par/Mait
+                        time:   [993.84 µs 1.0045 ms 1.0155 ms]
+                        thrpt:  [49.235 Melem/s 49.776 Melem/s 50.310 Melem/s]
+                 change:
+                        time:   [-44.688% -39.517% -34.185%] (p = 0.00 < 0.05)
+                        thrpt:  [+51.941% +65.336% +80.793%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Maite
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Maite: Warming up for 3.0000 s
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Maite: Collecting 100 samples in estimated 9.3294 s (10k iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_seq/Maite: Analyzing
+bench1_regex_mediano_Maite/regex_seq/Maite
+                        time:   [918.34 µs 928.79 µs 942.17 µs]
+                        thrpt:  [53.069 Melem/s 53.833 Melem/s 54.446 Melem/s]
+                 change:
+                        time:   [-40.363% -39.774% -39.149%] (p = 0.00 < 0.05)
+                        thrpt:  [+64.336% +66.041% +67.681%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+Benchmarking bench1_regex_mediano_Maite/regex_par/Maite
+Benchmarking bench1_regex_mediano_Maite/regex_par/Maite: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.2s, enable flat sampling, or reduce sample count to 60.
+Benchmarking bench1_regex_mediano_Maite/regex_par/Maite: Collecting 100 samples in estimated 5.2213 s (5050 iterations)
+Benchmarking bench1_regex_mediano_Maite/regex_par/Maite: Analyzing
+bench1_regex_mediano_Maite/regex_par/Maite
+                        time:   [1.0050 ms 1.0165 ms 1.0286 ms]
+                        thrpt:  [48.611 Melem/s 49.188 Melem/s 49.752 Melem/s]
+                 change:
+                        time:   [-58.773% -56.816% -54.812%] (p = 0.00 < 0.05)
+                        thrpt:  [+121.30% +131.57% +142.56%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low severe
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking bench1_regex_grande_Aldair/regex_seq/A
+Benchmarking bench1_regex_grande_Aldair/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_seq/A: Collecting 100 samples in estimated 5.8098 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_seq/A: Analyzing
+bench1_regex_grande_Aldair/regex_seq/A
+                        time:   [9.5706 ms 9.5972 ms 9.6262 ms]
+                        thrpt:  [51.942 Melem/s 52.098 Melem/s 52.244 Melem/s]
+                 change:
+                        time:   [-37.263% -37.062% -36.842%] (p = 0.00 < 0.05)
+                        thrpt:  [+58.333% +58.887% +59.394%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Aldair/regex_par/A
+Benchmarking bench1_regex_grande_Aldair/regex_par/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_par/A: Collecting 100 samples in estimated 5.5449 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_par/A: Analyzing
+bench1_regex_grande_Aldair/regex_par/A
+                        time:   [9.5371 ms 9.6771 ms 9.8150 ms]
+                        thrpt:  [50.943 Melem/s 51.669 Melem/s 52.427 Melem/s]
+                 change:
+                        time:   [-25.896% -23.344% -20.513%] (p = 0.00 < 0.05)
+                        thrpt:  [+25.807% +30.454% +34.946%]
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) low mild
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Al
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Al: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Al: Collecting 100 samples in estimated 5.8715 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Al: Analyzing
+bench1_regex_grande_Aldair/regex_seq/Al
+                        time:   [9.7621 ms 9.7934 ms 9.8258 ms]
+                        thrpt:  [50.887 Melem/s 51.055 Melem/s 51.219 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Aldair/regex_par/Al
+Benchmarking bench1_regex_grande_Aldair/regex_par/Al: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_par/Al: Collecting 100 samples in estimated 5.1296 s (500 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_par/Al: Analyzing
+bench1_regex_grande_Aldair/regex_par/Al
+                        time:   [9.6206 ms 9.7460 ms 9.8690 ms]
+                        thrpt:  [50.664 Melem/s 51.303 Melem/s 51.972 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Ald
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Ald: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Ald: Collecting 100 samples in estimated 5.8627 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Ald: Analyzing
+bench1_regex_grande_Aldair/regex_seq/Ald
+                        time:   [9.7669 ms 9.8115 ms 9.8588 ms]
+                        thrpt:  [50.716 Melem/s 50.961 Melem/s 51.193 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+Benchmarking bench1_regex_grande_Aldair/regex_par/Ald
+Benchmarking bench1_regex_grande_Aldair/regex_par/Ald: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_par/Ald: Collecting 100 samples in estimated 5.5955 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_par/Ald: Analyzing
+bench1_regex_grande_Aldair/regex_par/Ald
+                        time:   [9.1331 ms 9.2352 ms 9.3375 ms]
+                        thrpt:  [53.547 Melem/s 54.141 Melem/s 54.746 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  1 (1.00%) low severe
+  6 (6.00%) low mild
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Alda
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Alda: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Alda: Collecting 100 samples in estimated 5.6921 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Alda: Analyzing
+bench1_regex_grande_Aldair/regex_seq/Alda
+                        time:   [9.4515 ms 9.4818 ms 9.5135 ms]
+                        thrpt:  [52.557 Melem/s 52.732 Melem/s 52.901 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Aldair/regex_par/Alda
+Benchmarking bench1_regex_grande_Aldair/regex_par/Alda: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_par/Alda: Collecting 100 samples in estimated 5.5122 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_par/Alda: Analyzing
+bench1_regex_grande_Aldair/regex_par/Alda
+                        time:   [8.6392 ms 8.8475 ms 9.0419 ms]
+                        thrpt:  [55.298 Melem/s 56.513 Melem/s 57.876 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  13 (13.00%) low mild
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldai
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldai: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldai: Collecting 100 samples in estimated 5.6007 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldai: Analyzing
+bench1_regex_grande_Aldair/regex_seq/Aldai
+                        time:   [9.2888 ms 9.3209 ms 9.3547 ms]
+                        thrpt:  [53.449 Melem/s 53.643 Melem/s 53.828 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldai
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldai: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldai: Collecting 100 samples in estimated 5.2679 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldai: Analyzing
+bench1_regex_grande_Aldair/regex_par/Aldai
+                        time:   [8.5549 ms 8.6448 ms 8.7274 ms]
+                        thrpt:  [57.291 Melem/s 57.838 Melem/s 58.446 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low severe
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldair
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldair: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldair: Collecting 100 samples in estimated 5.4027 s (600 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_seq/Aldair: Analyzing
+bench1_regex_grande_Aldair/regex_seq/Aldair
+                        time:   [9.2580 ms 9.3143 ms 9.3712 ms]
+                        thrpt:  [53.355 Melem/s 53.681 Melem/s 54.007 Melem/s]
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldair
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldair: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldair: Collecting 100 samples in estimated 5.4554 s (900 iterations)
+Benchmarking bench1_regex_grande_Aldair/regex_par/Aldair: Analyzing
+bench1_regex_grande_Aldair/regex_par/Aldair
+                        time:   [6.0489 ms 6.1421 ms 6.2360 ms]
+                        thrpt:  [80.180 Melem/s 81.405 Melem/s 82.659 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+
+Benchmarking bench1_regex_grande_Edinson/regex_seq/E
+Benchmarking bench1_regex_grande_Edinson/regex_seq/E: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/E: Collecting 100 samples in estimated 5.8244 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/E: Analyzing
+bench1_regex_grande_Edinson/regex_seq/E
+                        time:   [9.5408 ms 9.5873 ms 9.6378 ms]
+                        thrpt:  [51.879 Melem/s 52.152 Melem/s 52.407 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_par/E
+Benchmarking bench1_regex_grande_Edinson/regex_par/E: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/E: Collecting 100 samples in estimated 5.4159 s (800 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/E: Analyzing
+bench1_regex_grande_Edinson/regex_par/E
+                        time:   [6.7123 ms 6.7632 ms 6.8166 ms]
+                        thrpt:  [73.350 Melem/s 73.930 Melem/s 74.490 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Ed
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Ed: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Ed: Collecting 100 samples in estimated 5.7763 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Ed: Analyzing
+bench1_regex_grande_Edinson/regex_seq/Ed
+                        time:   [9.5867 ms 9.6227 ms 9.6601 ms]
+                        thrpt:  [51.759 Melem/s 51.960 Melem/s 52.155 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Edinson/regex_par/Ed
+Benchmarking bench1_regex_grande_Edinson/regex_par/Ed: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/Ed: Collecting 100 samples in estimated 5.1034 s (700 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/Ed: Analyzing
+bench1_regex_grande_Edinson/regex_par/Ed
+                        time:   [6.8442 ms 6.9120 ms 6.9807 ms]
+                        thrpt:  [71.627 Melem/s 72.338 Melem/s 73.055 Melem/s]
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edi
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edi: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edi: Collecting 100 samples in estimated 5.7094 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edi: Analyzing
+bench1_regex_grande_Edinson/regex_seq/Edi
+                        time:   [9.4705 ms 9.5044 ms 9.5413 ms]
+                        thrpt:  [52.404 Melem/s 52.607 Melem/s 52.795 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edi
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edi: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edi: Collecting 100 samples in estimated 5.6448 s (800 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edi: Analyzing
+bench1_regex_grande_Edinson/regex_par/Edi
+                        time:   [6.8352 ms 7.0247 ms 7.3164 ms]
+                        thrpt:  [68.339 Melem/s 71.178 Melem/s 73.150 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edin
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edin: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edin: Collecting 100 samples in estimated 5.6202 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edin: Analyzing
+bench1_regex_grande_Edinson/regex_seq/Edin
+                        time:   [9.4018 ms 9.4334 ms 9.4673 ms]
+                        thrpt:  [52.813 Melem/s 53.003 Melem/s 53.181 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edin
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edin: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edin: Collecting 100 samples in estimated 5.3018 s (800 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edin: Analyzing
+bench1_regex_grande_Edinson/regex_par/Edin
+                        time:   [6.5262 ms 6.5837 ms 6.6440 ms]
+                        thrpt:  [75.256 Melem/s 75.945 Melem/s 76.614 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edins
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edins: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edins: Collecting 100 samples in estimated 5.6667 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edins: Analyzing
+bench1_regex_grande_Edinson/regex_seq/Edins
+                        time:   [9.2886 ms 9.3298 ms 9.3777 ms]
+                        thrpt:  [53.318 Melem/s 53.592 Melem/s 53.830 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edins
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edins: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edins: Collecting 100 samples in estimated 5.3211 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edins: Analyzing
+bench1_regex_grande_Edinson/regex_par/Edins
+                        time:   [8.5794 ms 8.6735 ms 8.7658 ms]
+                        thrpt:  [57.040 Melem/s 57.647 Melem/s 58.279 Melem/s]
+Found 19 outliers among 100 measurements (19.00%)
+  2 (2.00%) low severe
+  9 (9.00%) low mild
+  7 (7.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinso
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinso: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinso: Collecting 100 samples in estimated 5.3144 s (600 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinso: Analyzing
+bench1_regex_grande_Edinson/regex_seq/Edinso
+                        time:   [8.8451 ms 8.8696 ms 8.8957 ms]
+                        thrpt:  [56.207 Melem/s 56.373 Melem/s 56.529 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinso
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinso: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinso: Collecting 100 samples in estimated 5.3846 s (800 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinso: Analyzing
+bench1_regex_grande_Edinson/regex_par/Edinso
+                        time:   [6.1129 ms 6.1736 ms 6.2358 ms]
+                        thrpt:  [80.183 Melem/s 80.990 Melem/s 81.794 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  4 (4.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinson
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinson: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinson: Collecting 100 samples in estimated 5.2587 s (700 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_seq/Edinson: Analyzing
+bench1_regex_grande_Edinson/regex_seq/Edinson
+                        time:   [7.4479 ms 7.4781 ms 7.5115 ms]
+                        thrpt:  [66.564 Melem/s 66.862 Melem/s 67.133 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinson
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinson: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinson: Collecting 100 samples in estimated 5.1647 s (1200 iterations)
+Benchmarking bench1_regex_grande_Edinson/regex_par/Edinson: Analyzing
+bench1_regex_grande_Edinson/regex_par/Edinson
+                        time:   [4.3522 ms 4.3930 ms 4.4345 ms]
+                        thrpt:  [112.75 Melem/s 113.82 Melem/s 114.88 Melem/s]
+
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/A
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/A: Collecting 100 samples in estimated 5.7827 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/A: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/A
+                        time:   [9.5536 ms 9.5808 ms 9.6096 ms]
+                        thrpt:  [52.031 Melem/s 52.188 Melem/s 52.336 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Ahilton/regex_par/A
+Benchmarking bench1_regex_grande_Ahilton/regex_par/A: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/A: Collecting 100 samples in estimated 5.5256 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/A: Analyzing
+bench1_regex_grande_Ahilton/regex_par/A
+                        time:   [9.7473 ms 9.8558 ms 9.9636 ms]
+                        thrpt:  [50.183 Melem/s 50.732 Melem/s 51.296 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) low mild
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ah
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ah: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ah: Collecting 100 samples in estimated 5.9263 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ah: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/Ah
+                        time:   [9.5221 ms 9.5494 ms 9.5778 ms]
+                        thrpt:  [52.204 Melem/s 52.359 Melem/s 52.510 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ah
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ah: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ah: Collecting 100 samples in estimated 5.6706 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ah: Analyzing
+bench1_regex_grande_Ahilton/regex_par/Ah
+                        time:   [9.2601 ms 9.3962 ms 9.5289 ms]
+                        thrpt:  [52.472 Melem/s 53.213 Melem/s 53.995 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low severe
+  4 (4.00%) low mild
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahi
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahi: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahi: Collecting 100 samples in estimated 5.7346 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahi: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/Ahi
+                        time:   [9.4874 ms 9.5213 ms 9.5574 ms]
+                        thrpt:  [52.315 Melem/s 52.514 Melem/s 52.701 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahi
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahi: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahi: Collecting 100 samples in estimated 5.6715 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahi: Analyzing
+bench1_regex_grande_Ahilton/regex_par/Ahi
+                        time:   [9.9806 ms 10.792 ms 11.996 ms]
+                        thrpt:  [41.681 Melem/s 46.329 Melem/s 50.097 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahil
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahil: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahil: Collecting 100 samples in estimated 5.7979 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahil: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/Ahil
+                        time:   [9.8865 ms 9.9403 ms 9.9934 ms]
+                        thrpt:  [50.033 Melem/s 50.300 Melem/s 50.574 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahil
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahil: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahil: Collecting 100 samples in estimated 5.7722 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahil: Analyzing
+bench1_regex_grande_Ahilton/regex_par/Ahil
+                        time:   [9.1349 ms 9.3311 ms 9.5238 ms]
+                        thrpt:  [52.500 Melem/s 53.584 Melem/s 54.735 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilt
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilt: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilt: Collecting 100 samples in estimated 5.7363 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilt: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/Ahilt
+                        time:   [9.6146 ms 9.6726 ms 9.7296 ms]
+                        thrpt:  [51.390 Melem/s 51.693 Melem/s 52.004 Melem/s]
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilt
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilt: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilt: Collecting 100 samples in estimated 5.8121 s (700 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilt: Analyzing
+bench1_regex_grande_Ahilton/regex_par/Ahilt
+                        time:   [8.6783 ms 8.7841 ms 8.8891 ms]
+                        thrpt:  [56.249 Melem/s 56.921 Melem/s 57.615 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilto
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilto: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilto: Collecting 100 samples in estimated 5.3916 s (600 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilto: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/Ahilto
+                        time:   [8.9662 ms 8.9956 ms 9.0259 ms]
+                        thrpt:  [55.396 Melem/s 55.583 Melem/s 55.765 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilto
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilto: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilto: Collecting 100 samples in estimated 5.3267 s (900 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilto: Analyzing
+bench1_regex_grande_Ahilton/regex_par/Ahilto
+                        time:   [5.5830 ms 5.7169 ms 5.8481 ms]
+                        thrpt:  [85.498 Melem/s 87.461 Melem/s 89.557 Melem/s]
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilton
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilton: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilton: Collecting 100 samples in estimated 5.2590 s (700 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_seq/Ahilton: Analyzing
+bench1_regex_grande_Ahilton/regex_seq/Ahilton
+                        time:   [7.4606 ms 7.5003 ms 7.5449 ms]
+                        thrpt:  [66.270 Melem/s 66.664 Melem/s 67.019 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilton
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilton: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilton: Collecting 100 samples in estimated 5.1311 s (1200 iterations)
+Benchmarking bench1_regex_grande_Ahilton/regex_par/Ahilton: Analyzing
+bench1_regex_grande_Ahilton/regex_par/Ahilton
+                        time:   [4.2661 ms 4.7392 ms 5.3648 ms]
+                        thrpt:  [93.201 Melem/s 105.50 Melem/s 117.20 Melem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking bench1_regex_grande_Renzo/regex_seq/R
+Benchmarking bench1_regex_grande_Renzo/regex_seq/R: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_seq/R: Collecting 100 samples in estimated 5.6723 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_seq/R: Analyzing
+bench1_regex_grande_Renzo/regex_seq/R
+                        time:   [9.3625 ms 9.3925 ms 9.4240 ms]
+                        thrpt:  [53.056 Melem/s 53.234 Melem/s 53.405 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Renzo/regex_par/R
+Benchmarking bench1_regex_grande_Renzo/regex_par/R: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_par/R: Collecting 100 samples in estimated 5.7413 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_par/R: Analyzing
+bench1_regex_grande_Renzo/regex_par/R
+                        time:   [9.5986 ms 9.7097 ms 9.8210 ms]
+                        thrpt:  [50.911 Melem/s 51.495 Melem/s 52.091 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Re
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Re: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Re: Collecting 100 samples in estimated 5.6017 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Re: Analyzing
+bench1_regex_grande_Renzo/regex_seq/Re
+                        time:   [9.2920 ms 9.3308 ms 9.3748 ms]
+                        thrpt:  [53.334 Melem/s 53.586 Melem/s 53.810 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking bench1_regex_grande_Renzo/regex_par/Re
+Benchmarking bench1_regex_grande_Renzo/regex_par/Re: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_par/Re: Collecting 100 samples in estimated 5.7330 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_par/Re: Analyzing
+bench1_regex_grande_Renzo/regex_par/Re
+                        time:   [9.8208 ms 10.743 ms 12.122 ms]
+                        thrpt:  [41.246 Melem/s 46.543 Melem/s 50.912 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Ren
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Ren: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Ren: Collecting 100 samples in estimated 5.6785 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Ren: Analyzing
+bench1_regex_grande_Renzo/regex_seq/Ren
+                        time:   [9.4774 ms 9.5041 ms 9.5319 ms]
+                        thrpt:  [52.455 Melem/s 52.609 Melem/s 52.757 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench1_regex_grande_Renzo/regex_par/Ren
+Benchmarking bench1_regex_grande_Renzo/regex_par/Ren: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_par/Ren: Collecting 100 samples in estimated 5.4567 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_par/Ren: Analyzing
+bench1_regex_grande_Renzo/regex_par/Ren
+                        time:   [9.7993 ms 9.9132 ms 10.022 ms]
+                        thrpt:  [49.892 Melem/s 50.438 Melem/s 51.024 Melem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  3 (3.00%) low severe
+  6 (6.00%) low mild
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renz
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renz: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renz: Collecting 100 samples in estimated 5.5482 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renz: Analyzing
+bench1_regex_grande_Renzo/regex_seq/Renz
+                        time:   [9.1266 ms 9.1523 ms 9.1791 ms]
+                        thrpt:  [54.472 Melem/s 54.631 Melem/s 54.785 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renz
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renz: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renz: Collecting 100 samples in estimated 5.4483 s (700 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renz: Analyzing
+bench1_regex_grande_Renzo/regex_par/Renz
+                        time:   [7.7964 ms 8.0064 ms 8.2223 ms]
+                        thrpt:  [60.811 Melem/s 62.450 Melem/s 64.132 Melem/s]
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renzo
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renzo: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renzo: Collecting 100 samples in estimated 5.4404 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_seq/Renzo: Analyzing
+bench1_regex_grande_Renzo/regex_seq/Renzo
+                        time:   [9.2494 ms 9.3048 ms 9.3645 ms]
+                        thrpt:  [53.393 Melem/s 53.736 Melem/s 54.057 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renzo
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renzo: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renzo: Collecting 100 samples in estimated 5.2484 s (600 iterations)
+Benchmarking bench1_regex_grande_Renzo/regex_par/Renzo: Analyzing
+bench1_regex_grande_Renzo/regex_par/Renzo
+                        time:   [8.5730 ms 9.4353 ms 10.618 ms]
+                        thrpt:  [47.091 Melem/s 52.992 Melem/s 58.323 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking bench1_regex_grande_Maite/regex_seq/M
+Benchmarking bench1_regex_grande_Maite/regex_seq/M: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_seq/M: Collecting 100 samples in estimated 5.7084 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_seq/M: Analyzing
+bench1_regex_grande_Maite/regex_seq/M
+                        time:   [9.5352 ms 9.5684 ms 9.6023 ms]
+                        thrpt:  [52.071 Melem/s 52.256 Melem/s 52.437 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Maite/regex_par/M
+Benchmarking bench1_regex_grande_Maite/regex_par/M: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_par/M: Collecting 100 samples in estimated 5.7038 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_par/M: Analyzing
+bench1_regex_grande_Maite/regex_par/M
+                        time:   [9.5499 ms 9.6752 ms 9.8005 ms]
+                        thrpt:  [51.018 Melem/s 51.679 Melem/s 52.357 Melem/s]
+Benchmarking bench1_regex_grande_Maite/regex_seq/Ma
+Benchmarking bench1_regex_grande_Maite/regex_seq/Ma: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_seq/Ma: Collecting 100 samples in estimated 5.7354 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_seq/Ma: Analyzing
+bench1_regex_grande_Maite/regex_seq/Ma
+                        time:   [9.5017 ms 9.5274 ms 9.5536 ms]
+                        thrpt:  [52.336 Melem/s 52.480 Melem/s 52.622 Melem/s]
+Benchmarking bench1_regex_grande_Maite/regex_par/Ma
+Benchmarking bench1_regex_grande_Maite/regex_par/Ma: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_par/Ma: Collecting 100 samples in estimated 5.9174 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_par/Ma: Analyzing
+bench1_regex_grande_Maite/regex_par/Ma
+                        time:   [9.6041 ms 9.7419 ms 9.8790 ms]
+                        thrpt:  [50.613 Melem/s 51.325 Melem/s 52.061 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mai
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mai: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mai: Collecting 100 samples in estimated 5.7480 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mai: Analyzing
+bench1_regex_grande_Maite/regex_seq/Mai
+                        time:   [9.6341 ms 9.6668 ms 9.7007 ms]
+                        thrpt:  [51.543 Melem/s 51.723 Melem/s 51.899 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking bench1_regex_grande_Maite/regex_par/Mai
+Benchmarking bench1_regex_grande_Maite/regex_par/Mai: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_par/Mai: Collecting 100 samples in estimated 5.8912 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_par/Mai: Analyzing
+bench1_regex_grande_Maite/regex_par/Mai
+                        time:   [9.7466 ms 9.8946 ms 10.036 ms]
+                        thrpt:  [49.819 Melem/s 50.533 Melem/s 51.300 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low severe
+  4 (4.00%) low mild
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mait
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mait: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mait: Collecting 100 samples in estimated 5.6635 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_seq/Mait: Analyzing
+bench1_regex_grande_Maite/regex_seq/Mait
+                        time:   [9.3745 ms 9.4126 ms 9.4520 ms]
+                        thrpt:  [52.899 Melem/s 53.120 Melem/s 53.336 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking bench1_regex_grande_Maite/regex_par/Mait
+Benchmarking bench1_regex_grande_Maite/regex_par/Mait: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_par/Mait: Collecting 100 samples in estimated 5.6598 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_par/Mait: Analyzing
+bench1_regex_grande_Maite/regex_par/Mait
+                        time:   [9.6600 ms 9.7762 ms 9.8927 ms]
+                        thrpt:  [50.543 Melem/s 51.145 Melem/s 51.760 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+Benchmarking bench1_regex_grande_Maite/regex_seq/Maite
+Benchmarking bench1_regex_grande_Maite/regex_seq/Maite: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_seq/Maite: Collecting 100 samples in estimated 5.5734 s (600 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_seq/Maite: Analyzing
+bench1_regex_grande_Maite/regex_seq/Maite
+                        time:   [9.2682 ms 9.3011 ms 9.3352 ms]
+                        thrpt:  [53.561 Melem/s 53.757 Melem/s 53.948 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking bench1_regex_grande_Maite/regex_par/Maite
+Benchmarking bench1_regex_grande_Maite/regex_par/Maite: Warming up for 3.0000 s
+Benchmarking bench1_regex_grande_Maite/regex_par/Maite: Collecting 100 samples in estimated 5.7545 s (700 iterations)
+Benchmarking bench1_regex_grande_Maite/regex_par/Maite: Analyzing
+bench1_regex_grande_Maite/regex_par/Maite
+                        time:   [8.1090 ms 8.2186 ms 8.3252 ms]
+                        thrpt:  [60.059 Melem/s 60.837 Melem/s 61.660 Melem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) low mild
+  1 (1.00%) high mild
+

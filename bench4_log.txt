@@ -1,0 +1,22 @@
+    Finished `bench` profile [optimized] target(s) in 0.04s
+     Running benches/bench4_maximiliano.rs (target/release/deps/bench4_maximiliano-66a1b62e6af550c9)
+Gnuplot not found, using plotters backend
+Benchmarking bench4_regex_seq_1m_Maximiliano/regex_seq/M
+Benchmarking bench4_regex_seq_1m_Maximiliano/regex_seq/M: Warming up for 3.0000 s
+
+Warning: Unable to complete 25 samples in 5.0s. You may wish to increase target time to 6.5s, enable flat sampling, or reduce sample count to 10.
+Benchmarking bench4_regex_seq_1m_Maximiliano/regex_seq/M: Collecting 25 samples in estimated 6.5499 s (325 iterations)
+Benchmarking bench4_regex_seq_1m_Maximiliano/regex_seq/M: Analyzing
+bench4_regex_seq_1m_Maximiliano/regex_seq/M
+                        time:   [19.545 ms 19.840 ms 20.134 ms]
+                        thrpt:  [49.667 Melem/s 50.403 Melem/s 51.164 Melem/s]
+                 change:
+                        time:   [-11.529% -8.1636% -5.3543%] (p = 0.00 < 0.05)
+                        thrpt:  [+5.6572% +8.8893% +13.032%]
+                        Performance has improved.
+Found 6 outliers among 25 measurements (24.00%)
+  2 (8.00%) low mild
+  2 (8.00%) high mild
+  2 (8.00%) high severe
+Benchmarking bench4_regex_seq_1m_Maximiliano/regex_seq/Ma
+Benchmarking bench4_regex_seq_1m_Maximiliano/regex_seq/Ma: Warming up for 3.0000 s

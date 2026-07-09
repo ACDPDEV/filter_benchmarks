@@ -1,0 +1,90 @@
+bench2_algoritmos_mediano_Renzo/regex_seq/R
+                        time:   [1.0402 ms 1.0447 ms 1.0495 ms]
+                        thrpt:  [47.640 Melem/s 47.858 Melem/s 48.066 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_par/R
+                        time:   [848.95 µs 857.16 µs 865.17 µs]
+                        thrpt:  [57.792 Melem/s 58.332 Melem/s 58.896 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_seq/R
+                        time:   [1.3490 ms 1.3544 ms 1.3607 ms]
+                        thrpt:  [36.745 Melem/s 36.916 Melem/s 37.065 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_par/R
+                        time:   [349.02 µs 353.68 µs 358.47 µs]
+                        thrpt:  [139.48 Melem/s 141.37 Melem/s 143.26 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_seq/R
+                        time:   [1.6040 ms 1.6082 ms 1.6126 ms]
+                        thrpt:  [31.006 Melem/s 31.091 Melem/s 31.171 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_par/R
+                        time:   [370.41 µs 374.14 µs 377.98 µs]
+                        thrpt:  [132.28 Melem/s 133.64 Melem/s 134.99 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_seq/Re
+                        time:   [996.95 µs 999.70 µs 1.0024 ms]
+                        thrpt:  [49.881 Melem/s 50.015 Melem/s 50.153 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_par/Re
+                        time:   [1.2644 ms 1.2854 ms 1.3091 ms]
+                        thrpt:  [38.194 Melem/s 38.900 Melem/s 39.546 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_seq/Re
+                        time:   [1.3768 ms 1.3830 ms 1.3901 ms]
+                        thrpt:  [35.970 Melem/s 36.153 Melem/s 36.315 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_par/Re
+                        time:   [367.06 µs 373.33 µs 379.30 µs]
+                        thrpt:  [131.82 Melem/s 133.93 Melem/s 136.22 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_seq/Re
+                        time:   [2.1945 ms 2.2025 ms 2.2106 ms]
+                        thrpt:  [22.618 Melem/s 22.701 Melem/s 22.784 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_par/Re
+                        time:   [533.90 µs 548.62 µs 565.11 µs]
+                        thrpt:  [88.478 Melem/s 91.138 Melem/s 93.650 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_seq/Ren
+                        time:   [995.33 µs 998.42 µs 1.0016 ms]
+                        thrpt:  [49.921 Melem/s 50.079 Melem/s 50.234 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_par/Ren
+                        time:   [1.2656 ms 1.2773 ms 1.2897 ms]
+                        thrpt:  [38.768 Melem/s 39.145 Melem/s 39.507 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_seq/Ren
+                        time:   [1.3620 ms 1.3659 ms 1.3702 ms]
+                        thrpt:  [36.491 Melem/s 36.607 Melem/s 36.711 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_par/Ren
+                        time:   [362.85 µs 368.59 µs 374.15 µs]
+                        thrpt:  [133.64 Melem/s 135.65 Melem/s 137.80 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_seq/Ren
+                        time:   [1.9557 ms 1.9634 ms 1.9723 ms]
+                        thrpt:  [25.351 Melem/s 25.466 Melem/s 25.567 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_par/Ren
+                        time:   [489.73 µs 496.14 µs 503.52 µs]
+                        thrpt:  [99.301 Melem/s 100.78 Melem/s 102.10 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_seq/Renz
+                        time:   [995.19 µs 999.38 µs 1.0044 ms]
+                        thrpt:  [49.781 Melem/s 50.031 Melem/s 50.242 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_par/Renz
+                        time:   [1.1900 ms 1.2110 ms 1.2378 ms]
+                        thrpt:  [40.394 Melem/s 41.288 Melem/s 42.017 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_seq/Renz
+                        time:   [1.3691 ms 1.3729 ms 1.3766 ms]
+                        thrpt:  [36.320 Melem/s 36.419 Melem/s 36.522 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_par/Renz
+                        time:   [377.37 µs 382.17 µs 386.97 µs]
+                        thrpt:  [129.21 Melem/s 130.83 Melem/s 132.49 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_seq/Renz
+                        time:   [1.8836 ms 1.8873 ms 1.8908 ms]
+                        thrpt:  [26.444 Melem/s 26.493 Melem/s 26.545 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_par/Renz
+                        time:   [453.24 µs 458.20 µs 462.93 µs]
+                        thrpt:  [108.01 Melem/s 109.12 Melem/s 110.32 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_seq/Renzo
+                        time:   [968.29 µs 971.30 µs 974.58 µs]
+                        thrpt:  [51.304 Melem/s 51.477 Melem/s 51.638 Melem/s]
+bench2_algoritmos_mediano_Renzo/regex_par/Renzo
+                        time:   [1.0954 ms 1.1091 ms 1.1228 ms]
+                        thrpt:  [44.533 Melem/s 45.081 Melem/s 45.646 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_seq/Renzo
+                        time:   [1.3598 ms 1.3639 ms 1.3678 ms]
+                        thrpt:  [36.554 Melem/s 36.660 Melem/s 36.770 Melem/s]
+bench2_algoritmos_mediano_Renzo/starts_with_par/Renzo
+                        time:   [345.56 µs 349.34 µs 353.11 µs]
+                        thrpt:  [141.60 Melem/s 143.13 Melem/s 144.69 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_seq/Renzo
+                        time:   [1.6906 ms 1.6963 ms 1.7022 ms]
+                        thrpt:  [29.374 Melem/s 29.475 Melem/s 29.575 Melem/s]
+bench2_algoritmos_mediano_Renzo/contains_par/Renzo
+                        time:   [439.05 µs 445.06 µs 451.37 µs]
+                        thrpt:  [110.77 Melem/s 112.34 Melem/s 113.88 Melem/s]

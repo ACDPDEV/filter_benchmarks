@@ -1,0 +1,1538 @@
+{
+  "pequeño": {
+    "Aldair": {
+      "regex_seq": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 6,
+          "specificity": 16.7,
+          "time_ms": 0.0304,
+          "throughput_Melem_s": 32.879
+        },
+        {
+          "prefix": "Al",
+          "prefix_len": 2,
+          "full_name_len": 6,
+          "specificity": 33.3,
+          "time_ms": 0.0342,
+          "throughput_Melem_s": 29.208
+        },
+        {
+          "prefix": "Ald",
+          "prefix_len": 3,
+          "full_name_len": 6,
+          "specificity": 50.0,
+          "time_ms": 0.0362,
+          "throughput_Melem_s": 27.625
+        },
+        {
+          "prefix": "Alda",
+          "prefix_len": 4,
+          "full_name_len": 6,
+          "specificity": 66.7,
+          "time_ms": 0.034,
+          "throughput_Melem_s": 29.394
+        },
+        {
+          "prefix": "Aldai",
+          "prefix_len": 5,
+          "full_name_len": 6,
+          "specificity": 83.3,
+          "time_ms": 0.0352,
+          "throughput_Melem_s": 28.431
+        },
+        {
+          "prefix": "Aldair",
+          "prefix_len": 6,
+          "full_name_len": 6,
+          "specificity": 100.0,
+          "time_ms": 0.0344,
+          "throughput_Melem_s": 29.087
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 6,
+          "specificity": 16.7,
+          "time_ms": 0.0968,
+          "throughput_Melem_s": 10.334
+        },
+        {
+          "prefix": "Al",
+          "prefix_len": 2,
+          "full_name_len": 6,
+          "specificity": 33.3,
+          "time_ms": 0.0856,
+          "throughput_Melem_s": 11.68
+        },
+        {
+          "prefix": "Ald",
+          "prefix_len": 3,
+          "full_name_len": 6,
+          "specificity": 50.0,
+          "time_ms": 0.0714,
+          "throughput_Melem_s": 13.999
+        },
+        {
+          "prefix": "Alda",
+          "prefix_len": 4,
+          "full_name_len": 6,
+          "specificity": 66.7,
+          "time_ms": 0.0842,
+          "throughput_Melem_s": 11.882
+        },
+        {
+          "prefix": "Aldai",
+          "prefix_len": 5,
+          "full_name_len": 6,
+          "specificity": 83.3,
+          "time_ms": 0.0876,
+          "throughput_Melem_s": 11.413
+        },
+        {
+          "prefix": "Aldair",
+          "prefix_len": 6,
+          "full_name_len": 6,
+          "specificity": 100.0,
+          "time_ms": 0.0818,
+          "throughput_Melem_s": 12.232
+        }
+      ]
+    },
+    "Edinson": {
+      "regex_seq": [
+        {
+          "prefix": "E",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 0.0287,
+          "throughput_Melem_s": 34.895
+        },
+        {
+          "prefix": "Ed",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.0297,
+          "throughput_Melem_s": 33.688
+        },
+        {
+          "prefix": "Edi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.0307,
+          "throughput_Melem_s": 32.582
+        },
+        {
+          "prefix": "Edin",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.0308,
+          "throughput_Melem_s": 32.44
+        },
+        {
+          "prefix": "Edins",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.0515,
+          "throughput_Melem_s": 19.431
+        },
+        {
+          "prefix": "Edinso",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.0505,
+          "throughput_Melem_s": 19.792
+        },
+        {
+          "prefix": "Edinson",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.0474,
+          "throughput_Melem_s": 21.113
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "E",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 0.0724,
+          "throughput_Melem_s": 13.812
+        },
+        {
+          "prefix": "Ed",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.075,
+          "throughput_Melem_s": 13.336
+        },
+        {
+          "prefix": "Edi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.0742,
+          "throughput_Melem_s": 13.484
+        },
+        {
+          "prefix": "Edin",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.0743,
+          "throughput_Melem_s": 13.464
+        },
+        {
+          "prefix": "Edins",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.1032,
+          "throughput_Melem_s": 9.6903
+        },
+        {
+          "prefix": "Edinso",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.0965,
+          "throughput_Melem_s": 10.36
+        },
+        {
+          "prefix": "Edinson",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.0945,
+          "throughput_Melem_s": 10.577
+        }
+      ]
+    },
+    "Ahilton": {
+      "regex_seq": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 0.0287,
+          "throughput_Melem_s": 34.859
+        },
+        {
+          "prefix": "Ah",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.0294,
+          "throughput_Melem_s": 33.965
+        },
+        {
+          "prefix": "Ahi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.0302,
+          "throughput_Melem_s": 33.059
+        },
+        {
+          "prefix": "Ahil",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.0313,
+          "throughput_Melem_s": 31.983
+        },
+        {
+          "prefix": "Ahilt",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.0322,
+          "throughput_Melem_s": 31.079
+        },
+        {
+          "prefix": "Ahilto",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.0308,
+          "throughput_Melem_s": 32.417
+        },
+        {
+          "prefix": "Ahilton",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.0267,
+          "throughput_Melem_s": 37.458
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 0.0729,
+          "throughput_Melem_s": 13.718
+        },
+        {
+          "prefix": "Ah",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.0742,
+          "throughput_Melem_s": 13.481
+        },
+        {
+          "prefix": "Ahi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.0754,
+          "throughput_Melem_s": 13.259
+        },
+        {
+          "prefix": "Ahil",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.0751,
+          "throughput_Melem_s": 13.312
+        },
+        {
+          "prefix": "Ahilt",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.0765,
+          "throughput_Melem_s": 13.069
+        },
+        {
+          "prefix": "Ahilto",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.0764,
+          "throughput_Melem_s": 13.091
+        },
+        {
+          "prefix": "Ahilton",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.0686,
+          "throughput_Melem_s": 14.571
+        }
+      ]
+    },
+    "Renzo": {
+      "regex_seq": [
+        {
+          "prefix": "R",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 0.0282,
+          "throughput_Melem_s": 35.52
+        },
+        {
+          "prefix": "Re",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.0287,
+          "throughput_Melem_s": 34.85
+        },
+        {
+          "prefix": "Ren",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.0298,
+          "throughput_Melem_s": 33.55
+        },
+        {
+          "prefix": "Renz",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 0.0307,
+          "throughput_Melem_s": 32.535
+        },
+        {
+          "prefix": "Renzo",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.0313,
+          "throughput_Melem_s": 31.962
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "R",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 0.0765,
+          "throughput_Melem_s": 13.08
+        },
+        {
+          "prefix": "Re",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.0738,
+          "throughput_Melem_s": 13.552
+        },
+        {
+          "prefix": "Ren",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.0767,
+          "throughput_Melem_s": 13.041
+        },
+        {
+          "prefix": "Renz",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 0.0763,
+          "throughput_Melem_s": 13.1
+        },
+        {
+          "prefix": "Renzo",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.0758,
+          "throughput_Melem_s": 13.192
+        }
+      ]
+    },
+    "Maite": {
+      "regex_seq": [
+        {
+          "prefix": "M",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 0.0285,
+          "throughput_Melem_s": 35.035
+        },
+        {
+          "prefix": "Ma",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.0296,
+          "throughput_Melem_s": 33.792
+        },
+        {
+          "prefix": "Mai",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.0303,
+          "throughput_Melem_s": 33.005
+        },
+        {
+          "prefix": "Mait",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 0.0316,
+          "throughput_Melem_s": 31.607
+        },
+        {
+          "prefix": "Maite",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.0318,
+          "throughput_Melem_s": 31.439
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "M",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 0.0881,
+          "throughput_Melem_s": 11.353
+        },
+        {
+          "prefix": "Ma",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.0777,
+          "throughput_Melem_s": 12.863
+        },
+        {
+          "prefix": "Mai",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.0768,
+          "throughput_Melem_s": 13.017
+        },
+        {
+          "prefix": "Mait",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 0.073,
+          "throughput_Melem_s": 13.701
+        },
+        {
+          "prefix": "Maite",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.0752,
+          "throughput_Melem_s": 13.294
+        }
+      ]
+    }
+  },
+  "mediano": {
+    "Aldair": {
+      "regex_seq": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 6,
+          "specificity": 16.7,
+          "time_ms": 0.9448,
+          "throughput_Melem_s": 52.92
+        },
+        {
+          "prefix": "Al",
+          "prefix_len": 2,
+          "full_name_len": 6,
+          "specificity": 33.3,
+          "time_ms": 0.9751,
+          "throughput_Melem_s": 51.277
+        },
+        {
+          "prefix": "Ald",
+          "prefix_len": 3,
+          "full_name_len": 6,
+          "specificity": 50.0,
+          "time_ms": 0.975,
+          "throughput_Melem_s": 51.28
+        },
+        {
+          "prefix": "Alda",
+          "prefix_len": 4,
+          "full_name_len": 6,
+          "specificity": 66.7,
+          "time_ms": 0.929,
+          "throughput_Melem_s": 53.822
+        },
+        {
+          "prefix": "Aldai",
+          "prefix_len": 5,
+          "full_name_len": 6,
+          "specificity": 83.3,
+          "time_ms": 0.9235,
+          "throughput_Melem_s": 54.139
+        },
+        {
+          "prefix": "Aldair",
+          "prefix_len": 6,
+          "full_name_len": 6,
+          "specificity": 100.0,
+          "time_ms": 0.8722,
+          "throughput_Melem_s": 57.327
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 6,
+          "specificity": 16.7,
+          "time_ms": 1.0541,
+          "throughput_Melem_s": 47.433
+        },
+        {
+          "prefix": "Al",
+          "prefix_len": 2,
+          "full_name_len": 6,
+          "specificity": 33.3,
+          "time_ms": 1.1142,
+          "throughput_Melem_s": 44.875
+        },
+        {
+          "prefix": "Ald",
+          "prefix_len": 3,
+          "full_name_len": 6,
+          "specificity": 50.0,
+          "time_ms": 0.7481,
+          "throughput_Melem_s": 66.836
+        },
+        {
+          "prefix": "Alda",
+          "prefix_len": 4,
+          "full_name_len": 6,
+          "specificity": 66.7,
+          "time_ms": 0.7612,
+          "throughput_Melem_s": 65.683
+        },
+        {
+          "prefix": "Aldai",
+          "prefix_len": 5,
+          "full_name_len": 6,
+          "specificity": 83.3,
+          "time_ms": 0.9421,
+          "throughput_Melem_s": 53.073
+        },
+        {
+          "prefix": "Aldair",
+          "prefix_len": 6,
+          "full_name_len": 6,
+          "specificity": 100.0,
+          "time_ms": 0.7027,
+          "throughput_Melem_s": 71.156
+        }
+      ]
+    },
+    "Edinson": {
+      "regex_seq": [
+        {
+          "prefix": "E",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 0.9322,
+          "throughput_Melem_s": 53.639
+        },
+        {
+          "prefix": "Ed",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.9469,
+          "throughput_Melem_s": 52.802
+        },
+        {
+          "prefix": "Edi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.9467,
+          "throughput_Melem_s": 52.816
+        },
+        {
+          "prefix": "Edin",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.9157,
+          "throughput_Melem_s": 54.603
+        },
+        {
+          "prefix": "Edins",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.9292,
+          "throughput_Melem_s": 53.809
+        },
+        {
+          "prefix": "Edinso",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.9217,
+          "throughput_Melem_s": 54.247
+        },
+        {
+          "prefix": "Edinson",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.7348,
+          "throughput_Melem_s": 68.051
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "E",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 1.0489,
+          "throughput_Melem_s": 47.667
+        },
+        {
+          "prefix": "Ed",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 1.1211,
+          "throughput_Melem_s": 44.6
+        },
+        {
+          "prefix": "Edi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.9887,
+          "throughput_Melem_s": 50.573
+        },
+        {
+          "prefix": "Edin",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.7215,
+          "throughput_Melem_s": 69.3
+        },
+        {
+          "prefix": "Edins",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 1.0342,
+          "throughput_Melem_s": 48.346
+        },
+        {
+          "prefix": "Edinso",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.8047,
+          "throughput_Melem_s": 62.135
+        },
+        {
+          "prefix": "Edinson",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.57,
+          "throughput_Melem_s": 87.712
+        }
+      ]
+    },
+    "Ahilton": {
+      "regex_seq": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 0.9622,
+          "throughput_Melem_s": 51.962
+        },
+        {
+          "prefix": "Ah",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.9505,
+          "throughput_Melem_s": 52.606
+        },
+        {
+          "prefix": "Ahi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.9531,
+          "throughput_Melem_s": 52.458
+        },
+        {
+          "prefix": "Ahil",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.95,
+          "throughput_Melem_s": 52.633
+        },
+        {
+          "prefix": "Ahilt",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.9127,
+          "throughput_Melem_s": 54.782
+        },
+        {
+          "prefix": "Ahilto",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.8684,
+          "throughput_Melem_s": 57.578
+        },
+        {
+          "prefix": "Ahilton",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.709,
+          "throughput_Melem_s": 70.525
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 1.1023,
+          "throughput_Melem_s": 45.359
+        },
+        {
+          "prefix": "Ah",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 0.7868,
+          "throughput_Melem_s": 63.55
+        },
+        {
+          "prefix": "Ahi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 0.789,
+          "throughput_Melem_s": 63.369
+        },
+        {
+          "prefix": "Ahil",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 0.7678,
+          "throughput_Melem_s": 65.122
+        },
+        {
+          "prefix": "Ahilt",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 0.74,
+          "throughput_Melem_s": 67.564
+        },
+        {
+          "prefix": "Ahilto",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 0.7399,
+          "throughput_Melem_s": 67.58
+        },
+        {
+          "prefix": "Ahilton",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 0.391,
+          "throughput_Melem_s": 127.87
+        }
+      ]
+    },
+    "Renzo": {
+      "regex_seq": [
+        {
+          "prefix": "R",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 0.9348,
+          "throughput_Melem_s": 53.489
+        },
+        {
+          "prefix": "Re",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.9309,
+          "throughput_Melem_s": 53.711
+        },
+        {
+          "prefix": "Ren",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.9496,
+          "throughput_Melem_s": 52.651
+        },
+        {
+          "prefix": "Renz",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 0.9211,
+          "throughput_Melem_s": 54.285
+        },
+        {
+          "prefix": "Renzo",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.9012,
+          "throughput_Melem_s": 55.482
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "R",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 1.0375,
+          "throughput_Melem_s": 48.19
+        },
+        {
+          "prefix": "Re",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.7906,
+          "throughput_Melem_s": 63.243
+        },
+        {
+          "prefix": "Ren",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 1.034,
+          "throughput_Melem_s": 48.355
+        },
+        {
+          "prefix": "Renz",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 1.0597,
+          "throughput_Melem_s": 47.183
+        },
+        {
+          "prefix": "Renzo",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.8492,
+          "throughput_Melem_s": 58.881
+        }
+      ]
+    },
+    "Maite": {
+      "regex_seq": [
+        {
+          "prefix": "M",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 0.9465,
+          "throughput_Melem_s": 52.827
+        },
+        {
+          "prefix": "Ma",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 0.9626,
+          "throughput_Melem_s": 51.943
+        },
+        {
+          "prefix": "Mai",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.9458,
+          "throughput_Melem_s": 52.866
+        },
+        {
+          "prefix": "Mait",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 0.9424,
+          "throughput_Melem_s": 53.058
+        },
+        {
+          "prefix": "Maite",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 0.9288,
+          "throughput_Melem_s": 53.833
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "M",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 1.0354,
+          "throughput_Melem_s": 48.29
+        },
+        {
+          "prefix": "Ma",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 1.0349,
+          "throughput_Melem_s": 48.315
+        },
+        {
+          "prefix": "Mai",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 0.7961,
+          "throughput_Melem_s": 62.805
+        },
+        {
+          "prefix": "Mait",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 1.0045,
+          "throughput_Melem_s": 49.776
+        },
+        {
+          "prefix": "Maite",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 1.0165,
+          "throughput_Melem_s": 49.188
+        }
+      ]
+    }
+  },
+  "grande": {
+    "Aldair": {
+      "regex_seq": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 6,
+          "specificity": 16.7,
+          "time_ms": 9.5972,
+          "throughput_Melem_s": 52.098
+        },
+        {
+          "prefix": "Al",
+          "prefix_len": 2,
+          "full_name_len": 6,
+          "specificity": 33.3,
+          "time_ms": 9.7934,
+          "throughput_Melem_s": 51.055
+        },
+        {
+          "prefix": "Ald",
+          "prefix_len": 3,
+          "full_name_len": 6,
+          "specificity": 50.0,
+          "time_ms": 9.8115,
+          "throughput_Melem_s": 50.961
+        },
+        {
+          "prefix": "Alda",
+          "prefix_len": 4,
+          "full_name_len": 6,
+          "specificity": 66.7,
+          "time_ms": 9.4818,
+          "throughput_Melem_s": 52.732
+        },
+        {
+          "prefix": "Aldai",
+          "prefix_len": 5,
+          "full_name_len": 6,
+          "specificity": 83.3,
+          "time_ms": 9.3209,
+          "throughput_Melem_s": 53.643
+        },
+        {
+          "prefix": "Aldair",
+          "prefix_len": 6,
+          "full_name_len": 6,
+          "specificity": 100.0,
+          "time_ms": 9.3143,
+          "throughput_Melem_s": 53.681
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 6,
+          "specificity": 16.7,
+          "time_ms": 9.6771,
+          "throughput_Melem_s": 51.669
+        },
+        {
+          "prefix": "Al",
+          "prefix_len": 2,
+          "full_name_len": 6,
+          "specificity": 33.3,
+          "time_ms": 9.746,
+          "throughput_Melem_s": 51.303
+        },
+        {
+          "prefix": "Ald",
+          "prefix_len": 3,
+          "full_name_len": 6,
+          "specificity": 50.0,
+          "time_ms": 9.2352,
+          "throughput_Melem_s": 54.141
+        },
+        {
+          "prefix": "Alda",
+          "prefix_len": 4,
+          "full_name_len": 6,
+          "specificity": 66.7,
+          "time_ms": 8.8475,
+          "throughput_Melem_s": 56.513
+        },
+        {
+          "prefix": "Aldai",
+          "prefix_len": 5,
+          "full_name_len": 6,
+          "specificity": 83.3,
+          "time_ms": 8.6448,
+          "throughput_Melem_s": 57.838
+        },
+        {
+          "prefix": "Aldair",
+          "prefix_len": 6,
+          "full_name_len": 6,
+          "specificity": 100.0,
+          "time_ms": 6.1421,
+          "throughput_Melem_s": 81.405
+        }
+      ]
+    },
+    "Edinson": {
+      "regex_seq": [
+        {
+          "prefix": "E",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 9.5873,
+          "throughput_Melem_s": 52.152
+        },
+        {
+          "prefix": "Ed",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 9.6227,
+          "throughput_Melem_s": 51.96
+        },
+        {
+          "prefix": "Edi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 9.5044,
+          "throughput_Melem_s": 52.607
+        },
+        {
+          "prefix": "Edin",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 9.4334,
+          "throughput_Melem_s": 53.003
+        },
+        {
+          "prefix": "Edins",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 9.3298,
+          "throughput_Melem_s": 53.592
+        },
+        {
+          "prefix": "Edinso",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 8.8696,
+          "throughput_Melem_s": 56.373
+        },
+        {
+          "prefix": "Edinson",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 7.4781,
+          "throughput_Melem_s": 66.862
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "E",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 6.7632,
+          "throughput_Melem_s": 73.93
+        },
+        {
+          "prefix": "Ed",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 6.912,
+          "throughput_Melem_s": 72.338
+        },
+        {
+          "prefix": "Edi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 7.0247,
+          "throughput_Melem_s": 71.178
+        },
+        {
+          "prefix": "Edin",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 6.5837,
+          "throughput_Melem_s": 75.945
+        },
+        {
+          "prefix": "Edins",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 8.6735,
+          "throughput_Melem_s": 57.647
+        },
+        {
+          "prefix": "Edinso",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 6.1736,
+          "throughput_Melem_s": 80.99
+        },
+        {
+          "prefix": "Edinson",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 4.393,
+          "throughput_Melem_s": 113.82
+        }
+      ]
+    },
+    "Ahilton": {
+      "regex_seq": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 9.5808,
+          "throughput_Melem_s": 52.188
+        },
+        {
+          "prefix": "Ah",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 9.5494,
+          "throughput_Melem_s": 52.359
+        },
+        {
+          "prefix": "Ahi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 9.5213,
+          "throughput_Melem_s": 52.514
+        },
+        {
+          "prefix": "Ahil",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 9.9403,
+          "throughput_Melem_s": 50.3
+        },
+        {
+          "prefix": "Ahilt",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 9.6726,
+          "throughput_Melem_s": 51.693
+        },
+        {
+          "prefix": "Ahilto",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 8.9956,
+          "throughput_Melem_s": 55.583
+        },
+        {
+          "prefix": "Ahilton",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 7.5003,
+          "throughput_Melem_s": 66.664
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "A",
+          "prefix_len": 1,
+          "full_name_len": 7,
+          "specificity": 14.3,
+          "time_ms": 9.8558,
+          "throughput_Melem_s": 50.732
+        },
+        {
+          "prefix": "Ah",
+          "prefix_len": 2,
+          "full_name_len": 7,
+          "specificity": 28.6,
+          "time_ms": 9.3962,
+          "throughput_Melem_s": 53.213
+        },
+        {
+          "prefix": "Ahi",
+          "prefix_len": 3,
+          "full_name_len": 7,
+          "specificity": 42.9,
+          "time_ms": 10.792,
+          "throughput_Melem_s": 46.329
+        },
+        {
+          "prefix": "Ahil",
+          "prefix_len": 4,
+          "full_name_len": 7,
+          "specificity": 57.1,
+          "time_ms": 9.3311,
+          "throughput_Melem_s": 53.584
+        },
+        {
+          "prefix": "Ahilt",
+          "prefix_len": 5,
+          "full_name_len": 7,
+          "specificity": 71.4,
+          "time_ms": 8.7841,
+          "throughput_Melem_s": 56.921
+        },
+        {
+          "prefix": "Ahilto",
+          "prefix_len": 6,
+          "full_name_len": 7,
+          "specificity": 85.7,
+          "time_ms": 5.7169,
+          "throughput_Melem_s": 87.461
+        },
+        {
+          "prefix": "Ahilton",
+          "prefix_len": 7,
+          "full_name_len": 7,
+          "specificity": 100.0,
+          "time_ms": 4.7392,
+          "throughput_Melem_s": 105.5
+        }
+      ]
+    },
+    "Renzo": {
+      "regex_seq": [
+        {
+          "prefix": "R",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 9.3925,
+          "throughput_Melem_s": 53.234
+        },
+        {
+          "prefix": "Re",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 9.3308,
+          "throughput_Melem_s": 53.586
+        },
+        {
+          "prefix": "Ren",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 9.5041,
+          "throughput_Melem_s": 52.609
+        },
+        {
+          "prefix": "Renz",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 9.1523,
+          "throughput_Melem_s": 54.631
+        },
+        {
+          "prefix": "Renzo",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 9.3048,
+          "throughput_Melem_s": 53.736
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "R",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 9.7097,
+          "throughput_Melem_s": 51.495
+        },
+        {
+          "prefix": "Re",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 10.743,
+          "throughput_Melem_s": 46.543
+        },
+        {
+          "prefix": "Ren",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 9.9132,
+          "throughput_Melem_s": 50.438
+        },
+        {
+          "prefix": "Renz",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 8.0064,
+          "throughput_Melem_s": 62.45
+        },
+        {
+          "prefix": "Renzo",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 9.4353,
+          "throughput_Melem_s": 52.992
+        }
+      ]
+    },
+    "Maite": {
+      "regex_seq": [
+        {
+          "prefix": "M",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 9.5684,
+          "throughput_Melem_s": 52.256
+        },
+        {
+          "prefix": "Ma",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 9.5274,
+          "throughput_Melem_s": 52.48
+        },
+        {
+          "prefix": "Mai",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 9.6668,
+          "throughput_Melem_s": 51.723
+        },
+        {
+          "prefix": "Mait",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 9.4126,
+          "throughput_Melem_s": 53.12
+        },
+        {
+          "prefix": "Maite",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 9.3011,
+          "throughput_Melem_s": 53.757
+        }
+      ],
+      "regex_par": [
+        {
+          "prefix": "M",
+          "prefix_len": 1,
+          "full_name_len": 5,
+          "specificity": 20.0,
+          "time_ms": 9.6752,
+          "throughput_Melem_s": 51.679
+        },
+        {
+          "prefix": "Ma",
+          "prefix_len": 2,
+          "full_name_len": 5,
+          "specificity": 40.0,
+          "time_ms": 9.7419,
+          "throughput_Melem_s": 51.325
+        },
+        {
+          "prefix": "Mai",
+          "prefix_len": 3,
+          "full_name_len": 5,
+          "specificity": 60.0,
+          "time_ms": 9.8946,
+          "throughput_Melem_s": 50.533
+        },
+        {
+          "prefix": "Mait",
+          "prefix_len": 4,
+          "full_name_len": 5,
+          "specificity": 80.0,
+          "time_ms": 9.7762,
+          "throughput_Melem_s": 51.145
+        },
+        {
+          "prefix": "Maite",
+          "prefix_len": 5,
+          "full_name_len": 5,
+          "specificity": 100.0,
+          "time_ms": 8.2186,
+          "throughput_Melem_s": 60.837
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,90 @@
+bench2_algoritmos_mediano_Maite/regex_seq/M
+                        time:   [1.0076 ms 1.0105 ms 1.0133 ms]
+                        thrpt:  [49.342 Melem/s 49.483 Melem/s 49.625 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_par/M
+                        time:   [1.1905 ms 1.2209 ms 1.2662 ms]
+                        thrpt:  [39.488 Melem/s 40.954 Melem/s 41.999 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_seq/M
+                        time:   [1.3682 ms 1.3737 ms 1.3794 ms]
+                        thrpt:  [36.247 Melem/s 36.398 Melem/s 36.544 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_par/M
+                        time:   [370.07 µs 376.89 µs 384.16 µs]
+                        thrpt:  [130.15 Melem/s 132.66 Melem/s 135.11 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_seq/M
+                        time:   [1.5093 ms 1.5175 ms 1.5273 ms]
+                        thrpt:  [32.738 Melem/s 32.949 Melem/s 33.129 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_par/M
+                        time:   [365.56 µs 370.44 µs 375.71 µs]
+                        thrpt:  [133.08 Melem/s 134.97 Melem/s 136.78 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_seq/Ma
+                        time:   [1.0310 ms 1.0423 ms 1.0582 ms]
+                        thrpt:  [47.249 Melem/s 47.972 Melem/s 48.497 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_par/Ma
+                        time:   [1.2149 ms 1.2286 ms 1.2428 ms]
+                        thrpt:  [40.232 Melem/s 40.696 Melem/s 41.156 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_seq/Ma
+                        time:   [1.4193 ms 1.4259 ms 1.4330 ms]
+                        thrpt:  [34.892 Melem/s 35.066 Melem/s 35.229 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_par/Ma
+                        time:   [373.39 µs 382.34 µs 391.06 µs]
+                        thrpt:  [127.86 Melem/s 130.77 Melem/s 133.91 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_seq/Ma
+                        time:   [2.1145 ms 2.1198 ms 2.1253 ms]
+                        thrpt:  [23.526 Melem/s 23.588 Melem/s 23.646 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_par/Ma
+                        time:   [515.31 µs 521.04 µs 526.59 µs]
+                        thrpt:  [94.951 Melem/s 95.962 Melem/s 97.030 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_seq/Mai
+                        time:   [1.0057 ms 1.0176 ms 1.0294 ms]
+                        thrpt:  [48.570 Melem/s 49.138 Melem/s 49.717 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_par/Mai
+                        time:   [1.2087 ms 1.2235 ms 1.2383 ms]
+                        thrpt:  [40.377 Melem/s 40.868 Melem/s 41.366 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_seq/Mai
+                        time:   [1.3781 ms 1.3831 ms 1.3880 ms]
+                        thrpt:  [36.022 Melem/s 36.152 Melem/s 36.281 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_par/Mai
+                        time:   [326.56 µs 329.44 µs 332.41 µs]
+                        thrpt:  [150.42 Melem/s 151.77 Melem/s 153.11 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_seq/Mai
+                        time:   [1.9815 ms 1.9889 ms 1.9968 ms]
+                        thrpt:  [25.040 Melem/s 25.139 Melem/s 25.234 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_par/Mai
+                        time:   [487.81 µs 493.52 µs 499.15 µs]
+                        thrpt:  [100.17 Melem/s 101.31 Melem/s 102.50 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_seq/Mait
+                        time:   [1.0054 ms 1.0086 ms 1.0117 ms]
+                        thrpt:  [49.421 Melem/s 49.574 Melem/s 49.731 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_par/Mait
+                        time:   [1.2062 ms 1.2255 ms 1.2455 ms]
+                        thrpt:  [40.144 Melem/s 40.798 Melem/s 41.451 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_seq/Mait
+                        time:   [1.3451 ms 1.3493 ms 1.3538 ms]
+                        thrpt:  [36.933 Melem/s 37.055 Melem/s 37.173 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_par/Mait
+                        time:   [347.94 µs 351.25 µs 354.46 µs]
+                        thrpt:  [141.06 Melem/s 142.35 Melem/s 143.70 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_seq/Mait
+                        time:   [1.8447 ms 1.8493 ms 1.8544 ms]
+                        thrpt:  [26.962 Melem/s 27.037 Melem/s 27.105 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_par/Mait
+                        time:   [473.61 µs 480.26 µs 486.57 µs]
+                        thrpt:  [102.76 Melem/s 104.11 Melem/s 105.57 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_seq/Maite
+                        time:   [995.39 µs 999.26 µs 1.0035 ms]
+                        thrpt:  [49.824 Melem/s 50.037 Melem/s 50.231 Melem/s]
+bench2_algoritmos_mediano_Maite/regex_par/Maite
+                        time:   [975.68 µs 997.06 µs 1.0186 ms]
+                        thrpt:  [49.087 Melem/s 50.148 Melem/s 51.247 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_seq/Maite
+                        time:   [1.3778 ms 1.3834 ms 1.3891 ms]
+                        thrpt:  [35.995 Melem/s 36.144 Melem/s 36.290 Melem/s]
+bench2_algoritmos_mediano_Maite/starts_with_par/Maite
+                        time:   [344.92 µs 354.97 µs 367.23 µs]
+                        thrpt:  [136.15 Melem/s 140.86 Melem/s 144.96 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_seq/Maite
+                        time:   [1.6579 ms 1.6643 ms 1.6717 ms]
+                        thrpt:  [29.910 Melem/s 30.042 Melem/s 30.158 Melem/s]
+bench2_algoritmos_mediano_Maite/contains_par/Maite
+                        time:   [416.20 µs 421.66 µs 426.83 µs]
+                        thrpt:  [117.14 Melem/s 118.58 Melem/s 120.13 Melem/s]
