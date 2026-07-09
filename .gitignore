@@ -1,2 +1,26 @@
+# Rust build artifacts
 /target
+
+# Generated datasets (too large for git)
 /data
+
+# Criterion benchmark reports
+target/criterion/
+
+# Benchmark logs
+*.log
+
+# Generated benchmark CSV output
+bench*_output_set_size.csv
+
+# Generated graphs (PNG output)
+graphs/
+
+# Archived final results
+final/
+
+# Python bytecode
+__pycache__/
+
+# macOS
+.DS_Store
