@@ -16,6 +16,7 @@ bench*_output_set_size.csv
 
 # Generated graphs (PNG output)
 graphs/
+!graphs/bench7_*.png
 
 # Archived final results
 final/

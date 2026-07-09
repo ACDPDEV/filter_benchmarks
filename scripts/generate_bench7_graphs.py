@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
 """
-Script to generate performance graphs from bench7 CSV output.
+Script para generar gráficas de rendimiento a partir de la salida CSV de bench7.
 
-Reads bench7_output_set_size.csv and generates 3 graphs per dataset
-(3 x 5 = 15 total graphs):
+Lee bench7_output_set_size.csv y genera 3 gráficas por dataset
+(3 x 5 = 15 gráficas en total):
 
-  Graph 1: Simple line
-    X axis: prefix + specificity %
-    Y axis: time_mean_ns
+  Gráfica 1: Línea simple
+    Eje X: prefijo + especificidad %
+    Eje Y: time_mean_ns
 
-  Graph 2: Line + dual axis
-    Primary Y: time_mean_ns (line)
-    Secondary Y: matches (bar chart)
+  Gráfica 2: Línea + eje dual
+    Eje Y primario: time_mean_ns (línea)
+    Eje Y secundario: matches (gráfico de barras)
 
-  Graph 3: Same as graph 2 + variance bars + throughput label + min/max band
-    Primary Y: time_mean_ns (line) + time_std_dev_ns (error bars)
-    Secondary Y: matches (bar chart)
-    Annotations: throughput label "X.XX Melems/s", shaded min/max band
+  Gráfica 3: Igual a gráfica 2 + barras de varianza + etiqueta de throughput + banda min/max
+    Eje Y primario: time_mean_ns (línea) + time_std_dev_ns (barras de error)
+    Eje Y secundario: matches (gráfico de barras)
+    Anotaciones: etiqueta de throughput "X.XX Melems/s", banda sombreada min/max
 
-All graphs saved to graphs/ directory.
+Todas las gráficas se guardan en el directorio graphs/.
 """
 
 import os
@@ -78,7 +78,7 @@ def load_csv(csv_path: str) -> dict:
 
 def generate_graph1(ds_label: str, rows: list, graphs_dir: str) -> str:
     """
-    Graph 1: Simple line — X: prefix (specificity %), Y: time_mean_ns.
+    Gráfica 1: Línea simple — X: prefijo (especificidad %), Y: time_mean_ns.
     """
     import matplotlib
     matplotlib.use("Agg")
@@ -93,10 +93,10 @@ def generate_graph1(ds_label: str, rows: list, graphs_dir: str) -> str:
         specificities, times_ms,
         color=BLUE, linestyle="-", marker="o",
         linewidth=2, markersize=6, zorder=3,
-        label="Regex Seq",
+        label="Regex Secuencial",
     )
 
-    # Annotate prefix names at each point
+    # Anotar nombres de prefijo en cada punto
     for spec, t, pfx in zip(specificities, times_ms, prefixes):
         ax.annotate(
             pfx,
@@ -108,10 +108,10 @@ def generate_graph1(ds_label: str, rows: list, graphs_dir: str) -> str:
             color=BLUE,
         )
 
-    ax.set_xlabel("Prefix Specificity (%)", fontsize=12)
-    ax.set_ylabel("Time (ms)", fontsize=12)
+    ax.set_xlabel("Especificidad del Prefijo (%)", fontsize=12)
+    ax.set_ylabel("Tiempo (ms)", fontsize=12)
     ax.set_title(
-        f"Maximiliano - Dataset {ds_label} - Regex Seq",
+        f"Maximiliano - Dataset {ds_label} - Regex Secuencial",
         fontsize=14,
     )
     ax.grid(True, alpha=0.3)
@@ -127,7 +127,7 @@ def generate_graph1(ds_label: str, rows: list, graphs_dir: str) -> str:
 
 def generate_graph2(ds_label: str, rows: list, graphs_dir: str) -> str:
     """
-    Graph 2: Dual axis — primary Y: time_mean_ns (line), secondary Y: matches (bars).
+    Gráfica 2: Eje dual — eje Y primario: time_mean_ns (línea), eje Y secundario: matches (barras).
     """
     import matplotlib
     matplotlib.use("Agg")
@@ -141,25 +141,25 @@ def generate_graph2(ds_label: str, rows: list, graphs_dir: str) -> str:
 
     fig, ax1 = plt.subplots(figsize=(10, 6))
 
-    # Bar chart for matches (secondary Y)
+    # Gráfico de barras para coincidencias (eje Y secundario)
     ax2 = ax1.twinx()
     bar_width = 0.4
     bars = ax2.bar(
         x - bar_width / 2, matches, bar_width,
-        color=LIGHT_BLUE, alpha=0.6, label="Matches", zorder=1,
+        color=LIGHT_BLUE, alpha=0.6, label="Coincidencias", zorder=1,
     )
-    ax2.set_ylabel("Matches Count", fontsize=12, color=GRAY)
+    ax2.set_ylabel("Cantidad de Coincidencias", fontsize=12, color=GRAY)
     ax2.tick_params(axis="y", labelcolor=GRAY)
 
-    # Line for time (primary Y)
+    # Línea para tiempo (eje Y primario)
     ax1.plot(
         x, times_ms,
         color=BLUE, linestyle="-", marker="o",
         linewidth=2, markersize=6, zorder=3,
-        label="Regex Seq",
+        label="Regex Secuencial",
     )
-    ax1.set_xlabel("Prefix (Specificity %)", fontsize=12)
-    ax1.set_ylabel("Time (ms)", fontsize=12, color=BLUE)
+    ax1.set_xlabel("Prefijo (Especificidad %)", fontsize=12)
+    ax1.set_ylabel("Tiempo (ms)", fontsize=12, color=BLUE)
     ax1.tick_params(axis="y", labelcolor=BLUE)
     ax1.set_xticks(x)
     ax1.set_xticklabels(
@@ -167,13 +167,13 @@ def generate_graph2(ds_label: str, rows: list, graphs_dir: str) -> str:
         fontsize=8,
     )
 
-    # Combined legend
+    # Leyenda combinada
     lines1, labels1 = ax1.get_legend_handles_labels()
     lines2, labels2 = ax2.get_legend_handles_labels()
     ax1.legend(lines1 + lines2, labels1 + labels2, loc="best", fontsize=10)
 
     ax1.set_title(
-        f"Maximiliano - Dataset {ds_label} - Regex Seq",
+        f"Maximiliano - Dataset {ds_label} - Regex Secuencial",
         fontsize=14,
     )
     ax1.grid(True, alpha=0.3, axis="y")
@@ -187,10 +187,10 @@ def generate_graph2(ds_label: str, rows: list, graphs_dir: str) -> str:
 
 def generate_graph3(ds_label: str, rows: list, graphs_dir: str) -> str:
     """
-    Graph 3: Dual axis + variance bars + throughput label + min/max band.
-    Primary Y: time_mean_ns with std_dev error bars and min/max shaded band.
-    Secondary Y: matches (bars).
-    Annotations: throughput label per point.
+    Gráfica 3: Eje dual + barras de varianza + etiqueta de throughput + banda min/max.
+    Eje Y primario: time_mean_ns con barras de error de std_dev y banda sombreada min/max.
+    Eje Y secundario: matches (barras).
+    Anotaciones: etiqueta de throughput por punto.
     """
     import matplotlib
     matplotlib.use("Agg")
@@ -208,34 +208,34 @@ def generate_graph3(ds_label: str, rows: list, graphs_dir: str) -> str:
 
     fig, ax1 = plt.subplots(figsize=(11, 6))
 
-    # Bar chart for matches (secondary Y)
+    # Gráfico de barras para coincidencias (eje Y secundario)
     ax2 = ax1.twinx()
     bar_width = 0.4
     ax2.bar(
         x - bar_width / 2, matches, bar_width,
-        color=LIGHT_BLUE, alpha=0.5, label="Matches", zorder=1,
+        color=LIGHT_BLUE, alpha=0.5, label="Coincidencias", zorder=1,
     )
-    ax2.set_ylabel("Matches Count", fontsize=12, color=GRAY)
+    ax2.set_ylabel("Cantidad de Coincidencias", fontsize=12, color=GRAY)
     ax2.tick_params(axis="y", labelcolor=GRAY)
 
-    # Min/max shaded band (primary Y)
+    # Banda sombreada min/max (eje Y primario)
     ax1.fill_between(
         x, mins_ms, maxs_ms,
         alpha=0.1, color=BLUE, zorder=1,
-        label="Min-Max Band",
+        label="Banda Mín-Máx",
     )
 
-    # Line with error bars (primary Y)
+    # Línea con barras de error (eje Y primario)
     ax1.errorbar(
         x, times_ms, yerr=std_devs_ms,
         color=BLUE, linestyle="-", marker="o",
         linewidth=2, markersize=6, capsize=3, capthick=1.5,
         ecolor=RED, elinewidth=1.5,
         zorder=3,
-        label="Regex Seq (mean +/- std)",
+        label="Regex Secuencial (media +/- desv)",
     )
 
-    # Throughput labels
+    # Etiquetas de throughput
     for i, thrpt in enumerate(throughputs):
         thrpt_melem = thrpt / 1_000_000.0
         ax1.annotate(
@@ -249,8 +249,8 @@ def generate_graph3(ds_label: str, rows: list, graphs_dir: str) -> str:
             fontweight="bold",
         )
 
-    ax1.set_xlabel("Prefix (Specificity %)", fontsize=12)
-    ax1.set_ylabel("Time (ms)", fontsize=12, color=BLUE)
+    ax1.set_xlabel("Prefijo (Especificidad %)", fontsize=12)
+    ax1.set_ylabel("Tiempo (ms)", fontsize=12, color=BLUE)
     ax1.tick_params(axis="y", labelcolor=BLUE)
     ax1.set_xticks(x)
     ax1.set_xticklabels(
@@ -258,13 +258,13 @@ def generate_graph3(ds_label: str, rows: list, graphs_dir: str) -> str:
         fontsize=8,
     )
 
-    # Combined legend
+    # Leyenda combinada
     lines1, labels1 = ax1.get_legend_handles_labels()
     lines2, labels2 = ax2.get_legend_handles_labels()
     ax1.legend(lines1 + lines2, labels1 + labels2, loc="best", fontsize=9)
 
     ax1.set_title(
-        f"Maximiliano - Dataset {ds_label} - Regex Seq (Variance + Throughput)",
+        f"Maximiliano - Dataset {ds_label} - Regex Secuencial (Varianza + Throughput)",
         fontsize=14,
     )
     ax1.grid(True, alpha=0.3, axis="y")
@@ -278,12 +278,12 @@ def generate_graph3(ds_label: str, rows: list, graphs_dir: str) -> str:
 
 def main():
     print("=" * 60)
-    print("Bench7 Graph Generator")
+    print("Generador de Gráficas Bench7")
     print("=" * 60)
 
     if not os.path.exists(CSV_FILE):
-        print(f"ERROR: CSV file not found: {CSV_FILE}")
-        print("Run bench7 first: cargo bench --bench bench7_regex_seq_full")
+        print(f"ERROR: Archivo CSV no encontrado: {CSV_FILE}")
+        print("Ejecute bench7 primero: cargo bench --bench bench7_regex_seq_full")
         return 1
 
     data = load_csv(CSV_FILE)
@@ -293,32 +293,32 @@ def main():
 
     for ds_label in DATASETS:
         if ds_label not in data:
-            print(f"WARNING: No data for dataset '{ds_label}', skipping.")
+            print(f"ADVERTENCIA: No hay datos para el dataset '{ds_label}', omitiendo.")
             continue
 
         rows = data[ds_label]
-        print(f"\nProcessing dataset: {ds_label} ({len(rows)} prefixes)")
+        print(f"\nProcesando dataset: {ds_label} ({len(rows)} prefijos)")
 
-        # Graph 1
+        # Gráfica 1
         path1 = generate_graph1(ds_label, rows, GRAPHS_DIR)
-        print(f"  Generated: {os.path.basename(path1)}")
+        print(f"  Generada: {os.path.basename(path1)}")
         total_graphs += 1
 
-        # Graph 2
+        # Gráfica 2
         path2 = generate_graph2(ds_label, rows, GRAPHS_DIR)
-        print(f"  Generated: {os.path.basename(path2)}")
+        print(f"  Generada: {os.path.basename(path2)}")
         total_graphs += 1
 
-        # Graph 3
+        # Gráfica 3
         path3 = generate_graph3(ds_label, rows, GRAPHS_DIR)
-        print(f"  Generated: {os.path.basename(path3)}")
+        print(f"  Generada: {os.path.basename(path3)}")
         total_graphs += 1
 
     print(f"\n{'=' * 60}")
-    print(f"Summary")
+    print(f"Resumen")
     print(f"{'=' * 60}")
-    print(f"Total graphs generated: {total_graphs}")
-    print(f"Output directory: {GRAPHS_DIR}/")
+    print(f"Total de gráficas generadas: {total_graphs}")
+    print(f"Directorio de salida: {GRAPHS_DIR}/")
 
     return 0
 
